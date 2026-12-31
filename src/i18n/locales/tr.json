@@ -12,7 +12,8 @@
     "progress": "İlerleme",
     "encyclopedia": "Ansiklopedi",
     "settings": "Ayarlar",
-    "freeForever": "Sonsuza Dek Ücretsiz"
+    "freeForever": "Sonsuza Dek Ücretsiz",
+    "academy": "Academy"
   },
   "common": {
     "copy": "Kopyala",
@@ -52,30 +53,33 @@
     "chartRange": "Grafik aralığı",
     "clearTranslation": "Çeviriyi temizle",
     "reviewWeakSymbols": "Tüm zayıf sembolleri gözden geçir",
-    "percent": "{{percent}} percent",
-    "less": "less",
-    "more": "more",
-    "requestFailed": "Request failed.",
-    "rangeWeek": "1W",
-    "rangeMonth": "1M",
-    "rangeAll": "ALL",
-    "daySun": "Sun",
-    "dayMon": "Mon",
-    "dayTue": "Tue",
-    "dayWed": "Wed",
-    "dayThu": "Thu",
-    "dayFri": "Fri",
-    "daySat": "Sat",
-    "eg": "e.g.",
-    "playMorseFor": "Play Morse for {{char}}"
+    "percent": "%{{percent}}",
+    "less": "daha az",
+    "more": "daha fazla",
+    "requestFailed": "İstek başarısız.",
+    "rangeWeek": "1H",
+    "rangeMonth": "1A",
+    "rangeAll": "TÜMÜ",
+    "daySun": "Paz",
+    "dayMon": "Pzt",
+    "dayTue": "Sal",
+    "dayWed": "Çar",
+    "dayThu": "Per",
+    "dayFri": "Cum",
+    "daySat": "Cmt",
+    "eg": "ör.",
+    "playMorseFor": "{{char}} için Mors çal",
+    "review": "Gözden Geçir",
+    "drill": "Alıştırma",
+    "send": "Gönder"
   },
   "errorBoundary": {
-    "description": "Relay beklenmeyen bir hatayla karşılaştı. Kaydettiğiniz ilerleme kaybolmadı. Genellikle sayfayı yenilemek sorunu çözer.",
+    "description": "Relay beklenmeyen bir hatayla karşılaştı. Kaydettiğiniz ilerleme kaybolmadı — genellikle sayfayı yenilemek sorunu çözer.",
     "goHome": "Kontrol Paneline Git"
   },
   "dashboard": {
     "title": "Kontrol Paneli",
-    "description": "Kaldığın yerden devam et ve nelerin değiştiğini gör.",
+    "description": "İlerlemenizi takip edin ve Mors kodunda ustalaşmaya devam edin.",
     "startLearning": "Öğrenmeye Başla",
     "streakDays": "{{count}} Günlük Seri",
     "welcomeBack": "Hoş geldin, Operatör.",
@@ -89,17 +93,18 @@
     "recentBadges": "Son Rozetler",
     "locked": "Kilitli: {{label}}",
     "speedProgression": "Hız İlerlemesi (DSD)",
-    "accuracyTooltip": "Accuracy: {{accuracy}}%",
+    "accuracyTooltip": "Doğruluk: %{{accuracy}}",
     "greetingMorning": "Günaydın, Operatör.",
     "greetingAfternoon": "İyi günler, Operatör.",
     "greetingEvening": "İyi akşamlar, Operatör.",
-    "challengeComplete": "Harika iş. Bugünkü görev tamamlandı.",
+    "challengeComplete": "Harika iş — bugünkü görev tamamlandı.",
     "noSpeedDataYet": "Bu aralıkta henüz süreli oturum yok.",
-    "playAGame": "Bir Oyun Oyna"
+    "playAGame": "Bir Oyun Oyna",
+    "weakEmpty": "Henüz işaretlenen bir şey yok — pratik yapmaya devam et."
   },
   "learn": {
     "title": "Öğren",
-    "description": "Her seferinde bir karakter ekleyen Koch yöntemi dersleri; zamanlama ve tekrar dinleyebileceğin sesle.",
+    "description": "Hareketli karakter yapımı, zamanlama ve dalga biçimi oynatımı ile aşamalı Koch yöntemi dersleri.",
     "progress": "İlerleme",
     "character": "Karakter",
     "signalAnalysis": "Sinyal Analizi",
@@ -121,15 +126,15 @@
     "nextCharacter": "Sonraki Karakter",
     "masteryGate": {
       "progress": "Bir sonraki karakterin kilidini açmak için {{correct}}/{{needed}} doğru gerekiyor",
-      "readyHint": "Güzel iş. Hazır olduğunda devam edebilirsin.",
+      "readyHint": "Güzel iş — hazır olduğunda devam edebilirsin.",
       "kochExplainer": "Öğrenme sırası Koch yöntemini izler: K ve M ile başlar (A ile değil) çünkü kulağa en farklı gelen seslerdir, bu da benzer sesleri eklemeden önce zamanlama kulağını güçlendirir."
     },
-    "dot": "Dot",
-    "dash": "Dash"
+    "dot": "Nokta",
+    "dash": "Çizgi"
   },
   "practice": {
     "title": "Pratik",
-    "description": "Sürekli karıştırdığın sembollere odaklanan kısa alıştırmalar.",
+    "description": "En zor bulduğun sembollere ağırlık veren odaklı alıştırmalarla hatırlama ve hızını keskinleştir.",
     "modes": {
       "hearAndType": "Dinle ve Yaz",
       "readAndType": "Oku ve Yaz",
@@ -142,13 +147,14 @@
         "title": "Mors Ağacı Gezgini",
         "idle": "Mors ağacını keşfetmek için Başlat'a bas",
         "path": "Yol",
-        "deadEnd": "✕ Çıkmaz sokak, köke dön",
-        "hint": "Gezinmek için nokta tuşuna (L-Ctrl, . veya 4) ya da çizgi tuşuna (R-Ctrl, - veya 6) bas",
+        "deadEnd": "✕ Çıkmaz sokak — köke dön",
+        "hint": "Gezinmek için • (L-Ctrl / . / 4) veya − (R-Ctrl / - / 6) tuşuna bas",
         "pathEquals": " = {{char}}",
         "correct": "Doğru",
         "incorrect": "Yanlış",
         "accuracy": "Doğruluk",
-        "streak": "Seri"
+        "streak": "Seri",
+        "stepBack": "Geri al"
       }
     },
     "hearAndType": {
@@ -156,27 +162,27 @@
       "replay": "Tekrar Oynat",
       "inputPlaceholder": "Karakteri yaz…",
       "correct": "Doğru!",
-      "incorrect": "Pek sayılmaz. Cevap '{{answer}}' idi",
-      "inputPlaceholderShort": "Type"
+      "incorrect": "Pek sayılmaz — cevap '{{answer}}' idi",
+      "inputPlaceholderShort": "Yaz"
     },
     "readAndType": {
       "instructions": "Mors kodunu oku, ardından temsil ettiği karakteri yaz.",
       "inputPlaceholder": "Karakteri yaz…",
-      "inputPlaceholderShort": "Type"
+      "inputPlaceholderShort": "Yaz"
     },
     "translateDrill": {
       "instructions": "Gösterilen karakterin Mors kodunu . ve - tuşlarını kullanarak gönder.",
       "spaceToKey": "Doğrudan . ve - yaz veya L-Ctrl / R-Ctrl kullan"
     },
     "endless": {
-      "instructions": "Kendi hızında dinle ve yaz. Zamanlayıcı yok, baskı yok. İstediğin zaman durabilirsin.",
+      "instructions": "Kendi hızında dinle ve yaz — zamanlayıcı yok, baskı yok. İstediğin zaman durabilirsin.",
       "stop": "Oturumu Durdur",
       "summary": "Oturum özeti"
     },
     "memory": {
       "instructions": "Sırayı izle, ardından gördüğün sırayla tekrar et.",
       "watchPrompt": "İzleniyor…",
-      "yourTurn": "Sıra sende. Gördüğün sırayı yaz",
+      "yourTurn": "Sıra sende — gördüğün sırayı yaz",
       "sequenceLength": "Sıra: {{length}}",
       "bestLength": "En iyi: {{length}}",
       "roundFailed": "Tam olarak doğru değil. En iyi sıra: {{length}}",
@@ -207,22 +213,24 @@
     "focusedFilter": {
       "label": "Odaklı pratik: {{chars}}",
       "clear": "Filtreyi temizle"
+    },
+    "morseTree": {
+      "tapToWalk": "Ağaçta bir harfe yürümek için nokta/çizgiye dokun."
     }
   },
   "games": {
     "title": "Oyunlar",
-    "description": "Ders olmadan çalışmak istediğinde beş küçük oyun.",
+    "description": "Zamanlama ve hatırlama pratiğini eğlenceli hale getiren puan tabanlı mini oyunlar.",
     "notPlayedYet": "Henüz oynanmadı",
     "best": "En iyi: {{score}}",
     "play": "Oyna",
     "score": "Puan",
     "topWpm": "En Yüksek DSD",
     "destroyed": "Yok Edilen",
-    "rounds": "Turlar",
     "newHighScore": "Yeni en yüksek puan!",
     "morseInvaders": {
-      "title": "Mors İstilacıları",
-      "cardDescription": "Harfler yukarıdan düşer. Yere düşmeden nokta/çizgi kodlarını yaz.",
+      "title": "Mors İstilacılar",
+      "cardDescription": "Harfler yukarıdan düşer — yere düşmeden nokta/çizgi kodlarını yaz.",
       "instructions": "Harfler yukarıdan düşer. Yere düşmeden Mors kodlarını (nokta/çizgi) yaz. Üç kaçırışta oyun biter.",
       "hint": "Düğmelere tıkla, . / - yaz veya L-Ctrl / R-Ctrl kullan",
       "bestScore": "En iyi puan: {{score}}",
@@ -233,10 +241,11 @@
         "easy": "Kolay (yavaş düşüş)",
         "medium": "Orta (normal)",
         "hard": "Zor (hızlı düşüş)"
-      }
+      },
+      "tapToKey": "Düşen harfi yere inmeden yazmak için nokta/çizgiye dokun."
     },
     "signalRush": {
-      "title": "Sinyal Hücumu",
+      "title": "Sinyal Ateşi",
       "cardDescription": "Dinle ve olabildiğince hızlı yaz. Her doğru cevapta hız artar.",
       "instructions": "Dinle ve olabildiğince hızlı yaz. Her doğru cevapta hız artar. Üç kaçırışta oyun biter.",
       "speedLabel": "Hız: {{wpm}} DSD",
@@ -249,11 +258,11 @@
     },
     "decodeTranslate": {
       "title": "Çöz ve Çevir",
-      "cardDescription": "Morsla tam bir kelime dinleyin. Süre dolmadan çözülen kelimeyi yazın.",
-      "instructions": "Mors dizisini dinleyin, ardından hecelediği kelimeyi yazın. Her doğru yanıtta süre kısalır.",
-      "replay": "Tekrar dinle",
-      "inputPlaceholder": "Kelimeyi yazın…",
-      "correctWord": "{{word}}, doğru!",
+      "cardDescription": "Mors ile bir kelimenin tamamını dinle — süre dolmadan kelimeyi yaz.",
+      "instructions": "Mors dizisini dinle, ardından hecelediği kelimeyi yaz. Her doğru yanıtta süre kısalır.",
+      "replay": "Tekrar Oynat",
+      "inputPlaceholder": "Kelimeyi yaz…",
+      "correctWord": "{{word}} — Doğru!",
       "incorrectWord": "Doğrusu '{{word}}' idi",
       "difficulty": {
         "easy": "Kolay (3 harfli kelimeler)",
@@ -265,8 +274,8 @@
     },
     "morseMatch": {
       "title": "Mors Eşleştirme",
-      "cardDescription": "Her harfi Mors koduyla eşleştirmek için kartları çevirin. Saf görsel hafıza.",
-      "instructions": "Eşleşen harf/Mors çiftlerini bulmak için her seferinde iki kart çevirin. Tüm çiftler bulunursa tur kazanılır.",
+      "cardDescription": "Her harfi Mors koduyla eşleştirmek için kartları çevir — saf görsel hafıza.",
+      "instructions": "Eşleşen harf/Mors çiftlerini bulmak için her seferinde iki kart çevir. Tüm çiftler bulundu = tur kazanıldı.",
       "pairsFound": "Çiftler: {{count}}/{{total}}",
       "flips": "Çevirme: {{count}}",
       "timeBonus": "Süre Bonusu",
@@ -278,16 +287,20 @@
       "bestScore": "En iyi skor: {{score}}"
     },
     "emergencyRelay": {
-      "title": "Acil Aktarım",
-      "cardDescription": "Kısalan bir zamanlayıcı altında imdat sinyallerine yanıt verin. Her hatada baskı artar.",
-      "instructions": "Bir imdat sinyali yanıp söner. Zamanlayıcı dolmadan doğru Mors kodunu gönderin. Hatalar saati hızlandırır.",
+      "title": "Acil Röle",
+      "cardDescription": "Kısalan bir zamanlayıcı altında tehlike sinyallerine yanıt ver — her hata baskıyı artırır.",
+      "instructions": "Bir tehlike sinyali yanıp söner. Süre dolmadan doğru Mors kodunu gönder. Hatalar saati hızlandırır.",
       "timer": "{{ms}}ms",
       "lifeLost": "Çok yavaş!",
       "bestScore": "En iyi skor: {{score}}",
       "difficulty": {
         "easy": "Kolay (SOS + harfler)",
         "hard": "Zor (noktalama dahil)"
-      }
+      },
+      "decodedPreview": "Çözümleme önizlemesi",
+      "readReport": "Saha raporunu oku, ardından süre dolmadan mesajı Mors ile yaz.",
+      "hearReference": "Referansı dinle",
+      "inputPlaceholder": "Mesajı Mors ile yaz (. ve -)"
     },
     "accuracy": "Doğruluk",
     "bestCombo": "En İyi Kombo",
@@ -296,7 +309,7 @@
   },
   "progress": {
     "title": "İlerleme Analizleri",
-    "description": "Neyi öğrendiğini ve neyin hâlâ çalışma istediğini gör.",
+    "description": "Ustalığını takip et ve geliştirilmesi gereken alanları belirle.",
     "exportReport": "Raporu Dışa Aktar",
     "mastery": "Ustalık",
     "practiceTime": "Pratik Süresi",
@@ -309,7 +322,7 @@
     "notPracticedYet": "Henüz pratik yapılmadı",
     "accuracyLabel": "Doğ: %{{percent}} ({{attempts}} deneme)",
     "confusingPairs": "Karıştırılan Çiftler",
-    "noMixups": "Henüz hiçbir karışıklık kaydedilmedi. Pratik yapmaya devam et, burası kendiliğinden dolacak.",
+    "noMixups": "Henüz hiçbir karışıklık kaydedilmedi — pratik yapmaya devam et, burası kendiliğinden dolacak.",
     "mixupCount": "{{count}} karışıklık",
     "mixupCount_other": "{{count}} karışıklık",
     "focusedPractice": "Odaklı Pratik",
@@ -319,7 +332,7 @@
     "xpProgress": "{{current}} / {{total}} XP",
     "activityHeatmap": "Aktivite",
     "dueForReview": "Gözden Geçirilecekler",
-    "dueForReviewEmpty": "Şu anda gözden geçirilecek bir şey yok. Böyle kalması için pratik yapmaya devam et.",
+    "dueForReviewEmpty": "Şu anda gözden geçirilecek bir şey yok — böyle kalması için pratik yapmaya devam et.",
     "reviewNow": "Şimdi Gözden Geçir",
     "badgesTitle": "Rozetler",
     "badges": {
@@ -337,12 +350,18 @@
       "level5": "Seviye 5",
       "level10": "Seviye 10"
     },
-    "activeDaysThisMonth": "{{count}} active days this month",
-    "masteryLabel": "{{percent}}% mastery"
+    "activeDaysThisMonth": "Bu ay {{count}} etkin gün",
+    "masteryLabel": "%{{percent}} ustalık",
+    "mistakeNotebook": "Hata Defteri",
+    "noMistakes": "Henüz hata kaydı yok — pratik yapmaya devam edin!",
+    "missedCount": "{{misses}} hata · %{{percent}} doğruluk",
+    "allCaughtUp": "Her şey güncel",
+    "notReachedYet": "Henüz ulaşılmadı",
+    "last12Weeks": "Son 12 hafta"
   },
   "encyclopedia": {
     "title": "Ansiklopedi",
-    "description": "Her karakter, kodu, zamanlaması ve kısa bir tarihçesiyle.",
+    "description": "Her sembol ses, zamanlama, tarihçe ve ilgili karakterlerle birlikte.",
     "searchPlaceholder": "Karakter veya fonetik ara…",
     "categories": {
       "all": "Tümü",
@@ -355,15 +374,17 @@
     "prosignsTitle": "Proişaretler ve Özel Sinyaller",
     "abbreviationsTitle": "Yaygın Kısaltmalar",
     "historyTitle": "Kısa Bir Tarihçe",
-    "historyText": "Mors kodu, 1830'lu ve 40'lı yıllarda Samuel Morse ve Alfred Vail tarafından elektrikli telgrafta kullanılmak üzere geliştirildi. Orijinal Amerikan Mors kodu daha sonra bugün kullanılan Uluslararası Mors koduna dönüştürülerek zamanlama standartlaştırıldı ve aksanlı harfler için destek eklendi. Telgrafın önemini kaybetmesinden çok sonra, kod amatör radyo, havacılık ve denizcilik sinyalizasyonunda yaşamaya devam etti, basit bir açık/kapalı sinyalin, sesi boğacak gürültü içinde bile ne kadar uzağa gidebildiği için değerliydi."
+    "historyText": "Mors kodu, 1830'lu ve 40'lı yıllarda Samuel Morse ve Alfred Vail tarafından elektrikli telgrafta kullanılmak üzere geliştirildi. Orijinal Amerikan Mors kodu daha sonra bugün kullanılan Uluslararası Mors koduna dönüştürülerek zamanlama standartlaştırıldı ve aksanlı harfler için destek eklendi. Telgrafın önemini kaybetmesinden çok sonra, kod amatör radyo, havacılık ve denizcilik sinyalizasyonunda yaşamaya devam etti — basit bir açık/kapalı sinyalin, sesi boğacak gürültü içinde bile ne kadar uzağa gidebildiği için değerliydi.",
+    "detailTitle": "Sembol Denetçisi",
+    "practiceSymbol": "'{{char}}' çalış"
   },
   "translator": {
     "title": "Çevirmen",
-    "description": "Metni Mors'a ve geri çevir ya da bir ses kaydını çöz. Çevrimdışı çalışır.",
+    "description": "Metin ve Mors kodunu anında çevir, dinle veya bir ses kaydının kodunu çöz — tamamen çevrimdışı.",
     "plainText": "Düz Metin",
     "morseCode": "Mors Kodu",
     "textPlaceholder": "Çevrilecek metni yazın...",
-    "morsePlaceholder": ".. --- ...",
+    "morsePlaceholder": "... --- ...",
     "swapDirection": "Çeviri yönünü değiştir",
     "decodeAudio": "Sesi Koda Çevir",
     "decodeAudioDescription": "Bir Mors kodu kaydı yükleyin, tamamen bu cihazda metne dönüştürülecektir.",
@@ -371,13 +392,13 @@
     "orDragAndDrop": "veya sürükle ve bırak",
     "fileSizeLimit": "10MB'a kadar ses dosyaları",
     "decoding": "Kod çözülüyor…",
-    "decoded": "Kod çözüldü, güven %{{confidence}}",
+    "decoded": "Kod çözüldü — güven %{{confidence}}",
     "unrecognizedSequences": "Tanınmayan diziler: {{sequences}}",
     "useThisText": "Bu metni kullan",
-    "fileTooLarge": "Dosya çok büyük. Lütfen 10MB'ın altında tutun.",
+    "fileTooLarge": "Dosya çok büyük — lütfen 10MB'ın altında tutun.",
     "notAudioFile": "Bu bir ses dosyasına benzemiyor.",
     "noSignalDetected": "Bu kayıtta Mors sinyali tespit edilemedi.",
-    "decodeFailed": "Bu dosyanın kodu çözülemedi. Bozuk veya desteklenmeyen bir formatta olabilir.",
+    "decodeFailed": "Bu dosyanın kodu çözülemedi — bozuk veya desteklenmeyen bir formatta olabilir.",
     "speedWpm": "Hız (DSD)",
     "toneHz": "Ton (Hz)",
     "exportTxt": "TXT Olarak Dışa Aktar",
@@ -401,9 +422,9 @@
       "character": "Karakter",
       "code": "Mors Kodu",
       "addEntry": "Karakter Ekle",
-      "conflictWarning": "'{{code}}' zaten '{{other}}' tarafından kullanılıyor, bu yüzden kod çözerken belirsizlik olacak.",
+      "conflictWarning": "'{{code}}' zaten '{{other}}' tarafından kullanılıyor — bunun kodu çözülürken belirsiz olacak.",
       "invalidCode": "Yalnızca nokta ve çizgiye izin verilir.",
-      "noEntries": "Henüz özel karakter yok. Aşağıya bir tane ekleyin.",
+      "noEntries": "Henüz özel karakter yok — aşağıya bir tane ekleyin.",
       "removeEntry": "Kaldır"
     },
     "script": {
@@ -421,11 +442,12 @@
       "zh": "Chinese (中文)",
       "el": "Greek (Ελληνικά)",
       "he": "Hebrew (עברית)"
-    }
+    },
+    "signalStats": "{{dits}} nokta · {{dahs}} çizgi · ~{{seconds}}s"
   },
   "settings": {
     "title": "Ayarlar",
-    "description": "Tema, ses, zamanlama, yedeklemeler ve yapay zekâ asistanı.",
+    "description": "Themes, languages, audio timing, accessibility, backup, and credits.",
     "sections": {
       "language": "Dil",
       "backup": "Veri ve Yedekleme",
@@ -433,10 +455,11 @@
       "appearance": "Görünüm",
       "audio": "Ses ve Zamanlama",
       "accessibility": "Erişilebilirlik",
-      "shortcuts": "Klavye Kısayolları"
+      "shortcuts": "Klavye Kısayolları",
+      "about": "About"
     },
     "language": {
-      "description": "Uygulamanın görüntüleme dilini seçin. Çoğu bölüm çevrildi, bazı metinler hâlâ İngilizce görünebilir.",
+      "description": "Uygulamanın görüntüleme dilini seçin.",
       "placeholderBadge": "Yer Tutucu"
     },
     "backup": {
@@ -448,7 +471,7 @@
       "neverBackedUp": "Henüz otomatik yedekleme yok",
       "downloadNow": "Şimdi Yedek İndir",
       "saveToFolder": "Senkronize Klasöre Kaydet",
-      "saveToFolderDescription": "Google Drive, Dropbox veya iCloud ile senkronize edilmiş bir klasör seçin; Relay yedeklemenizi doğrudan oraya yazacaktır. Hesap gerekmez.",
+      "saveToFolderDescription": "Google Drive, Dropbox veya iCloud ile senkronize edilmiş bir klasör seçin; Relay yedeklemenizi doğrudan oraya yazacaktır — hesap gerekmez.",
       "saveToFolderUnsupported": "Tarayıcınız doğrudan bir klasöre kaydetmeyi desteklemiyor. Bunun yerine \"Şimdi Yedek İndir\" seçeneğini kullanın, ardından dosyayı senkronize klasörünüze taşıyın.",
       "restoreFromFile": "Dosyadan Geri Yükle",
       "restoreWarning": "Geri yükleme, mevcut ilerlemenizin üzerine yazacaktır.",
@@ -457,10 +480,17 @@
       "factoryReset": "Fabrika Ayarlarına Sıfırla",
       "factoryResetWarning": "Bu, bu cihazdaki tüm ilerlemeyi, istatistikleri ve ayarları kalıcı olarak siler. Bu işlem geri alınamaz.",
       "factoryResetConfirm": "Evet, her şeyi sil",
-      "resetFailed": "Bir şeyler ters gitti ve verileriniz sıfırlanamadı. Hiçbir şey silinmedi."
+      "resetFailed": "Bir şeyler ters gitti ve verileriniz sıfırlanamadı. Hiçbir şey silinmedi.",
+      "copyBackup": "Yedeği Kopyala",
+      "backupCopied": "Yedek kopyalandı. Notlar, kendinize e-posta veya bulut depolama gibi güvenli bir yere yapıştırın.",
+      "restoreFromClipboard": "Panodan Geri Yükle",
+      "restoreClipboardHint": "Önce bir Relay yedeği kopyalayın, ardından “Panodan Geri Yükle”ye dokunun.",
+      "restoreClipboardInvalid": "Pano geçerli bir Relay yedeği içermiyor.",
+      "transferError": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+      "resetDone": "Tüm yerel veriler silindi."
     },
     "ai": {
-      "description": "Mors kodu, zamanlama veya uygulamanın nasıl çalıştığı hakkında sorular sorun, Relay'nın içinde. Bu, kendi API anahtarınızı kullanır ve sohbet mesajlarınız dışında hiçbir şey göndermez.",
+      "description": "Mors kodu, zamanlama veya uygulamanın nasıl çalıştığı hakkında sorular sorun — Relay'nın içinde. Bu, kendi API anahtarınızı kullanır ve sohbet mesajlarınız dışında hiçbir şey göndermez.",
       "provider": "Sağlayıcı",
       "apiKey": "API Anahtarı",
       "apiKeyPlaceholder": "API anahtarınızı yapıştırın",
@@ -496,7 +526,15 @@
       "installDescription": "Uygulamayı, kendi simgesiyle tam ekran, çevrimdışı çalışabilen bir deneyim için yükleyin.",
       "install": "Uygulamayı Yükle",
       "installed": "Zaten yüklü",
-      "installUnsupported": "Tarayıcınız tek tıkla yüklemeyi desteklemiyor. Bunun yerine tarayıcınızın menüsünde \"Ana Ekrana Ekle\" veya \"Yükle\" seçeneğini arayın."
+      "installUnsupported": "Tarayıcınız tek tıkla yüklemeyi desteklemiyor — bunun yerine tarayıcınızın menüsünde \"Ana Ekrana Ekle\" veya \"Yükle\" seçeneğini arayın.",
+      "searchThemes": "42 tema arasında ara…",
+      "filterAll": "All (42)",
+      "filterCore": "Relay Core (8)",
+      "filterMh3njDark": "Mh3nj Dark (17)",
+      "filterMh3njLight": "Mh3nj Light (17)",
+      "lightTag": "Light",
+      "darkTag": "Dark",
+      "noThemes": "Tema bulunamadı"
     },
     "audioSettings": {
       "title": "Varsayılan Hız ve Ton",
@@ -504,7 +542,7 @@
       "wpm": "Varsayılan Hız (DSD)",
       "farnsworth": "Farnsworth Aralığı",
       "farnsworthOff": "Kapalı (karakter hızıyla eşle)",
-      "farnsworthHelp": "Her harfin kendi zamanlamasını hızlı tutarken harfler/kelimeler arasındaki boşluğu yavaşlatır, yüksek karakter hızında öğrenmek için klasik bir teknik.",
+      "farnsworthHelp": "Her harfin kendi zamanlamasını hızlı tutarken harfler/kelimeler arasındaki boşluğu yavaşlatır — yüksek karakter hızında öğrenmek için klasik bir teknik.",
       "frequency": "Ton (Hz)",
       "volume": "Ses Seviyesi",
       "reset": "Varsayılanlara Sıfırla"
@@ -533,155 +571,202 @@
       "morseInvadersDash": "Çizgi gönder",
       "spaceKey": "Boşluk",
       "dotKey": ". veya 4",
-      "dashKey": "- veya 6"
+      "dashKey": "- veya 6",
+      "description": "Bir tuş atamasına tıklayın ve yeniden atamak için herhangi bir tuşa (veya kombinasyona) basın. İptal için Esc.",
+      "pressAnyKey": "Bir tuşa basın…",
+      "resetAll": "Tümünü Sıfırla",
+      "unbind": "Atamayı Kaldır",
+      "swap": "Değiştir",
+      "conflictWith": "{{other}} ile çakışıyor",
+      "actions": {
+        "transmit": "Düz Tuş (Basılı Tut)",
+        "dot": "Nokta Gir (•)",
+        "dotAlt": "Alt Nokta Gir (•)",
+        "dash": "Çizgi Gir (−)",
+        "dashAlt": "Alt Çizgi Gir (−)",
+        "letterSpace": "Harf Boşluğu",
+        "wordSpace": "Kelime Boşluğu (/)",
+        "backspace": "Backspace / Geri Al"
+      },
+      "contexts": {
+        "keyer": "Öğren, Akademi, Pratik, Röle",
+        "allInput": "Öğren, Pratik, Oyunlar, Tuş",
+        "relay": "Acil Röle",
+        "editing": "Mors Ağacı ve Röle"
+      }
+    },
+    "about": {
+      "developedBy": "Developed by Mohsen Jafari (mh3n.com) from Dahgan (dahgan.com) with the help of brand identity studio of Parsegan (parsegan.com).",
+      "website": "Relay Web Sitesi"
+    },
+    "sync": {
+      "title": "LAN Eşitleme",
+      "description": "Tüm verileri aynı Wi-Fi/paylaşılan ağdaki başka bir Relay cihazıyla eşitleyin. Yalnızca manuel eşitleme.",
+      "serverUrl": "Eşitleme sunucusu URL'si",
+      "token": "Eşitleme belirteci",
+      "tokenPlaceholder": "Sunucu belirtecini yapıştırın",
+      "now": "Şimdi Eşitle",
+      "syncing": "Eşitleniyor...",
+      "synced": "Diğer cihazla eşitlendi.",
+      "failed": "Eşitleme başarısız. Sunucu URL'sini/belirtecini kontrol edip yeniden deneyin.",
+      "conflictTitle": "Eşitleme çakışmaları",
+      "conflictDescription": "Son eşitlemeden beri bu verileri iki cihaz da değiştirdi. Her öğe için hangi sürümün kalacağını seçin.",
+      "mine": "Bu cihaz",
+      "theirs": "Diğer cihaz",
+      "useMineAll": "Tümü için bu cihazı kullan",
+      "useTheirsAll": "Tümü için diğer cihazı kullan",
+      "resolve": "Çöz ve Eşitle",
+      "resolved": "Çakışmalar çözüldü ve eşitlendi.",
+      "cancel": "İptal",
+      "hint": "Bu bilgisayarda uygulamayla gelen eşitleme sunucusunu başlatın, ardından yerel ağ IP adresini ve belirtecini buraya kopyalayın. Mobil uygulama sunucuyu otomatik bulabilir."
     }
   },
   "mnemonics": {
     "0": {
-      "hint": "Five dashes: the longest number.",
+      "hint": "Beş çizgi — en uzun sayı.",
       "examples": "Zero"
     },
     "1": {
-      "hint": "One dot, four dashes.",
+      "hint": "Bir nokta, dört çizgi.",
       "examples": "First"
     },
     "2": {
-      "hint": "Two dots, three dashes.",
+      "hint": "İki nokta, üç çizgi.",
       "examples": "Second"
     },
     "3": {
-      "hint": "Three dots, two dashes.",
+      "hint": "Üç nokta, iki çizgi.",
       "examples": "Third"
     },
     "4": {
-      "hint": "Four dots, one dash.",
+      "hint": "Dört nokta, bir çizgi.",
       "examples": "Fourth"
     },
     "5": {
-      "hint": "Five dots: all short.",
+      "hint": "Beş nokta — hepsi kısa.",
       "examples": "Fifth"
     },
     "6": {
-      "hint": "One dash, four dots.",
+      "hint": "Bir çizgi, dört nokta.",
       "examples": "Sixth"
     },
     "7": {
-      "hint": "Two dashes, three dots.",
+      "hint": "İki çizgi, üç nokta.",
       "examples": "Seventh"
     },
     "8": {
-      "hint": "Three dashes, two dots.",
+      "hint": "Üç çizgi, iki nokta.",
       "examples": "Eighth"
     },
     "9": {
-      "hint": "Four dashes, one dot.",
+      "hint": "Dört çizgi, bir nokta.",
       "examples": "Ninth"
     },
     "A": {
-      "hint": "A short dot, then a long dash: like saying 'a-BOUT'.",
+      "hint": "Kısa bir nokta, sonra uzun bir çizgi — 'a-BOUT' der gibi.",
       "examples": "Apple|Around|Ago"
     },
     "B": {
-      "hint": "One long dash, then three short dots.",
+      "hint": "Bir uzun çizgi, sonra üç kısa nokta.",
       "examples": "Banana|Bottle|Beacon"
     },
     "C": {
-      "hint": "Dash dot dash dot: a rhythmic, rocking pattern.",
+      "hint": "Çizgi nokta çizgi nokta — ritmik, sallanan bir desen.",
       "examples": "Coconut|Circle|Compass"
     },
     "D": {
-      "hint": "One dash, two dots: 'DAH-dit-dit'.",
+      "hint": "Bir çizgi, iki nokta — 'DAH-dit-dit'.",
       "examples": "Dog|Delta|Drum"
     },
     "E": {
-      "hint": "The shortest, sharpest sound: just one dot.",
+      "hint": "En kısa, en keskin ses — sadece bir nokta.",
       "examples": "Echo|Egg|Elephant"
     },
     "F": {
-      "hint": "Dot dot dash dot: fast and fluttery.",
+      "hint": "Nokta nokta çizgi nokta — hızlı ve kıpır kıpır.",
       "examples": "Falcon|Forest|Flute"
     },
     "G": {
-      "hint": "Two dashes, then a dot: 'GAH-gah-dit'.",
+      "hint": "İki çizgi, sonra bir nokta — 'GAH-gah-dit'.",
       "examples": "Garden|Guitar|Galaxy"
     },
     "H": {
-      "hint": "Four quick dots in a row: like a giggle.",
+      "hint": "Peş peşe dört hızlı nokta — kıkırdama gibi.",
       "examples": "Harbor|Hello|Horizon"
     },
     "I": {
-      "hint": "Two short dots: brief and light.",
+      "hint": "İki kısa nokta — kısa ve hafif.",
       "examples": "Island|Ice|Igloo"
     },
     "J": {
-      "hint": "One dot, three dashes: starts short, stays long.",
+      "hint": "Bir nokta, üç çizgi — kısa başlar, uzun kalır.",
       "examples": "Jungle|Jupiter|Journey"
     },
     "K": {
-      "hint": "Dash dot dash: 'KAH-dit-DAH'.",
+      "hint": "Çizgi nokta çizgi — 'KAH-dit-DAH'.",
       "examples": "Kite|Koala|Kettle"
     },
     "L": {
-      "hint": "Dot dash dot dot: a lilting little run.",
+      "hint": "Nokta çizgi nokta nokta — hafif, salınan bir koşu.",
       "examples": "Lantern|Lighthouse|Lemon"
     },
     "M": {
-      "hint": "Two dashes: 'MAH-dah', slow and heavy.",
+      "hint": "İki çizgi — 'MAH-dah', yavaş ve ağır.",
       "examples": "Mountain|Moon|Music"
     },
     "N": {
-      "hint": "One dash, one dot: 'NAH-dit'.",
+      "hint": "Bir çizgi, bir nokta — 'NAH-dit'.",
       "examples": "Nest|North|Nova"
     },
     "O": {
-      "hint": "Three long dashes: the roundest, heaviest letter.",
+      "hint": "Üç uzun çizgi — en yuvarlak, en ağır harf.",
       "examples": "Ocean|Orbit|Oasis"
     },
     "P": {
-      "hint": "Dot dash dash dot: bookended by dots.",
+      "hint": "Nokta çizgi çizgi nokta — iki ucu noktalı.",
       "examples": "Puzzle|Planet|Piano"
     },
     "Q": {
-      "hint": "Dash dash dot dash: mostly long, one short.",
+      "hint": "Çizgi çizgi nokta çizgi — çoğu uzun, biri kısa.",
       "examples": "Quartz|Quest|Quiet"
     },
     "R": {
-      "hint": "Dot dash dot: a little arch shape.",
+      "hint": "Nokta çizgi nokta — küçük bir yay şekli.",
       "examples": "River|Rocket|Rainbow"
     },
     "S": {
-      "hint": "Three quick dots: 'dit-dit-dit', like a snake hiss.",
+      "hint": "Üç hızlı nokta — 'dit-dit-dit', yılan tıslaması gibi.",
       "examples": "Sunset|Silver|Star"
     },
     "T": {
-      "hint": "A single dash: the longest, simplest sound.",
+      "hint": "Tek bir çizgi — en uzun, en basit ses.",
       "examples": "Tree|Thunder|Torch"
     },
     "U": {
-      "hint": "Dot dot dash: two short, one long.",
+      "hint": "Nokta nokta çizgi — iki kısa, bir uzun.",
       "examples": "Umbrella|Universe|Uphill"
     },
     "V": {
-      "hint": "Dot dot dot dash: Beethoven's Fifth Symphony.",
+      "hint": "Nokta nokta nokta çizgi — Beethoven'ın Beşinci Senfonisi.",
       "examples": "Valley|Violet|Voyage"
     },
     "W": {
-      "hint": "Dot dash dash: starts short, ends long.",
+      "hint": "Nokta çizgi çizgi — kısa başlar, uzun biter.",
       "examples": "Waterfall|Wonder|Willow"
     },
     "X": {
-      "hint": "Dash dot dot dash: long, short, short, long.",
+      "hint": "Çizgi nokta nokta çizgi — uzun, kısa, kısa, uzun.",
       "examples": "Xylophone|Xenon"
     },
     "Y": {
-      "hint": "Dash dot dash dash: mostly dashes.",
+      "hint": "Çizgi nokta çizgi çizgi — çoğu çizgi.",
       "examples": "Yellow|Yonder|Yoga"
     },
     "Z": {
-      "hint": "Dash dash dot dot: heavy start, light end.",
+      "hint": "Çizgi çizgi nokta nokta — ağır başlangıç, hafif son.",
       "examples": "Zephyr|Zigzag|Zenith"
     },
-    "fallbackHint": "No mnemonic yet for this symbol."
+    "fallbackHint": "Bu sembol için henüz ipucu yok."
   },
   "aiChat": {
     "openLabel": "AI asistanını aç",
@@ -697,5 +782,206 @@
     "clearChat": "Sohbeti temizle",
     "disclaimer": "Yanıtlar hatalı olabilir. Kendi API anahtarınızı ve kotanızı kullanır.",
     "title": "AI Assistant"
+  },
+  "academy": {
+    "title": "Mors Akademisi",
+    "description": "Yapılandırılmış müfredat aşamaları, canlı telgraf tuş stüdyosu, QSO telsiz teması simülatörü ve PARIS zamanlama laboratuvarı.",
+    "tabs": {
+      "curriculum": "Müfredat",
+      "keyer": "Tuş Stüdyosu",
+      "qso": "QSO Telsiz",
+      "timing": "Zamanlama Laboratuvarı"
+    },
+    "curriculumOverviewTitle": "Ustalık yol haritası",
+    "curriculumOverviewSummary": "{{total}} sembolden {{mastered}} tanesi ustalaşıldı (en az 3 denemede ≥%80 doğruluk).",
+    "launchFocusedDrill": "Odaklı Alıştırmayı Başlat",
+    "stageMastered": "Ustalaşıldı",
+    "drillStage": "Alıştırma Aşaması",
+    "stages": {
+      "foundations": {
+        "title": "Temeller ve Sinyal Ritmi",
+        "description": "İçsel dit/dah kas hafızası oluşturmak için tek ve iki öğeli dayanakları ustalaş."
+      },
+      "coreLetters": {
+        "title": "Temel Yüksek Frekanslı Harfler",
+        "description": "Yüksek frekanslı İngilizce ve uluslararası telsiz yapı taşları."
+      },
+      "extendedAlpha": {
+        "title": "Genişletilmiş Koch Alfabesi",
+        "description": "Koch alfabesi ilerlemesini tamamla ve benzer sesli çiftleri ayırt et."
+      },
+      "digitsProsigns": {
+        "title": "Rakamlar ve Operasyonel Noktalama",
+        "description": "Sayısal sinyal raporları, QTH koordinatları ve prosedür noktalaması."
+      },
+      "operatorFluency": {
+        "title": "Operatör Akıcılığı ve Zihinden Kopyalama",
+        "description": "Görsel çeviri olmadan 25 WPM'de akıcı ritmik alış geliştir."
+      }
+    },
+    "keyer": {
+      "title": "Canlı Telgraf Tuşu ve Ritim Osiloskobu",
+      "subtitle": "Mors'u doğrudan boşluk tuşu veya dokunma/fare ile yaz ya da çift iambik palet kullan (. / -).",
+      "straightKey": "Düz Tuş",
+      "iambicPaddle": "İambik Palet",
+      "pulseTrace": "Darbe Zamanlama Kapsamı",
+      "emptyTrace": "Tuş ritmini kaydetmek için Boşluk Tuşuna bas veya aşağıya dokun.",
+      "keyingActive": "Gönderiliyor…",
+      "holdToKey": "Yazmak için Boşluk Tuşunu Basılı Tut veya Buraya Bas",
+      "straightHint": "Kısa basış = dit (1u) · Uzun basış = dah (3u) · Harfler arasında otomatik boşluk",
+      "liveDecode": "Canlı Çözülen Tampon",
+      "letterGap": "+ Harf Boşluğu",
+      "wordGap": "+ Kelime Boşluğu",
+      "metricsTitle": "Telemetri",
+      "actualSpeed": "Ölçülen Hız",
+      "rhythmScore": "Ritim Tutarlılığı",
+      "targetSpeed": "Referans Hız"
+    },
+    "qso": {
+      "listenTransmission": "İstasyonu Al",
+      "rxSignal": "RX Monitörü",
+      "hideRx": "Metni Gizle",
+      "revealRx": "Metni Göster",
+      "hint": "İpucu",
+      "audioHiddenNotice": "Yalnızca sesli zihinden kopyalama modu etkin. Dikkatle dinle veya kontrol etmek için Metni Göster'e bas.",
+      "yourReplyLabel": "CW Yanıtın",
+      "transmitReply": "Yanıtı Gönder",
+      "contactConfirmed": "QSO onaylandı — temiz görüşme!",
+      "partialCopy": "Kısmi görüşme (%{{score}} eşleşti)",
+      "expectedFormat": "Standart görüşme",
+      "bandControls": "Alıcı Kontrolleri",
+      "stationSpeed": "İstasyon Hızı",
+      "qrmStatic": "HF Bant Paraziti (QRM)",
+      "scenarioList": "Temas Senaryoları",
+      "scenarios": {
+        "cq": {
+          "title": "CQ Çağrısını Yanıtlama",
+          "context": "W1AW istasyonu tüm istasyonları çağırıyor. Standart prosedürle yanıtla."
+        },
+        "rst": {
+          "title": "Sinyal Raporu ve QTH",
+          "context": "Alışı onayla ve 599 sinyal raporu gönder."
+        },
+        "qrs": {
+          "title": "Daha Yavaş Hız İste (QRS)",
+          "context": "Operatör hızlı gönderiyor. Nazikçe yavaşlamasını iste."
+        },
+        "sota": {
+          "title": "Portatif SOTA Zirve Teması",
+          "context": "Portatif dağ istasyonu EP3MJ/P ile hızlı bir raporla görüş."
+        },
+        "signoff": {
+          "title": "Kapanış (73 SK)",
+          "context": "Telsiz temasını standart prosignlerle temiz şekilde kapat."
+        }
+      }
+    },
+    "timing": {
+      "title": "PARIS Zamanlaması ve Farnsworth Fiziği",
+      "subtitle": "Öğeler, harfler ve kelimeler arasındaki tam milisaniye oranlarını keşfet.",
+      "elementGap": "Öğe Aralığı",
+      "letterGap": "Harf Aralığı",
+      "wordGap": "Kelime Aralığı",
+      "samplePhrase": "Örnek ifade",
+      "parameters": "Zamanlama Parametreleri"
+    }
+  },
+  "coach": {
+    "title": "Günlük Koç",
+    "subtitle": "Yaklaşık 10 dakika: ısınma, tekrar, dinleme, telsiz ve gönderme.",
+    "open": "Günlük Koçu Aç",
+    "close": "Kapat",
+    "start": "Oturumu Başlat",
+    "continue": "Oturuma Devam Et",
+    "doneToday": "Bugünün oturumu tamamlandı. Yarın tekrar gel.",
+    "startAnother": "Yeni bir oturum başlat",
+    "planTitle": "Bugünün planı",
+    "stepWarmup": "Isınma",
+    "stepWarmupDesc": "En zayıf harflerini dinle ve yaz.",
+    "stepReview": "Aralıklı tekrar",
+    "stepReviewDesc": "Bugün tekrarı gelen harfler.",
+    "stepListen": "Dinleyerek kopyalama",
+    "stepListenDesc": "Harf gruplarını metin olmadan dinle. Zihinden kopyalama alıştırması.",
+    "stepRadio": "Telsiz kopyası",
+    "stepRadioDesc": "Gerçek bir çağrıdan çağrı işareti ve sinyal raporu kopyala.",
+    "stepSend": "Gönderme",
+    "stepSendDesc": "Harfi tuşla gönder ve ritmini kontrol et.",
+    "task": "Görev {{n}} / {{total}}",
+    "play": "Yeniden çal",
+    "promptLetter": "Dinle ve harfi yaz",
+    "promptWord": "Dinle ve harf grubunu yaz",
+    "promptCallsign": "Çağrıdan çağrı işaretini kopyala",
+    "promptReport": "Sinyal raporunu kopyala",
+    "promptSend": "Bu harfi Mors ile gönder",
+    "answerPlaceholder": "Duyduğunu yaz",
+    "check": "Kontrol Et",
+    "skip": "Atla",
+    "showAnswer": "Cevabı göster",
+    "correct": "Doğru!",
+    "incorrect": "Tam değil. Cevap: {{answer}}.",
+    "next": "Sonraki",
+    "finish": "Bitir",
+    "sessionDone": "Oturum tamam. XP ve ilerleme kaydedildi.",
+    "keyGood": "İyi zamanlama",
+    "keyLong": "Biraz uzun (+{{percent}} %)",
+    "keyShort": "Biraz kısa (-{{percent}} %)",
+    "tapToSend": "Her öğe için nokta ya da çizgiye bas. Çizgi için biraz daha basılı tut.",
+    "reportTitle": "Haftalık rapor",
+    "reportSessions": "Oturumlar",
+    "reportAvgWpm": "Ortalama hız",
+    "reportAccuracy": "Doğruluk",
+    "reportActiveDays": "Aktif günler",
+    "reportWeakest": "En zayıf harfler",
+    "reportDue": "Tekrarı gelenler",
+    "goalReview": "Sonraki hedef: tekrarı gelen {{count}} harfi çalış.",
+    "goalPractice": "Sonraki hedef: bugün bir oturum tamamla.",
+    "goalKeep": "Sonraki hedef: serini koru ve %90 doğruluğu tut.",
+    "missionsTitle": "Haftalık görevler",
+    "missionDays": "{{n}} farklı günde pratik yap",
+    "missionSessions": "{{n}} koç oturumu tamamla",
+    "missionCorrect": "{{n}} görevi doğru yanıtla",
+    "claim": "{{xp}} XP al",
+    "claimed": "Alındı",
+    "challengeTitle": "Haftalık meydan okuma",
+    "challengeDesc": "Bu haftanın kodunu bir arkadaşınla paylaş. Önce doğruluk, sonra doğru cevap sayısı kazanır.",
+    "challengeCode": "Kodun",
+    "challengeCopy": "Kodu kopyala",
+    "challengeCopied": "Kopyalandı",
+    "challengeInput": "Arkadaşının kodunu yapıştır",
+    "compare": "Karşılaştır",
+    "challengeWin": "Bu hafta sen kazandın!",
+    "challengeLose": "Arkadaşın önde. Bu hafta tekrar dene.",
+    "challengeDraw": "Berabere.",
+    "challengeInvalid": "Bu kod bu hafta için geçerli değil.",
+    "challengeNeedData": "Kodunu almak için bir görev tamamla.",
+    "storyTitle": "Hikaye kampanyası",
+    "storyDesc": "Uzak bir aktarma hattını bölüm bölüm onaran operatörsün.",
+    "storyCurrent": "Şu anki bölüm",
+    "storyGoLesson": "{{char}} dersini aç",
+    "story0Title": "Bölüm 1: İlk Temas",
+    "story0Desc": "K, M, U, R, E çapalarını öğren ve sinyalin canlanmasını dinle.",
+    "story1Title": "Bölüm 2: Çekirdek Ekip",
+    "story1Desc": "Sık harfleri kur ve hattı sağlam tut.",
+    "story2Title": "Bölüm 3: Uzun Gece",
+    "story2Desc": "Alfabeyi genişlet ve benzer sesli harfleri ayır.",
+    "story3Title": "Bölüm 4: Fırtınada Rakamlar",
+    "story3Desc": "Konum raporu için rakam ve prosedür işaretlerini kopyala.",
+    "story4Title": "Bölüm 5: Tam Sinyal",
+    "story4Desc": "Bakmadan hızla kopyala. Hat tamamen geri geldi.",
+    "listenOnly": "Cevap verene kadar metin gösterilmez",
+    "speedLabel": "Ses {{wpm}} WPM, aralar {{gap}} WPM gibi",
+    "leaderTitle": "Haftalık sıralama",
+    "leaderDesc": "Skorunu ortak haftalık panoya yayınla. Önce yüksek doğruluk, sonra daha çok doğru cevap üstte.",
+    "leaderName": "Adın",
+    "leaderPublish": "Skorumu yayınla",
+    "leaderPublishing": "Yayınlanıyor…",
+    "leaderPublished": "Skorun panoda.",
+    "leaderRefresh": "Yenile",
+    "leaderEmpty": "Bu hafta henüz skor yok. İlk sen ol.",
+    "leaderError": "Sıralamaya ulaşılamadı. Bağlantını kontrol et ve tekrar dene.",
+    "leaderYou": "Sen",
+    "leaderNoScore": "Önce bir göreve cevap ver, sonra skorunu yayınla.",
+    "leaderAnon": "Anonim",
+    "leaderScore": "%{{accuracy}} · {{correct}} doğru"
   }
 }

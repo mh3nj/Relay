@@ -1,216 +1,185 @@
 <div align="center">
 
-  <img src="docs/images/banner.png" alt="Relay — Morse code learning platform banner" width="100%" />
+  <img src="public/icons/Relay-1.png" alt="Relay app icon" width="104" />
 
   <h1>Relay</h1>
 
-  <p><strong>Learn Morse. Hear the signal. Build the skill.</strong></p>
-  <p>An offline-first Morse code learning platform for structured lessons, deliberate practice, audio tools, games, and progress tracking.</p>
+  <p><strong>Learn Morse code by ear, key by hand, and track the progress.</strong></p>
+  <p>A local-first Morse code academy and CW signal workbench for the web and Android.</p>
 
   <p>
-    <a href="https://github.com/mh3nj/Relay/actions/workflows/ci.yml"><img src="https://github.com/mh3nj/Relay/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status" /></a>
-    <a href="https://github.com/mh3nj/Relay/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-custom-lightgrey.svg" alt="Custom license" /></a>
-    <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white" alt="TypeScript" /></a>
-    <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" alt="React" /></a>
-    <a href="https://github.com/mh3nj/Relay/issues"><img src="https://img.shields.io/github/issues/mh3nj/Relay" alt="GitHub issues" /></a>
-    <a href="https://github.com/mh3nj/Relay/commits/main"><img src="https://img.shields.io/github/last-commit/mh3nj/Relay" alt="Last commit" /></a>
+    <img src="https://img.shields.io/badge/version-3.0.0-blue" alt="Version 3.0.0" />
+    <img src="https://img.shields.io/badge/React-18-149ECA" alt="React 18" />
+    <img src="https://img.shields.io/badge/TypeScript-5.6-3178C6" alt="TypeScript 5.6" />
+    <img src="https://img.shields.io/badge/Flutter-3-02569B" alt="Flutter 3" />
+    <img src="https://img.shields.io/badge/license-source--available-orange" alt="Source-available license" />
   </p>
 
-  <p>
-    <a href="https://github.com/mh3nj/Relay/issues">Issues</a> ·
-    <a href="SECURITY.md">Security</a> ·
-    <a href="docs/PRIVACY.md">Privacy & data</a> ·
-    <a href="CONTRIBUTING.md">Contributing</a>
-  </p>
 </div>
 
----
+Relay ships as a React web app and a Flutter Android app built on one data model. Both apps use the same storage keys, snapshot format, 42 colour themes and 11 languages, so a learner can start on a desktop browser, continue on a phone, and move progress with a JSON backup or an optional LAN sync server.
 
-## Links
+There is no account, no telemetry and no backend of our own. Lessons, practice, games and the Daily Coach work offline. The shared weekly leaderboard is the only online feature, and it runs only when the learner publishes or refreshes a score.
 
-
-[Live Demo](https://relay-woad-theta.vercel.app/)
-
-[Landing Page](https://mh3nj.github.io/Relay/relay-landing.html)
-
----
-
-## Overview
-
-Relay is a browser-based Morse code learning environment built around a repeatable loop: learn a signal, practise recognition or transmission, review difficult material, and use progress history to guide the next session.
-
-It goes beyond a simple text-to-Morse converter by bringing lessons, practice drills, games, audio decoding, a reference encyclopedia, and personal progress into one installable Progressive Web App (PWA).
-
-> **Project status:** The source code, screenshots, and demo recording are available in this repository. The hosted demo and static landing page are linked above; build and deployment behavior can vary by hosting environment.
-
+![Relay dashboard on the web](docs/images/screenshots/web-dashboard.png)
 
 ## Features
 
-| Area | What it offers |
+| Area | What it does |
 | --- | --- |
-| **Learn** | Incremental character learning, Koch-style progression, mnemonic aids, and signal exploration |
-| **Practice** | Speed, endless, flashcard, hear-and-type, memory, read-and-type, and translation drills |
-| **Games** | Morse Invaders, Signal Rush, Decode & Translate, Morse Match, and Emergency Relay |
-| **Translator** | Text/Morse conversion, custom dictionaries, and export tools |
-| **Audio tools** | Audio-file decoding, signal analysis, Morse audio playback, and WAV generation |
-| **Progress** | XP, levels, streaks, badges, character mastery, review scheduling, mistake tracking, and WPM trends |
-| **Reference** | Searchable character information and prosigns |
-| **Personalisation** | Multiple interface languages, light/dark themes, audio and timing controls, and accessibility preferences |
-| **Offline-first design** | PWA installation and cached app resources after the app has been loaded successfully |
-| **Data portability** | Browser-local persistence and JSON backup/import tools |
-| **Optional AI helper** | User-configured provider integration; separate from the core local learning workflow |
+| Academy | Five-stage Koch roadmap, straight key and dual-paddle keyer studio, QSO radio contacts and a PARIS/Farnsworth timing lab |
+| Learn | Step-by-step lessons with 20 WPM characters and 10 WPM gaps, mnemonics, flashcards and the Morse tree explorer |
+| Practice | Hear and type, read and type, speed runs, memory mode, endless drill and confusion-pair tracking |
+| Daily Coach | A guided session in five phases: warm-up, spaced review, listening, radio copy and sending with key timing feedback |
+| Weekly leaderboard | Publish the week's accuracy to a shared board and compare ranks from the web and Android apps |
+| Translator and audio | Translation for 13 writing systems, custom dictionaries, WAV export and in-browser audio decoding |
+| Games | Morse Invaders, Signal Rush, Morse Match, Decode and Translate, and Emergency Relay |
+| Progress | XP, levels, streaks, badges, mastery grid, mistake notebook, calendar heatmap and WPM trend |
+| Encyclopedia | Searchable ITU and prosign reference, character artwork and a printable reference PDF |
+| Themes and languages | 42 colour themes and 11 languages, with full right-to-left layouts for Persian and Arabic |
+| Backup and sync | JSON export and import, clipboard backup, auto backup, a folder the learner picks, and optional LAN sync |
 
-Feature availability and browser behavior can vary by environment. Audio decoding depends on recording quality and signal conditions; it should not be treated as guaranteed for every file.
+## Screenshots
 
-## Screenshots and demo
+All screenshots were captured from the current builds at 1440 x 900 for the web and on a 1080 x 2400 Android emulator for the app.
 
-[▶ Watch the Relay demo (WebM)](https://github.com/user-attachments/assets/7fdf93a5-1998-49e1-8e85-defeb73d13eb)
+### Web
 
+| Dashboard | Academy | Daily Coach |
+| --- | --- | --- |
+| ![Web dashboard](docs/images/screenshots/web-dashboard.png) | ![Web Academy](docs/images/screenshots/web-academy.png) | ![Web Daily Coach plan](docs/images/screenshots/web-coach-plan.png) |
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/dashboard.png" alt="Relay Dashboard Interface" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/encyclopedia.png" alt="Morse Code Encyclopedia" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/games.png" alt="Morse Code Learning Games" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/learn.png" alt="Interactive Learning Modules" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/practice.png" alt="Morse Code Practice Tools" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/progress-analytics.png" alt="Progress and Analytics Tracking" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/settings.png" alt="App Settings and Preferences" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/translator.png" alt="Text to Morse Code Translator" loading="lazy" style="max-width: 100%; height: auto;" />
-    </td>
-  </tr>
-</table>
+| Weekly leaderboard | Progress | Settings |
+| --- | --- | --- |
+| ![Web weekly leaderboard](docs/images/screenshots/web-leaderboard.png) | ![Web progress](docs/images/screenshots/web-progress.png) | ![Web settings](docs/images/screenshots/web-settings.png) |
 
-## Privacy and data handling
+| Learn | Practice | Translator |
+| --- | --- | --- |
+| ![Web Learn](docs/images/screenshots/web-learn.png) | ![Web Practice](docs/images/screenshots/web-practice.png) | ![Web Translator](docs/images/screenshots/web-translator.png) |
 
-Relay is designed to work without a Relay account or application-owned backend in the supplied source. Application data is primarily stored in the browser, and backup/export tools are available for portability.
+| Games | Encyclopedia | Coach session |
+| --- | --- | --- |
+| ![Web Games](docs/images/screenshots/web-games.png) | ![Web Encyclopedia](docs/images/screenshots/web-encyclopedia.png) | ![Web Coach session](docs/images/screenshots/web-coach-session.png) |
 
-Important distinctions:
+The leaderboard, progress and Coach screenshots use sample learner data for the picture.
 
-- Browser-local storage is associated with the browser profile and origin; clearing site data can remove it.
-- Private/incognito sessions, browser storage limits, and device loss can affect persistence.
-- Optional AI features require network access and send the relevant request to the provider configured by the user. Review that provider's policies before enabling it.
-- Do not place secrets, passwords, or sensitive personal information in custom dictionaries, prompts, or backups.
-- This repository's privacy guide describes the intended behavior and should be checked against the exact release build.
+### Android
 
-Read [Privacy & data](docs/PRIVACY.md) for more detail.
+| Dashboard | Academy | Daily Coach | Settings |
+| --- | --- | --- | --- |
+| ![Android dashboard](docs/images/screenshots/android-dashboard.png) | ![Android Academy](docs/images/screenshots/android-academy.png) | ![Android Daily Coach](docs/images/screenshots/android-coach.png) | ![Android settings](docs/images/screenshots/android-settings.png) |
 
-## Technology
+## Getting started
 
-The supplied project is built with:
+### Web app
 
-- React and TypeScript
-- Vite
-- Tailwind CSS
-- React Router
-- i18next / react-i18next
-- IndexedDB utilities through idb
-- Vitest and Testing Library
-- Vite PWA tooling
-
-The exact scripts and dependency versions are recorded in `package.json` and `package-lock.json`.
-
-## Run locally
-
-Prerequisites: a current Node.js LTS release compatible with the Vite version in the lockfile, plus npm.
+Requirements: a current Node.js LTS release (tested on Node 26) and npm.
 
 ```bash
-git clone https://github.com/mh3nj/Relay.git
-cd Relay
-npm ci
-npm run dev
+npm install
+npm run dev       # development server on port 3000
+npm test          # bundles and runs the web test suites
+npm run lint      # TypeScript check (tsc --noEmit)
+npm run build     # type check and production build in dist/
+npm run preview   # serve the production build on port 3000
 ```
 
-Vite prints the local development URL in the terminal. Open that URL in a modern browser.
+The development and preview scripts bind to all network interfaces so a phone on the same network can open the app with the computer's address.
 
-### Available scripts
+To point the leaderboard at another JSON bin, set `VITE_LEADERBOARD_BIN_ID` and `VITE_LEADERBOARD_BIN_KEY` at build time.
+
+### LAN sync server (optional)
 
 ```bash
-npm run dev       # Start the local development server
-npm run build     # Type-check and create a production build
-npm run preview   # Preview the production build locally
-npm test          # Run the test suite once
-npm run test:watch
-npm run lint
+npm run sync      # node sync-server.mjs
 ```
 
-Run verification from a clean checkout before treating a build as release-ready. Results may depend on the installed Node.js/npm versions and the environment.
+The server listens on HTTP port `3001` and announces itself over UDP port `41234`. Each launch creates a random bearer token and prints it with the local address. Enter the address and token in Settings, LAN Sync on both devices. The snapshot is stored in `sync-data.json` next to the server.
 
-## Production build
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| `SYNC_PORT` | `3001` | HTTP port |
+| `SYNC_UDP_PORT` | `41234` | UDP discovery port |
+| `SYNC_DATA` | `sync-data.json` | Snapshot file |
+| `SYNC_TOKEN` | random per launch | Fixed bearer token |
+
+Run the server only on a network you trust. It has no user accounts and uses one shared token.
+
+### Android app
+
+The Flutter project builds the Android app at version `3.0.0+1` with package name `com.relay.relay`. It mirrors the web screens and shares the same storage keys and snapshot format. The Android source lives in its own repository at [github.com/mh3nj/Relay-mobile](https://github.com/mh3nj/Relay-mobile).
 
 ```bash
-npm ci
-npm run build
-npm test
-npm run lint
+cd flutter
+flutter pub get
+flutter analyze
+flutter test
+flutter build apk --release
 ```
 
-The production output is generated in `dist/` and is not intended to be committed. Deployment needs to serve the built files and correctly handle client-side routes; verify direct-route refreshes, PWA behavior, and offline reloads on the actual hosting provider.
+The release APK is written to `build/app/outputs/flutter-apk/app-release.apk`. To use another leaderboard bin, pass `--dart-define=LEADERBOARD_BIN_ID=...` and `--dart-define=LEADERBOARD_BIN_KEY=...` to the build.
 
-## Data and backup
+There is no desktop build. The web app runs in a desktop or mobile browser, and Relay for Android runs on Android devices.
 
-Use Relay's in-app backup/export controls to keep a separate copy of important learning data. Store exported backups somewhere safe: browser storage is not a substitute for a backup, and imported JSON should only come from sources you trust.
+## Project layout
 
-## Architecture notes
+```text
+.
+├── src/
+│   ├── core/            domain engines, storage, sync, coach and leaderboard logic, plus tests
+│   ├── screens/         one screen per tab and the Daily Coach screen
+│   ├── components/      app shell, navigation and logo
+│   ├── i18n/            i18next setup and 11 locale files
+│   └── theme/           42 colour palettes
+├── public/              icons, branding and artwork
+├── docs/
+│   ├── case-studies/    portfolio case study, studio case study and the template
+│   ├── images/          screenshots used in the docs
+│   └── PRIVACY.md       what stays on the device and what leaves it
+├── scripts/run-tests.mjs
+├── src/**/*.test.ts     web test suites
+├── sync-server.mjs      optional LAN sync relay
+├── package.json
+└── vite.config.ts
+```
 
-The codebase separates user-interface features from reusable learning, audio, and persistence logic. Relevant areas include:
+## Tests
 
-- `src/lib/` — Morse utilities, learning/practice logic, progress, backup, audio, and related helpers
-- `src/components/` — reusable UI components
-- `src/i18n/` — locale setup and translation resources
-- `public/` — static assets and PWA resources
+| Target | Command | Current result |
+| --- | --- | --- |
+| Web | `npm test` | 8 test files, 41 tests passing |
+| Android (Flutter) | `flutter test` in the Flutter project | 40 tests passing, 3 skipped (sync server checks that need a running server) |
+| Types | `npm run lint` | passes with strict TypeScript |
+| Static analysis | `flutter analyze` | 0 errors, 0 warnings |
 
-These paths are an orientation guide, not a guarantee that every feature is isolated to a single module.
+The web suites cover Academy timing and keyer classification, mastery, Daily Coach planning and grading, leaderboard ranking and publish flow, keyboard shortcuts, palettes, character artwork mapping and locale key parity. The Flutter tests cover the ported core, Daily Coach and leaderboard with the same expected values.
 
-## Language and accessibility
+## Architecture
 
-Relay includes multiple locale resources, including right-to-left language support. Translation completeness and accessibility should be validated against the actual UI, keyboard navigation, screen-reader behavior, zoom, and reduced-motion preferences before each release.
+Domain rules live in pure modules under `src/core/` and their Flutter ports under `lib/core/`. The screens subscribe to those modules, and platform adapters handle storage (`localStorage` on web, `SharedPreferences` on Android), audio and files. This keeps the rules testable without a browser or a widget tree, and it keeps both apps on the same behaviour.
 
-## License and permitted use
+Snapshots use one format across platforms: `{ schemaVersion: 2, app: "relay", exportedAt, data }`. Network and backup bookkeeping keys stay out of snapshots.
 
-Relay is **source-available under a custom personal-use and non-commercial sharing license**. This is not an OSI-approved open-source license.
+The weekly leaderboard is one small public JSON document on `jsonstorage.com`. The document keeps 50 entries for each of the last 10 weeks, is validated on every read, and merges scores by device id. The bin write key ships in the client, so the board is public and trust-based. Read [PRIVACY.md](docs/PRIVACY.md) and [SECURITY.md](SECURITY.md) for the details.
 
-The license permits personal learning, private modifications, and conditional non-commercial sharing. Commercial use, paid hosting, and commercial redistribution require prior written permission from the copyright holder.
+## Documentation
 
-Read [LICENSE](LICENSE) before using, copying, modifying, or sharing the project. Third-party dependencies and assets may have separate terms; see [Third-party notices](THIRD_PARTY_NOTICES.md). The custom license should receive qualified legal review before being relied on for enforcement.
+- [Technical case study](docs/case-studies/case-study-portfolio.md): architecture, algorithms, bugs found in testing and the fixes.
+- [Studio case study](docs/case-studies/case-study-studio.md): shorter product overview for clients and studios.
+- [Case study template](docs/case-studies/case-study-template.md): the section structure used for both documents.
+- [Privacy and data handling](docs/PRIVACY.md)
+- [Changelog](CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-Commercial licensing: [anoushzadparsi@gmail.com](mailto:anoushzadparsi@gmail.com).
+## License
 
-## Contributing
+Relay is source-available under the Relay Personal-Use and Non-Commercial Sharing License. It is not an OSI-approved open-source license. Read [LICENSE](LICENSE) before you use, copy, modify or share the project. Commercial licensing requests go to anoushzadparsi@gmail.com.
 
-Contributions are welcome for review, but submission does not guarantee acceptance. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Keep changes focused, explain the problem being solved, and include tests where appropriate.
+Third-party packages, fonts and assets keep their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-## Security
+## Credits
 
-Please do not publish exploitable vulnerabilities, API keys, or private user data in public issues. See [SECURITY.md](SECURITY.md) for the reporting process.
-
-## Support and feedback
-
-Use [GitHub Issues](https://github.com/mh3nj/Relay/issues) for reproducible bugs and feature suggestions. Include browser/OS details and clear reproduction steps, but remove personal data and secrets from reports.
-
----
-
-<div align="center">
-  <sub>Built for patient practice, clear signals, and steady progress.</sub>
-</div>
+Developed by Mohsen Jafari ([mh3n.com](https://mh3n.com)) from Dahgan ([dahgan.com](https://dahgan.com)), with brand identity by Parsegan ([parsegan.com](https://parsegan.com)).

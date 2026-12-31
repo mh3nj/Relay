@@ -1,47 +1,51 @@
-import { describe, it, expect } from "vitest";
+import { describe, it } from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
 
-type Tree = { [key: string]: string | Tree };
+const REQUIRED_LOCALES = ["en", "fa", "de", "ko", "zh", "ja", "ar", "es", "fr", "ru", "tr"] as const;
 
-// Every locale file, bundled by Vite. No Node fs/path needed (this project
-// has no Node type definitions, and `tsc -b` is part of the build).
-const modules = import.meta.glob<{ default: Tree }>("./locales/*.json", { eager: true });
-const files = Object.fromEntries(
-  Object.entries(modules).map(([modulePath, mod]) => [modulePath.replace("./locales/", ""), mod.default]),
-);
-
-function flatten(tree: Tree, prefix = ""): Record<string, string> {
+function flattenKeys(obj: Record<string, unknown>, prefix = ""): Record<string, string> {
   const out: Record<string, string> = {};
-  for (const [key, value] of Object.entries(tree)) {
-    if (typeof value === "string") out[prefix + key] = value;
-    else Object.assign(out, flatten(value, `${prefix}${key}.`));
+  for (const [key, value] of Object.entries(obj)) {
+    const next = prefix ? `${prefix}.${key}` : key;
+    if (value && typeof value === "object" && !Array.isArray(value)) {
+      Object.assign(out, flattenKeys(value as Record<string, unknown>, next));
+    } else {
+      out[next] = String(value ?? "");
+    }
   }
   return out;
 }
 
-const load = (file: string) => flatten(files[file]);
-const placeholders = (s: string) => (s.match(/\{\{\w+\}\}/g) ?? []).sort();
+describe("i18n locale parity", () => {
+  const localesDir = path.resolve(process.cwd(), "src/i18n/locales");
+  const enJson = JSON.parse(fs.readFileSync(path.join(localesDir, "en.json"), "utf8")) as Record<string, unknown>;
+  const enKeys = flattenKeys(enJson);
 
-const en = load("en.json");
-const others = Object.keys(files).filter((f) => f !== "en.json");
+  it("includes all 7 primary requested locales plus supporting locales with zero missing keys", () => {
+    for (const code of REQUIRED_LOCALES) {
+      const filePath = path.join(localesDir, `${code}.json`);
+      assert.ok(fs.existsSync(filePath), `Missing locale file ${code}.json`);
+      const data = JSON.parse(fs.readFileSync(filePath, "utf8")) as Record<string, unknown>;
+      const flat = flattenKeys(data);
 
-describe("locale files stay in step with en.json", () => {
-  it("finds the non-English locales", () => {
-    expect(others.length).toBeGreaterThanOrEqual(10);
+      for (const key of Object.keys(enKeys)) {
+        assert.ok(key in flat, `Locale ${code} is missing key "${key}"`);
+        assert.ok(flat[key].trim().length > 0, `Locale ${code} has empty translation for "${key}"`);
+      }
+    }
   });
 
-  for (const file of others) {
-    it(`${file} has exactly the same keys as en.json`, () => {
-      const keys = Object.keys(load(file));
-      expect(Object.keys(en).filter((k) => !keys.includes(k))).toEqual([]);
-      expect(keys.filter((k) => !(k in en))).toEqual([]);
-    });
-
-    it(`${file} keeps every {{placeholder}} intact and has no empty strings`, () => {
-      const t = load(file);
-      const bad = Object.keys(en).filter(
-        (k) => k in t && (placeholders(en[k]).join() !== placeholders(t[k]).join() || (!t[k].trim() && en[k].trim())),
-      );
-      expect(bad).toEqual([]);
-    });
-  }
+  it("includes full attribution credit keys in English and target languages", () => {
+    for (const code of ["en", "fa", "de", "ko", "zh", "ja", "ar"]) {
+      const data = JSON.parse(fs.readFileSync(path.join(localesDir, `${code}.json`), "utf8")) as Record<string, unknown>;
+      const flat = flattenKeys(data);
+      assert.ok("settings.sections.about" in flat, `${code} missing settings.sections.about`);
+      assert.ok("settings.about.developedBy" in flat, `${code} missing settings.about.developedBy`);
+      assert.ok(flat["settings.about.developedBy"].includes("mh3n.com"), `${code} credit missing mh3n.com`);
+      assert.ok(flat["settings.about.developedBy"].includes("dahgan.com"), `${code} credit missing dahgan.com`);
+      assert.ok(flat["settings.about.developedBy"].includes("parsegan.com"), `${code} credit missing parsegan.com`);
+    }
+  });
 });

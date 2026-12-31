@@ -1,14 +1,9 @@
 # Support
 
-For bugs and reproducible problems, use [GitHub Issues](https://github.com/mh3nj/Relay/issues) once issue reporting is enabled for the repository.
+For bugs and reproducible problems, open an issue at [github.com/mh3nj/relay/issues](https://github.com/mh3nj/relay/issues).
 
-Before opening a report:
+Include the platform (web browser and version, or Android version and device), the steps to reproduce, the expected result and the actual result. Remove tokens, backups, snapshots and personal data from reports.
 
-- Check whether the problem is already reported.
-- Include the browser and operating system, steps to reproduce, expected behavior, and actual behavior.
-- Mention whether the issue occurs online, offline, or in an installed PWA window.
-- Remove API keys, private backups, personal data, and sensitive logs.
+Security problems go through the private route in [SECURITY.md](SECURITY.md).
 
-Use the private reporting route in `SECURITY.md` for security concerns. General issues are not a private channel.
-
-Relay is maintained by an individual. There is no promised response time, support SLA, or guarantee that every report will be resolved.
+Relay is maintained by one person. There is no promised response time.

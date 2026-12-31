@@ -12,7 +12,8 @@
     "progress": "进度",
     "encyclopedia": "百科",
     "settings": "设置",
-    "freeForever": "永久免费"
+    "freeForever": "永久免费",
+    "academy": "学院"
   },
   "common": {
     "copy": "复制",
@@ -52,30 +53,33 @@
     "chartRange": "图表范围",
     "clearTranslation": "清除翻译",
     "reviewWeakSymbols": "复习所有薄弱符号",
-    "percent": "{{percent}} percent",
-    "less": "less",
-    "more": "more",
-    "requestFailed": "Request failed.",
-    "rangeWeek": "1W",
-    "rangeMonth": "1M",
-    "rangeAll": "ALL",
-    "daySun": "Sun",
-    "dayMon": "Mon",
-    "dayTue": "Tue",
-    "dayWed": "Wed",
-    "dayThu": "Thu",
-    "dayFri": "Fri",
-    "daySat": "Sat",
-    "eg": "e.g.",
-    "playMorseFor": "Play Morse for {{char}}"
+    "percent": "{{percent}}%",
+    "less": "少",
+    "more": "多",
+    "requestFailed": "请求失败。",
+    "rangeWeek": "1周",
+    "rangeMonth": "1个月",
+    "rangeAll": "全部",
+    "daySun": "日",
+    "dayMon": "一",
+    "dayTue": "二",
+    "dayWed": "三",
+    "dayThu": "四",
+    "dayFri": "五",
+    "daySat": "六",
+    "eg": "例如",
+    "playMorseFor": "播放 {{char}} 的摩斯电码",
+    "review": "复习",
+    "drill": "练习",
+    "send": "发送"
   },
   "errorBoundary": {
-    "description": "Relay遇到了意外错误。您已保存的进度未受影响。重新加载通常可以解决此问题。",
+    "description": "Relay遇到了意外错误。您已保存的进度未受影响——重新加载通常可以解决此问题。",
     "goHome": "前往仪表盘"
   },
   "dashboard": {
     "title": "仪表盘",
-    "description": "从上次停下的地方继续，看看有什么变化。",
+    "description": "追踪您的进度并继续掌握摩斯电码。",
     "startLearning": "开始学习",
     "streakDays": "连续{{count}}天",
     "welcomeBack": "欢迎回来，操作员。",
@@ -89,17 +93,18 @@
     "recentBadges": "最近获得的徽章",
     "locked": "未解锁：{{label}}",
     "speedProgression": "速度进度（WPM）",
-    "accuracyTooltip": "Accuracy: {{accuracy}}%",
+    "accuracyTooltip": "准确率：{{accuracy}}%",
     "greetingMorning": "早上好，操作员。",
     "greetingAfternoon": "下午好，操作员。",
     "greetingEvening": "晚上好，操作员。",
-    "challengeComplete": "做得好。今天的挑战已完成。",
+    "challengeComplete": "做得好——今天的挑战已完成。",
     "noSpeedDataYet": "该时间段内还没有计时练习。",
-    "playAGame": "玩一局游戏"
+    "playAGame": "玩一局游戏",
+    "weakEmpty": "还没有标记的字符 — 继续练习吧。"
   },
   "learn": {
     "title": "学习",
-    "description": "科赫方法课程，每次只增加一个字符，配有可重播的时序和音频。",
+    "description": "渐进式Koch教学法课程，包含动画字符构建、时序和波形回放。",
     "progress": "进度",
     "character": "字符",
     "signalAnalysis": "信号分析",
@@ -121,15 +126,15 @@
     "nextCharacter": "下一个字符",
     "masteryGate": {
       "progress": "需答对{{correct}}/{{needed}}个才能解锁下一个字符",
-      "readyHint": "做得好。准备好后即可继续。",
+      "readyHint": "做得好——准备好后即可继续。",
       "kochExplainer": "学习顺序遵循Koch教学法：从K和M开始（而非A），因为它们的音质差异最大，这样能在加入更易混淆的字符前，先培养更强的耳朵辨音能力。"
     },
-    "dot": "Dot",
-    "dash": "Dash"
+    "dot": "点",
+    "dash": "划"
   },
   "practice": {
     "title": "练习",
-    "description": "针对你总是记不住的符号进行短练习。",
+    "description": "通过针对性练习，强化记忆和速度，重点攻克您觉得最难的符号。",
     "modes": {
       "hearAndType": "听打模式",
       "readAndType": "看打模式",
@@ -142,13 +147,14 @@
         "title": "摩尔斯树浏览器",
         "idle": "点击“开始”探索摩尔斯树",
         "path": "路径",
-        "deadEnd": "✕ 死胡同，返回根节点",
-        "hint": "按点键（L-Ctrl、. 或 4）或划键（R-Ctrl、- 或 6）导航",
+        "deadEnd": "✕ 死胡同——返回根节点",
+        "hint": "按 • (L-Ctrl / . / 4) 或 − (R-Ctrl / - / 6) 导航",
         "pathEquals": " = {{char}}",
         "correct": "正确",
         "incorrect": "错误",
         "accuracy": "准确率",
-        "streak": "连续答对"
+        "streak": "连续答对",
+        "stepBack": "回退一步"
       }
     },
     "hearAndType": {
@@ -156,27 +162,27 @@
       "replay": "重播",
       "inputPlaceholder": "输入字符…",
       "correct": "正确！",
-      "incorrect": "不对。应该是'{{answer}}'",
-      "inputPlaceholderShort": "Type"
+      "incorrect": "不对——应该是'{{answer}}'",
+      "inputPlaceholderShort": "输入"
     },
     "readAndType": {
       "instructions": "阅读摩斯电码，然后输入它代表的字符。",
       "inputPlaceholder": "输入字符…",
-      "inputPlaceholderShort": "Type"
+      "inputPlaceholderShort": "输入"
     },
     "translateDrill": {
       "instructions": "使用.和-键发送所示字符的摩斯电码。",
       "spaceToKey": "直接输入.和-，或使用左Ctrl/右Ctrl"
     },
     "endless": {
-      "instructions": "按照自己的节奏听打。没有计时器，没有压力。随时可以停止。",
+      "instructions": "按照自己的节奏听打——没有计时器，没有压力。随时可以停止。",
       "stop": "结束练习",
       "summary": "练习总结"
     },
     "memory": {
       "instructions": "观看序列，然后按顺序复现。",
       "watchPrompt": "正在观看…",
-      "yourTurn": "轮到您了。输入您看到的序列",
+      "yourTurn": "轮到您了——输入您看到的序列",
       "sequenceLength": "序列：{{length}}",
       "bestLength": "最佳：{{length}}",
       "roundFailed": "不太对。最佳序列：{{length}}",
@@ -207,22 +213,24 @@
     "focusedFilter": {
       "label": "聚焦练习：{{chars}}",
       "clear": "清除筛选"
+    },
+    "morseTree": {
+      "tapToWalk": "点按点/划，沿树走到目标字符。"
     }
   },
   "games": {
     "title": "游戏",
-    "description": "五个小游戏，不想上课时也能练一练。",
+    "description": "以分数为基础的迷你游戏，将时间和记忆练习变得有趣。",
     "notPlayedYet": "尚未游玩",
     "best": "最佳：{{score}}",
     "play": "开始",
     "score": "得分",
     "topWpm": "最高WPM",
     "destroyed": "已击毁",
-    "rounds": "回合",
     "newHighScore": "新纪录！",
     "morseInvaders": {
       "title": "摩斯入侵者",
-      "cardDescription": "字母从顶部落下。在它们落地前输入其点划代码。",
+      "cardDescription": "字母从顶部落下——在它们落地前输入其点划代码。",
       "instructions": "字母从顶部落下。在它们落地前输入其摩斯电码（点/划）。漏掉三个即游戏结束。",
       "hint": "点击按钮，按./-键，或使用左Ctrl/右Ctrl",
       "bestScore": "最高分：{{score}}",
@@ -230,10 +238,11 @@
       "dash": "划",
       "dot": "点",
       "difficulty": {
-        "easy": "简单（缓慢下落）",
+        "easy": "简单（慢速下落）",
         "medium": "中等（普通）",
         "hard": "困难（快速下落）"
-      }
+      },
+      "tapToKey": "在掉落的字符落地前，点按点/划来输入。"
     },
     "signalRush": {
       "title": "信号冲刺",
@@ -242,35 +251,35 @@
       "speedLabel": "速度：{{wpm}} WPM",
       "bestScore": "最高分：{{score}}",
       "difficulty": {
-        "easy": "简单（平缓加速）",
+        "easy": "简单（平缓提升）",
         "medium": "中等（普通）",
-        "hard": "困难（快速加速）"
+        "hard": "困难（剧烈提升）"
       }
     },
     "decodeTranslate": {
       "title": "解码与翻译",
-      "cardDescription": "用摩斯电码听一个完整单词。在时间耗尽前输入解码出的单词。",
+      "cardDescription": "听一个完整的摩斯电码单词——在时间结束前输入该单词。",
       "instructions": "听摩斯电码序列，然后输入它拼出的单词。每答对一次，时间就会缩短。",
       "replay": "重播",
       "inputPlaceholder": "输入单词…",
-      "correctWord": "{{word}}，正确！",
-      "incorrectWord": "答案是“{{word}}”",
+      "correctWord": "{{word}} — 正确！",
+      "incorrectWord": "正确答案是“{{word}}”",
       "difficulty": {
         "easy": "简单（3 个字母的单词）",
         "medium": "中等（5 个字母的单词）",
         "hard": "困难（句子和标点）"
       },
-      "round": "第 {{n}} 回合",
+      "round": "第 {{n}} 轮",
       "bestScore": "最高分：{{score}}"
     },
     "morseMatch": {
       "title": "摩斯配对",
-      "cardDescription": "翻开卡片，把每个字母与它的摩斯电码配对。纯粹靠视觉记忆。",
-      "instructions": "每次翻开两张卡片，找出字母与摩斯电码的配对。全部配对成功即可赢下本回合。",
+      "cardDescription": "翻开卡片，把每个字母与它的摩斯电码配对——纯视觉记忆。",
+      "instructions": "每次翻开两张卡片，找到匹配的字母/摩斯电码对。找到所有配对即赢得本轮。",
       "pairsFound": "配对：{{count}}/{{total}}",
       "flips": "翻牌：{{count}}",
       "timeBonus": "时间奖励",
-      "youWon": "全部配对成功！",
+      "youWon": "已找到所有配对！",
       "difficulty": {
         "easy": "简单（4×4）",
         "hard": "困难（6×6）"
@@ -278,16 +287,20 @@
       "bestScore": "最高分：{{score}}"
     },
     "emergencyRelay": {
-      "title": "紧急接应",
-      "cardDescription": "在不断缩短的计时器下回应求救信号。每次失误都会增加压力。",
-      "instructions": "求救信号会闪烁。在计时结束前发送正确的摩斯电码。失误会让时钟加速。",
+      "title": "紧急中继",
+      "cardDescription": "在逐渐缩短的计时器下响应求救信号——每错一次压力都会增加。",
+      "instructions": "求救信号会闪烁。在时间结束前发送正确的摩斯电码。错误会加快计时。",
       "timer": "{{ms}}ms",
       "lifeLost": "太慢了！",
       "bestScore": "最高分：{{score}}",
       "difficulty": {
         "easy": "简单（SOS + 字母）",
-        "hard": "困难（含标点）"
-      }
+        "hard": "困难（包含标点）"
+      },
+      "decodedPreview": "实时解码预览",
+      "readReport": "阅读现场报告，然后在时间结束前用摩斯电码输入消息。",
+      "hearReference": "收听参考",
+      "inputPlaceholder": "用摩斯电码输入消息（. 和 -）"
     },
     "accuracy": "准确率",
     "bestCombo": "最佳连击",
@@ -296,7 +309,7 @@
   },
   "progress": {
     "title": "进度分析",
-    "description": "看看你已经掌握了什么，还有什么需要加强。",
+    "description": "追踪您的掌握情况并找出需要改进的地方。",
     "exportReport": "导出报告",
     "mastery": "掌握度",
     "practiceTime": "练习时间",
@@ -309,7 +322,7 @@
     "notPracticedYet": "尚未练习",
     "accuracyLabel": "正确率：{{percent}}%（尝试{{attempts}}次）",
     "confusingPairs": "易混淆组合",
-    "noMixups": "尚未记录混淆。继续练习，这里会自动填充。",
+    "noMixups": "尚未记录混淆——继续练习，这里会自动填充。",
     "mixupCount": "{{count}}次混淆",
     "mixupCount_other": "{{count}}次混淆",
     "focusedPractice": "聚焦练习",
@@ -319,7 +332,7 @@
     "xpProgress": "{{current}} / {{total}} 经验值",
     "activityHeatmap": "活动",
     "dueForReview": "待复习",
-    "dueForReviewEmpty": "目前没有待复习的内容。继续练习以保持状态。",
+    "dueForReviewEmpty": "目前没有待复习的内容——继续练习以保持状态。",
     "reviewNow": "立即复习",
     "badgesTitle": "徽章",
     "badges": {
@@ -337,12 +350,18 @@
       "level5": "达到5级",
       "level10": "达到10级"
     },
-    "activeDaysThisMonth": "{{count}} active days this month",
-    "masteryLabel": "{{percent}}% mastery"
+    "activeDaysThisMonth": "本月 {{count}} 个活跃日",
+    "masteryLabel": "掌握度 {{percent}}%",
+    "mistakeNotebook": "错题本",
+    "noMistakes": "暂无错题记录 — 继续加油练习！",
+    "missedCount": "失误 {{misses}} 次 · 准确率 {{percent}}%",
+    "allCaughtUp": "全部完成",
+    "notReachedYet": "尚未到达",
+    "last12Weeks": "最近 12 周"
   },
   "encyclopedia": {
     "title": "百科",
-    "description": "每个字符都有电码、时序和一点历史。",
+    "description": "每个符号都附有音频、时序、历史和关联字符。",
     "searchPlaceholder": "搜索字符或发音…",
     "categories": {
       "all": "全部",
@@ -355,15 +374,17 @@
     "prosignsTitle": "过程符号与特殊信号",
     "abbreviationsTitle": "常用缩写",
     "historyTitle": "简要历史",
-    "historyText": "摩斯电码于19世纪30至40年代由塞缪尔·摩斯和阿尔弗雷德·维尔为电报通信而发明。最初的美国摩斯电码后来被改进为今天使用的国际摩斯电码，标准化了时序并增加了对带变音符号字母的支持。在电报淡出历史舞台很久之后，摩斯电码仍在业余无线电、航空和海事信号中延续使用，因其简单开/关信号在噪音中仍能远距离传输的价值而备受珍视。"
+    "historyText": "摩斯电码于19世纪30至40年代由塞缪尔·摩斯和阿尔弗雷德·维尔为电报通信而发明。最初的美国摩斯电码后来被改进为今天使用的国际摩斯电码，标准化了时序并增加了对带变音符号字母的支持。在电报淡出历史舞台很久之后，摩斯电码仍在业余无线电、航空和海事信号中延续使用——因其简单开/关信号在噪音中仍能远距离传输的价值而备受珍视。",
+    "detailTitle": "符号详情",
+    "practiceSymbol": "练习 '{{char}}'"
   },
   "translator": {
     "title": "翻译器",
-    "description": "在文本和摩斯电码之间互译，或解码音频录音。离线可用。",
+    "description": "实时翻译文本和摩斯电码，收听音频，或解码音频录音——全部离线完成。",
     "plainText": "纯文本",
     "morseCode": "摩斯电码",
     "textPlaceholder": "输入文字进行翻译…",
-    "morsePlaceholder": ".. --- ...",
+    "morsePlaceholder": "... --- ...",
     "swapDirection": "交换翻译方向",
     "decodeAudio": "解码音频",
     "decodeAudioDescription": "上传摩斯电码录音，它将在此设备上完全解码为文本。",
@@ -371,13 +392,13 @@
     "orDragAndDrop": "或拖放文件",
     "fileSizeLimit": "音频文件最大10MB",
     "decoding": "正在解码…",
-    "decoded": "解码完成，置信度{{confidence}}%",
+    "decoded": "解码完成——置信度{{confidence}}%",
     "unrecognizedSequences": "无法识别的序列：{{sequences}}",
     "useThisText": "使用此文本",
-    "fileTooLarge": "文件过大。请保持在10MB以内。",
+    "fileTooLarge": "文件过大——请保持在10MB以内。",
     "notAudioFile": "这似乎不是音频文件。",
     "noSignalDetected": "在此录音中未检测到摩斯信号。",
-    "decodeFailed": "无法解码此文件。文件可能已损坏或格式不受支持。",
+    "decodeFailed": "无法解码此文件——文件可能已损坏或格式不受支持。",
     "speedWpm": "速度（WPM）",
     "toneHz": "音调（Hz）",
     "exportTxt": "导出TXT",
@@ -401,9 +422,9 @@
       "character": "字符",
       "code": "摩斯电码",
       "addEntry": "添加字符",
-      "conflictWarning": "'{{code}}'已被'{{other}}'使用，解码时会产生歧义。",
+      "conflictWarning": "'{{code}}'已被'{{other}}'使用——解码时会产生歧义。",
       "invalidCode": "只允许使用点和划。",
-      "noEntries": "暂无自定义字符。请在下方添加。",
+      "noEntries": "暂无自定义字符——请在下方添加。",
       "removeEntry": "移除"
     },
     "script": {
@@ -421,11 +442,12 @@
       "zh": "Chinese (中文)",
       "el": "Greek (Ελληνικά)",
       "he": "Hebrew (עברית)"
-    }
+    },
+    "signalStats": "{{dits}} 点 · {{dahs}} 划 · 约 {{seconds}} 秒"
   },
   "settings": {
     "title": "设置",
-    "description": "主题、音频、时序、备份和 AI 助手。",
+    "description": "主题、语言、音频时序、无障碍设置、数据备份与应用信息。",
     "sections": {
       "language": "语言",
       "backup": "数据与备份",
@@ -433,10 +455,11 @@
       "appearance": "外观",
       "audio": "音频与时序",
       "accessibility": "辅助功能",
-      "shortcuts": "键盘快捷键"
+      "shortcuts": "键盘快捷键",
+      "about": "关于"
     },
     "language": {
-      "description": "选择应用的显示语言。大部分内容已翻译，部分文字可能仍显示英文。",
+      "description": "选择应用的显示语言。",
       "placeholderBadge": "占位"
     },
     "backup": {
@@ -448,7 +471,7 @@
       "neverBackedUp": "尚无自动备份",
       "downloadNow": "立即下载备份",
       "saveToFolder": "保存到同步文件夹",
-      "saveToFolderDescription": "选择一个与Google Drive、Dropbox或iCloud同步的文件夹，Relay将直接在此写入备份。无需账户。",
+      "saveToFolderDescription": "选择一个与Google Drive、Dropbox或iCloud同步的文件夹，Relay将直接在此写入备份——无需账户。",
       "saveToFolderUnsupported": "您的浏览器不支持直接保存到文件夹。请使用\"立即下载备份\"，然后将文件移动到同步文件夹中。",
       "restoreFromFile": "从文件恢复",
       "restoreWarning": "恢复将覆盖您当前的进度。",
@@ -457,7 +480,14 @@
       "factoryReset": "恢复出厂设置",
       "factoryResetWarning": "此操作将永久删除此设备上的所有进度、统计数据和设置。此操作无法撤销。",
       "factoryResetConfirm": "是的，删除所有数据",
-      "resetFailed": "出了点问题，您的数据未被重置。没有删除任何内容。"
+      "resetFailed": "出了点问题，您的数据未被重置。没有删除任何内容。",
+      "copyBackup": "复制备份",
+      "backupCopied": "备份已复制。请粘贴到安全的地方，例如备忘录、发给自己的邮件或云盘。",
+      "restoreFromClipboard": "从剪贴板恢复",
+      "restoreClipboardHint": "请先复制一份 Relay 备份，然后点按“从剪贴板恢复”。",
+      "restoreClipboardInvalid": "剪贴板中没有有效的 Relay 备份。",
+      "transferError": "出了点问题，请重试。",
+      "resetDone": "已清除所有本地数据。"
     },
     "ai": {
       "description": "在Relay内直接提问关于摩斯电码、时序或应用使用的问题。这使用您自己的API密钥，除您的聊天消息外不会发送任何内容。",
@@ -496,7 +526,15 @@
       "installDescription": "安装应用以获得全屏、可离线使用的体验，并配有独立图标。",
       "install": "安装应用",
       "installed": "已安装",
-      "installUnsupported": "您的浏览器不支持一键安装。请在浏览器菜单中寻找\"添加到主屏幕\"或\"安装\"选项。"
+      "installUnsupported": "您的浏览器不支持一键安装——请在浏览器菜单中寻找\"添加到主屏幕\"或\"安装\"选项。",
+      "searchThemes": "搜索 42 款主题…",
+      "filterAll": "全部 (42)",
+      "filterCore": "核心主题 (8)",
+      "filterMh3njDark": "Mh3nj 深色 (17)",
+      "filterMh3njLight": "Mh3nj 浅色 (17)",
+      "lightTag": "浅色",
+      "darkTag": "深色",
+      "noThemes": "未找到主题"
     },
     "audioSettings": {
       "title": "默认速度与音调",
@@ -504,7 +542,7 @@
       "wpm": "默认速度（WPM）",
       "farnsworth": "Farnsworth间隔",
       "farnsworthOff": "关闭（与字符速度匹配）",
-      "farnsworthHelp": "减慢字母和单词之间的间隔，同时保持每个字母本身的快速节奏。这是高速学习时常用的经典方法。",
+      "farnsworthHelp": "减慢字母/单词之间的间隔，同时保持每个字母自身的快速时序——这是一种在高速字符速度下学习的经典技巧。",
       "frequency": "音调（Hz）",
       "volume": "音量",
       "reset": "恢复默认设置"
@@ -533,155 +571,202 @@
       "morseInvadersDash": "发送划",
       "spaceKey": "空格键",
       "dotKey": ". 或 4",
-      "dashKey": "- 或 6"
+      "dashKey": "- 或 6",
+      "description": "点击任意按键绑定后按下新按键（或组合键）即可修改，按 Esc 取消。",
+      "pressAnyKey": "请按任意键…",
+      "resetAll": "全部重置",
+      "unbind": "解除绑定",
+      "swap": "互换",
+      "conflictWith": "与 {{other}} 冲突",
+      "actions": {
+        "transmit": "手键发报（按住）",
+        "dot": "输入点 (•)",
+        "dotAlt": "备用点键 (•)",
+        "dash": "输入划 (−)",
+        "dashAlt": "备用划键 (−)",
+        "letterSpace": "字母间隔",
+        "wordSpace": "单词间隔 (/)",
+        "backspace": "退格 / 撤销"
+      },
+      "contexts": {
+        "keyer": "学习、学院、练习、中继",
+        "allInput": "学习、练习、游戏、电键",
+        "relay": "紧急中继",
+        "editing": "摩斯树与中继"
+      }
+    },
+    "about": {
+      "developedBy": "由 Dahgan (dahgan.com) 的 Mohsen Jafari (mh3n.com) 在品牌设计工作室 Parsegan (parsegan.com) 的协助下开发。",
+      "website": "Relay 网站"
+    },
+    "sync": {
+      "title": "局域网同步",
+      "description": "与同一 Wi-Fi/热点上的另一台 Relay 设备同步所有数据。仅支持手动同步。",
+      "serverUrl": "同步服务器 URL",
+      "token": "同步令牌",
+      "tokenPlaceholder": "粘贴服务器令牌",
+      "now": "立即同步",
+      "syncing": "正在同步…",
+      "synced": "已与另一台设备同步。",
+      "failed": "同步失败。请检查服务器 URL/令牌后重试。",
+      "conflictTitle": "同步冲突",
+      "conflictDescription": "自上次同步以来，两台设备都修改了这些数据。请为每一项选择要保留的版本。",
+      "mine": "本设备",
+      "theirs": "另一台设备",
+      "useMineAll": "全部使用本设备",
+      "useTheirsAll": "全部使用另一台设备",
+      "resolve": "解决并同步",
+      "resolved": "冲突已解决并同步。",
+      "cancel": "取消",
+      "hint": "在电脑上启动随附的同步服务器，然后将其局域网 IP 和令牌复制到这里。移动应用可以自动发现服务器。"
     }
   },
   "mnemonics": {
     "0": {
-      "hint": "Five dashes: the longest number.",
+      "hint": "五个划 — 最长的数字。",
       "examples": "Zero"
     },
     "1": {
-      "hint": "One dot, four dashes.",
+      "hint": "一个点，四个划。",
       "examples": "First"
     },
     "2": {
-      "hint": "Two dots, three dashes.",
+      "hint": "两个点，三个划。",
       "examples": "Second"
     },
     "3": {
-      "hint": "Three dots, two dashes.",
+      "hint": "三个点，两个划。",
       "examples": "Third"
     },
     "4": {
-      "hint": "Four dots, one dash.",
+      "hint": "四个点，一个划。",
       "examples": "Fourth"
     },
     "5": {
-      "hint": "Five dots: all short.",
+      "hint": "五个点 — 全都很短。",
       "examples": "Fifth"
     },
     "6": {
-      "hint": "One dash, four dots.",
+      "hint": "一个划，四个点。",
       "examples": "Sixth"
     },
     "7": {
-      "hint": "Two dashes, three dots.",
+      "hint": "两个划，三个点。",
       "examples": "Seventh"
     },
     "8": {
-      "hint": "Three dashes, two dots.",
+      "hint": "三个划，两个点。",
       "examples": "Eighth"
     },
     "9": {
-      "hint": "Four dashes, one dot.",
+      "hint": "四个划，一个点。",
       "examples": "Ninth"
     },
     "A": {
-      "hint": "A short dot, then a long dash: like saying 'a-BOUT'.",
+      "hint": "先短点，后长划 — 就像说“a-BOUT”。",
       "examples": "Apple|Around|Ago"
     },
     "B": {
-      "hint": "One long dash, then three short dots.",
+      "hint": "一个长划，然后三个短点。",
       "examples": "Banana|Bottle|Beacon"
     },
     "C": {
-      "hint": "Dash dot dash dot: a rhythmic, rocking pattern.",
+      "hint": "划 点 划 点 — 有节奏的摇摆图案。",
       "examples": "Coconut|Circle|Compass"
     },
     "D": {
-      "hint": "One dash, two dots: 'DAH-dit-dit'.",
+      "hint": "一个划，两个点 — “DAH-dit-dit”。",
       "examples": "Dog|Delta|Drum"
     },
     "E": {
-      "hint": "The shortest, sharpest sound: just one dot.",
+      "hint": "最短、最清脆的声音 — 只有一个点。",
       "examples": "Echo|Egg|Elephant"
     },
     "F": {
-      "hint": "Dot dot dash dot: fast and fluttery.",
+      "hint": "点 点 划 点 — 快速而轻快。",
       "examples": "Falcon|Forest|Flute"
     },
     "G": {
-      "hint": "Two dashes, then a dot: 'GAH-gah-dit'.",
+      "hint": "两个划，然后一个点 — “GAH-gah-dit”。",
       "examples": "Garden|Guitar|Galaxy"
     },
     "H": {
-      "hint": "Four quick dots in a row: like a giggle.",
+      "hint": "四个快点连在一起 — 像咯咯笑。",
       "examples": "Harbor|Hello|Horizon"
     },
     "I": {
-      "hint": "Two short dots: brief and light.",
+      "hint": "两个短点 — 简短而轻巧。",
       "examples": "Island|Ice|Igloo"
     },
     "J": {
-      "hint": "One dot, three dashes: starts short, stays long.",
+      "hint": "一个点，三个划 — 开头短，后面长。",
       "examples": "Jungle|Jupiter|Journey"
     },
     "K": {
-      "hint": "Dash dot dash: 'KAH-dit-DAH'.",
+      "hint": "划 点 划 — “KAH-dit-DAH”。",
       "examples": "Kite|Koala|Kettle"
     },
     "L": {
-      "hint": "Dot dash dot dot: a lilting little run.",
+      "hint": "点 划 点 点 — 轻快的小跑。",
       "examples": "Lantern|Lighthouse|Lemon"
     },
     "M": {
-      "hint": "Two dashes: 'MAH-dah', slow and heavy.",
+      "hint": "两个划 — “MAH-dah”，缓慢而沉重。",
       "examples": "Mountain|Moon|Music"
     },
     "N": {
-      "hint": "One dash, one dot: 'NAH-dit'.",
+      "hint": "一个划，一个点 — “NAH-dit”。",
       "examples": "Nest|North|Nova"
     },
     "O": {
-      "hint": "Three long dashes: the roundest, heaviest letter.",
+      "hint": "三个长划 — 最圆、最重的字母。",
       "examples": "Ocean|Orbit|Oasis"
     },
     "P": {
-      "hint": "Dot dash dash dot: bookended by dots.",
+      "hint": "点 划 划 点 — 两端都是点。",
       "examples": "Puzzle|Planet|Piano"
     },
     "Q": {
-      "hint": "Dash dash dot dash: mostly long, one short.",
+      "hint": "划 划 点 划 — 大多是长的，只有一个短的。",
       "examples": "Quartz|Quest|Quiet"
     },
     "R": {
-      "hint": "Dot dash dot: a little arch shape.",
+      "hint": "点 划 点 — 小小的拱形。",
       "examples": "River|Rocket|Rainbow"
     },
     "S": {
-      "hint": "Three quick dots: 'dit-dit-dit', like a snake hiss.",
+      "hint": "三个快点 — “dit-dit-dit”，像蛇的嘶嘶声。",
       "examples": "Sunset|Silver|Star"
     },
     "T": {
-      "hint": "A single dash: the longest, simplest sound.",
+      "hint": "一个划 — 最长、最简单的声音。",
       "examples": "Tree|Thunder|Torch"
     },
     "U": {
-      "hint": "Dot dot dash: two short, one long.",
+      "hint": "点 点 划 — 两个短的，一个长的。",
       "examples": "Umbrella|Universe|Uphill"
     },
     "V": {
-      "hint": "Dot dot dot dash: Beethoven's Fifth Symphony.",
+      "hint": "点 点 点 划 — 贝多芬第五交响曲。",
       "examples": "Valley|Violet|Voyage"
     },
     "W": {
-      "hint": "Dot dash dash: starts short, ends long.",
+      "hint": "点 划 划 — 开头短，结尾长。",
       "examples": "Waterfall|Wonder|Willow"
     },
     "X": {
-      "hint": "Dash dot dot dash: long, short, short, long.",
+      "hint": "划 点 点 划 — 长、短、短、长。",
       "examples": "Xylophone|Xenon"
     },
     "Y": {
-      "hint": "Dash dot dash dash: mostly dashes.",
+      "hint": "划 点 划 划 — 大多是划。",
       "examples": "Yellow|Yonder|Yoga"
     },
     "Z": {
-      "hint": "Dash dash dot dot: heavy start, light end.",
+      "hint": "划 划 点 点 — 开头重，结尾轻。",
       "examples": "Zephyr|Zigzag|Zenith"
     },
-    "fallbackHint": "No mnemonic yet for this symbol."
+    "fallbackHint": "这个符号还没有记忆提示。"
   },
   "aiChat": {
     "openLabel": "打开AI助手",
@@ -697,5 +782,206 @@
     "clearChat": "清空对话",
     "disclaimer": "答案可能不准确。使用您自己的API密钥和配额。",
     "title": "AI Assistant"
+  },
+  "academy": {
+    "title": "摩尔斯电码学院",
+    "description": "分阶段课程路线、实时电键工作室、QSO 无线电通联模拟与 PARIS 时序实验室。",
+    "tabs": {
+      "curriculum": "课程大纲",
+      "keyer": "电键工作室",
+      "qso": "QSO 通联",
+      "timing": "时序实验室"
+    },
+    "curriculumOverviewTitle": "掌握进度路线",
+    "curriculumOverviewSummary": "已掌握 {{mastered}} / {{total}} 个符号（至少 3 次练习且准确率 ≥80%）。",
+    "launchFocusedDrill": "开始专项训练",
+    "stageMastered": "已掌握",
+    "drillStage": "练习本阶段",
+    "stages": {
+      "foundations": {
+        "title": "基础与信号节奏",
+        "description": "掌握单音与双音基本锚点，建立点划节奏肌肉记忆。"
+      },
+      "coreLetters": {
+        "title": "高频核心字母",
+        "description": "国际无线电通信中最常用的基础字母。"
+      },
+      "extendedAlpha": {
+        "title": "完整科赫字母表",
+        "description": "完成科赫法学习顺序，区分易混淆电码对。"
+      },
+      "digitsProsigns": {
+        "title": "数字与业务简语",
+        "description": "信号报告数字、坐标格式及标点符号。"
+      },
+      "operatorFluency": {
+        "title": "报务员心听流畅度",
+        "description": "在 25 WPM 下培养无需视觉转换的直接听辨能力。"
+      }
+    },
+    "keyer": {
+      "title": "实时电键与节奏示波器",
+      "subtitle": "使用空格键或触控手键发报，或切换双桨自动键 (. / -)。",
+      "straightKey": "手键",
+      "iambicPaddle": "双桨键",
+      "pulseTrace": "脉冲时序轨迹",
+      "emptyTrace": "按住空格键或点击下方区域以记录您的发报节奏。",
+      "keyingActive": "正在发报…",
+      "holdToKey": "按住空格键或点击此处发报",
+      "straightHint": "短按 = 点 (1u) · 长按 = 划 (3u) · 字符间隔自动识别",
+      "liveDecode": "实时解码内容",
+      "letterGap": "+ 字符间隔",
+      "wordGap": "+ 单词间隔",
+      "metricsTitle": "实时遥测",
+      "actualSpeed": "实测速度",
+      "rhythmScore": "节奏一致性",
+      "targetSpeed": "参考速度"
+    },
+    "qso": {
+      "listenTransmission": "收听电台信号",
+      "rxSignal": "接收监视器",
+      "hideRx": "隐藏文本",
+      "revealRx": "显示文本",
+      "hint": "提示",
+      "audioHiddenNotice": "盲听模式已开启。请仔细听辨或点击显示文本核对。",
+      "yourReplyLabel": "您的 CW 回复",
+      "transmitReply": "发送回复",
+      "contactConfirmed": "QSO 通联确认成功！",
+      "partialCopy": "部分匹配（匹配率 {{score}}%）",
+      "expectedFormat": "标准回复格式",
+      "bandControls": "接收机调节",
+      "stationSpeed": "电台速度",
+      "qrmStatic": "短波干扰噪声 (QRM)",
+      "scenarioList": "通联场景",
+      "scenarios": {
+        "cq": {
+          "title": "应答 CQ 呼叫",
+          "context": "电台 W1AW 正在普遍呼叫，请按标准格式应答。"
+        },
+        "rst": {
+          "title": "信号报告与 QTH",
+          "context": "确认收到并回发 599 信号报告。"
+        },
+        "qrs": {
+          "title": "请求放慢速度 (QRS)",
+          "context": "对方发报过快，请使用 QRS 请求减速。"
+        },
+        "sota": {
+          "title": "SOTA 山顶便携电台通联",
+          "context": "呼叫便携电台 EP3MJ/P 并给出信号报告。"
+        },
+        "signoff": {
+          "title": "结束通联 (73 SK)",
+          "context": "使用标准业务简语礼貌结束通联。"
+        }
+      }
+    },
+    "timing": {
+      "title": "PARIS 时序与法恩斯沃思原理",
+      "subtitle": "直观查看不同速度下点、划与各级间隔的毫秒数值。",
+      "elementGap": "码元间隔",
+      "letterGap": "字母间隔",
+      "wordGap": "单词间隔",
+      "samplePhrase": "示例短语",
+      "parameters": "时序参数"
+    }
+  },
+  "coach": {
+    "title": "每日教练",
+    "subtitle": "约 10 分钟：热身、复习、听力、通联和发报。",
+    "open": "打开每日教练",
+    "close": "关闭",
+    "start": "开始练习",
+    "continue": "继续练习",
+    "doneToday": "今天的练习已完成。明天再来。",
+    "startAnother": "再练一组",
+    "planTitle": "今日计划",
+    "stepWarmup": "热身",
+    "stepWarmupDesc": "听你最弱的字母并输入。",
+    "stepReview": "间隔复习",
+    "stepReviewDesc": "今天到期需要复习的字母。",
+    "stepListen": "听力抄收",
+    "stepListenDesc": "只听字母组，不看文字。练习脑内抄收。",
+    "stepRadio": "通联抄收",
+    "stepRadioDesc": "从真实风格的通联中抄收呼号和信号报告。",
+    "stepSend": "发报",
+    "stepSendDesc": "用电键发送字母并检查节奏。",
+    "task": "任务 {{n}} / {{total}}",
+    "play": "再听一次",
+    "promptLetter": "听并输入字母",
+    "promptWord": "听并输入字母组",
+    "promptCallsign": "抄收呼叫中的呼号",
+    "promptReport": "抄收信号报告",
+    "promptSend": "用摩斯发送这个字母",
+    "answerPlaceholder": "输入你听到的内容",
+    "check": "检查",
+    "skip": "跳过",
+    "showAnswer": "显示答案",
+    "correct": "正确！",
+    "incorrect": "差一点。答案是 {{answer}}。",
+    "next": "下一个",
+    "finish": "完成",
+    "sessionDone": "练习完成。经验值和进度已保存。",
+    "keyGood": "节奏很好",
+    "keyLong": "稍长 (+{{percent}}%)",
+    "keyShort": "稍短 (-{{percent}}%)",
+    "tapToSend": "每个元素按点或划。划要按得稍长。",
+    "reportTitle": "每周报告",
+    "reportSessions": "练习次数",
+    "reportAvgWpm": "平均速度",
+    "reportAccuracy": "准确率",
+    "reportActiveDays": "活跃天数",
+    "reportWeakest": "最弱字母",
+    "reportDue": "待复习",
+    "goalReview": "下个目标：复习 {{count}} 个到期字母。",
+    "goalPractice": "下个目标：今天完成一组练习。",
+    "goalKeep": "下个目标：保持连续记录并保持 90% 准确率。",
+    "missionsTitle": "每周任务",
+    "missionDays": "在 {{n}} 个不同日子练习",
+    "missionSessions": "完成 {{n}} 组教练练习",
+    "missionCorrect": "正确回答 {{n}} 个任务",
+    "claim": "领取 {{xp}} 经验值",
+    "claimed": "已领取",
+    "challengeTitle": "每周挑战",
+    "challengeDesc": "把本周代码分享给朋友。先比准确率，再比正确题数。",
+    "challengeCode": "你的代码",
+    "challengeCopy": "复制代码",
+    "challengeCopied": "已复制",
+    "challengeInput": "粘贴朋友的代码",
+    "compare": "比较",
+    "challengeWin": "本周你赢了！",
+    "challengeLose": "朋友领先。本周再试一次。",
+    "challengeDraw": "平局。",
+    "challengeInvalid": "这个代码不属于本周。",
+    "challengeNeedData": "完成一个任务即可获得代码。",
+    "storyTitle": "故事战役",
+    "storyDesc": "你是操作员，一章一章地恢复远程中继链路。",
+    "storyCurrent": "当前章节",
+    "storyGoLesson": "打开课程 {{char}}",
+    "story0Title": "第 1 章：初次联络",
+    "story0Desc": "学习 K、M、U、R、E 这些锚点，听信号活起来。",
+    "story1Title": "第 2 章：核心团队",
+    "story1Desc": "掌握高频字母，让链路保持稳定。",
+    "story2Title": "第 3 章：长夜",
+    "story2Desc": "扩展字母表，分清声音相近的字母。",
+    "story3Title": "第 4 章：风暴中的数字",
+    "story3Desc": "抄收数字和程序符号，发送位置报告。",
+    "story4Title": "第 5 章：完整信号",
+    "story4Desc": "不看文字快速抄收。链路完全恢复。",
+    "listenOnly": "答题前不显示文字",
+    "speedLabel": "音速 {{wpm}} WPM，间隔按 {{gap}} WPM",
+    "leaderTitle": "每周排行榜",
+    "leaderDesc": "把你的成绩发布到共享的每周榜单。准确率高的在前，然后正确题数多的在前。",
+    "leaderName": "你的名字",
+    "leaderPublish": "发布我的成绩",
+    "leaderPublishing": "正在发布…",
+    "leaderPublished": "你的成绩已上榜。",
+    "leaderRefresh": "刷新",
+    "leaderEmpty": "本周还没有成绩。来争第一吧。",
+    "leaderError": "无法连接到排行榜。请检查网络后重试。",
+    "leaderYou": "你",
+    "leaderNoScore": "先答一题，然后发布你的成绩。",
+    "leaderAnon": "匿名",
+    "leaderScore": "{{accuracy}}% · 正确 {{correct}}"
   }
 }

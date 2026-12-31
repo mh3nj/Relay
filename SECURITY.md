@@ -2,27 +2,23 @@
 
 ## Supported versions
 
-Security fixes are currently evaluated against the latest code on the default branch. There is no published stable release or formal support window yet.
+Security fixes are evaluated against the latest code on the default branch. The current app release is 3.0.0.
 
 ## Reporting a vulnerability
 
-Please do not publish exploitable vulnerabilities, API keys, personal data, or sensitive backups in public issues.
+Do not post exploitable issues, tokens, personal backups or personal data in public issues. Use GitHub private vulnerability reporting if it is enabled for the repository, or send a short report to anoushzadparsi@gmail.com. Include the affected file or feature, the impact, steps to reproduce and a possible fix if you have one.
 
-Use GitHub's private vulnerability reporting feature for this repository if it is enabled. If private reporting is unavailable, contact the maintainer at **anoushzadparsi@gmail.com** with a concise description and a safe way to reproduce the issue. Avoid sending secrets or real user data.
+This project is maintained by one person. Response times are not guaranteed.
 
-Please include, where possible:
+## What ships in the client
 
-- affected file, feature, or commit;
-- impact and realistic attack scenario;
-- reproduction steps or a minimal proof of concept;
-- any proposed mitigation.
+Read this before you treat a key as a secret.
 
-## Response expectations
+- The weekly leaderboard bin id and write key are part of the web bundle and the APK. Anyone can read them. The board is public and trust-based, so a modified client can publish any score. Every read validates and caps the document, but scores are not proof of work.
+- The leaderboard publishes only the display name, weekly accuracy and correct-answer count that the learner chooses to send.
+- The LAN sync server uses one bearer token per launch, compares it with a timing-safe function and stores snapshots in `sync-data.json` on the computer that runs it. The token is not saved in snapshots or backups.
+- Learning data stays in `localStorage` on web and `SharedPreferences` on Android. Snapshots are plain JSON files that the learner owns.
 
-This is an individually maintained project, so response and remediation times are not guaranteed. The maintainer will assess the report, may request additional information, and will coordinate disclosure where practical. Please allow time for investigation and a fix before public disclosure.
+## Secrets
 
-## Secrets and AI provider keys
-
-Never commit API keys, access tokens, passwords, private backups, or environment files. If a credential is exposed, revoke or rotate it with the issuing provider immediately; removing it from a later commit does not make the exposed credential safe.
-
-Optional AI integration sends requests to the provider configured by the user. Review the provider's terms and privacy practices and avoid transmitting sensitive information.
+Never commit environment files, signing keys (`*.jks`, `*.keystore`, `key.properties`), tokens or real learner backups. If a credential leaks, revoke or rotate it with the provider.

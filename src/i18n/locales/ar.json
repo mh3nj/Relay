@@ -12,7 +12,8 @@
     "progress": "التقدّم",
     "encyclopedia": "الموسوعة",
     "settings": "الإعدادات",
-    "freeForever": "مجاني للأبد"
+    "freeForever": "مجاني للأبد",
+    "academy": "الأكاديمية"
   },
   "common": {
     "copy": "نسخ",
@@ -52,30 +53,33 @@
     "chartRange": "نطاق الرسم البياني",
     "clearTranslation": "مسح الترجمة",
     "reviewWeakSymbols": "مراجعة جميع الرموز الضعيفة",
-    "percent": "{{percent}} percent",
-    "less": "less",
-    "more": "more",
-    "requestFailed": "Request failed.",
-    "rangeWeek": "1W",
-    "rangeMonth": "1M",
-    "rangeAll": "ALL",
-    "daySun": "Sun",
-    "dayMon": "Mon",
-    "dayTue": "Tue",
-    "dayWed": "Wed",
-    "dayThu": "Thu",
-    "dayFri": "Fri",
-    "daySat": "Sat",
-    "eg": "e.g.",
-    "playMorseFor": "Play Morse for {{char}}"
+    "percent": "{{percent}} بالمائة",
+    "less": "أقل",
+    "more": "أكثر",
+    "requestFailed": "فشل الطلب.",
+    "rangeWeek": "أسبوع",
+    "rangeMonth": "شهر",
+    "rangeAll": "الكل",
+    "daySun": "الأحد",
+    "dayMon": "الاثنين",
+    "dayTue": "الثلاثاء",
+    "dayWed": "الأربعاء",
+    "dayThu": "الخميس",
+    "dayFri": "الجمعة",
+    "daySat": "السبت",
+    "eg": "مثلاً",
+    "playMorseFor": "تشغيل مورس لـ {{char}}",
+    "review": "مراجعة",
+    "drill": "تدريب",
+    "send": "إرسال"
   },
   "errorBoundary": {
-    "description": "واجه Relay خطأً غير متوقع. تقدمك المحفوظ لم يتأثر. إعادة التحميل عادةً ما تحل المشكلة.",
+    "description": "واجه Relay خطأً غير متوقع. تقدمك المحفوظ لم يتأثر — إعادة التحميل عادةً ما تحل المشكلة.",
     "goHome": "اذهب إلى لوحة التحكم"
   },
   "dashboard": {
     "title": "لوحة التحكم",
-    "description": "تابع من حيث توقفت وشاهد ما الذي تغيّر.",
+    "description": "تتبع تقدّمك واستمر في إتقان شفرة مورس.",
     "startLearning": "ابدأ التعلّم",
     "streakDays": "سلسلة {{count}} أيام",
     "welcomeBack": "مرحباً بعودتك أيها المشغل.",
@@ -89,17 +93,18 @@
     "recentBadges": "الشارات الأخيرة",
     "locked": "مقفول: {{label}}",
     "speedProgression": "التقدّم في السرعة (WPM)",
-    "accuracyTooltip": "Accuracy: {{accuracy}}%",
+    "accuracyTooltip": "الدقة: {{accuracy}}%",
     "greetingMorning": "صباح الخير أيها المشغل.",
     "greetingAfternoon": "طاب يومك أيها المشغل.",
     "greetingEvening": "مساء الخير أيها المشغل.",
-    "challengeComplete": "أحسنت. أنجزت تحدي اليوم.",
+    "challengeComplete": "أحسنت — أنجزت تحدي اليوم.",
     "noSpeedDataYet": "لا توجد جلسات موقوتة في هذه الفترة بعد.",
-    "playAGame": "العب لعبة"
+    "playAGame": "العب لعبة",
+    "weakEmpty": "لا شيء مُعلَّم بعد — واصل التدريب."
   },
   "learn": {
     "title": "تعلّم",
-    "description": "دروس بطريقة كوخ تضيف حرفاً واحداً في كل مرة، مع توقيت وصوت يمكنك إعادة تشغيله.",
+    "description": "دروس تدريجية بطريقة كوخ مع بناء متحرك للأحرف، توقيت، وتشغيل موجة صوتية.",
     "progress": "التقدّم",
     "character": "الحرف",
     "signalAnalysis": "تحليل الإشارة",
@@ -121,15 +126,15 @@
     "nextCharacter": "الحرف التالي",
     "masteryGate": {
       "progress": "{{correct}}/{{needed}} إجابة صحيحة لفتح الحرف التالي",
-      "readyHint": "عمل رائع. يمكنك الانتقال متى كنت مستعداً.",
+      "readyHint": "عمل رائع — يمكنك الانتقال متى كنت مستعداً.",
       "kochExplainer": "ترتيب التعلّم يتبع طريقة كوخ: يبدأ بـ K و M (وليس A) لأنهما يختلفان صوتياً بشكل كبير، مما يبني أذناً أفضل للتوقيت قبل إضافة الأحرف المتشابهة الأكثر صعوبة."
     },
-    "dot": "Dot",
-    "dash": "Dash"
+    "dot": "نقطة",
+    "dash": "شرطة"
   },
   "practice": {
     "title": "تمرّن",
-    "description": "تمارين قصيرة تركّز على الرموز التي تخطئ فيها كثيراً.",
+    "description": "حسّن سرعة الاستدعاء والتذكر بتمارين مركزة موزونة نحو الرموز الأصعب بالنسبة لك.",
     "modes": {
       "hearAndType": "اسمع واكتب",
       "readAndType": "اقرأ واكتب",
@@ -142,13 +147,14 @@
         "title": "مستكشف شجرة مورس",
         "idle": "اضغط ابدأ لاستكشاف شجرة مورس",
         "path": "المسار",
-        "deadEnd": "✕ نهاية الطريق: العودة إلى الجذر",
-        "hint": "اضغط مفتاح النقطة (L-Ctrl أو . أو 4) أو مفتاح الشرطة (R-Ctrl أو - أو 6) للتنقل",
+        "deadEnd": "✕ طريق مسدود — العودة إلى الجذر",
+        "hint": "اضغط • (L-Ctrl / . / 4) أو − (R-Ctrl / - / 6) للتنقل",
         "pathEquals": " = {{char}}",
         "correct": "صحيح",
         "incorrect": "خطأ",
         "accuracy": "الدقة",
-        "streak": "السلسلة"
+        "streak": "السلسلة",
+        "stepBack": "خطوة للخلف"
       }
     },
     "hearAndType": {
@@ -156,27 +162,27 @@
       "replay": "إعادة",
       "inputPlaceholder": "اكتب الحرف…",
       "correct": "صحيح!",
-      "incorrect": "ليس تماماً. كان '{{answer}}'",
-      "inputPlaceholderShort": "Type"
+      "incorrect": "ليس تماماً — كان '{{answer}}'",
+      "inputPlaceholderShort": "اكتب"
     },
     "readAndType": {
       "instructions": "اقرأ شفرة مورس، ثم اكتب الحرف الذي تمثله.",
       "inputPlaceholder": "اكتب الحرف…",
-      "inputPlaceholderShort": "Type"
+      "inputPlaceholderShort": "اكتب"
     },
     "translateDrill": {
       "instructions": "أرسل شفرة مورس للحرف المعروض باستخدام مفتاحي . و -.",
       "spaceToKey": "اكتب . و - مباشرةً، أو استخدم Ctrl-يسار / Ctrl-يمين"
     },
     "endless": {
-      "instructions": "استمع واكتب بسرعتك الخاصة. لا مؤقت، لا ضغط. توقف متى شئت.",
+      "instructions": "استمع واكتب بسرعتك الخاصة — لا مؤقت، لا ضغط. توقف متى شئت.",
       "stop": "إنهاء الجلسة",
       "summary": "ملخص الجلسة"
     },
     "memory": {
       "instructions": "شاهد التسلسل، ثم أعد إنتاجه بالترتيب الصحيح.",
       "watchPrompt": "مشاهدة…",
-      "yourTurn": "دورك. اكتب التسلسل الذي رأيته",
+      "yourTurn": "دورك — اكتب التسلسل الذي رأيته",
       "sequenceLength": "التسلسل: {{length}}",
       "bestLength": "الأفضل: {{length}}",
       "roundFailed": "هذا ليس صحيحاً تماماً. أفضل تسلسل: {{length}}",
@@ -207,22 +213,24 @@
     "focusedFilter": {
       "label": "تمرين مركّز: {{chars}}",
       "clear": "مسح الفلتر"
+    },
+    "morseTree": {
+      "tapToWalk": "اضغط نقطة/شرطة لتمشي في الشجرة إلى حرف."
     }
   },
   "games": {
     "title": "ألعاب",
-    "description": "خمس ألعاب صغيرة للتمرّن من دون درس.",
+    "description": "ألعاب مصغّرة قائمة على النقاط تحوّل تدريب التوقيت والاستدعاء إلى شيء ممتع.",
     "notPlayedYet": "لم تُلعب بعد",
     "best": "الأفضل: {{score}}",
     "play": "العب",
     "score": "النتيجة",
     "topWpm": "أعلى WPM",
     "destroyed": "مُدمّر",
-    "rounds": "الجولات",
     "newHighScore": "رقم قياسي جديد!",
     "morseInvaders": {
-      "title": "غزاة المورس",
-      "cardDescription": "أحرف تسقط من الأعلى. اكتب رمز النقاط/الشرطات قبل أن تهبط.",
+      "title": "Morse Invaders",
+      "cardDescription": "أحرف تسقط من الأعلى — اكتب رمز النقاط/الشرطات قبل أن تهبط.",
       "instructions": "أحرف تسقط من الأعلى. اكتب شفرة مورس الخاصة بها (نقطة/شرطة) قبل أن تهبط. ثلاث أخطاء ونهاية اللعبة.",
       "hint": "اضغط على الأزرار، اكتب . / -، أو استخدم Ctrl-يسار / Ctrl-يمين",
       "bestScore": "أفضل نتيجة: {{score}}",
@@ -233,44 +241,45 @@
         "easy": "سهل (سقوط بطيء)",
         "medium": "متوسط (عادي)",
         "hard": "صعب (سقوط سريع)"
-      }
+      },
+      "tapToKey": "اضغط نقطة/شرطة لإدخال الحرف المتساقط قبل أن يهبط."
     },
     "signalRush": {
-      "title": "اندفاع الإشارة",
+      "title": "Signal Rush",
       "cardDescription": "استمع واكتب بأسرع ما يمكنك. تزداد السرعة مع كل إجابة صحيحة.",
       "instructions": "استمع واكتب بأسرع ما يمكنك. تزداد السرعة مع كل إجابة صحيحة. ثلاث أخطاء تنهي الجولة.",
       "speedLabel": "السرعة: {{wpm}} WPM",
       "bestScore": "أفضل نتيجة: {{score}}",
       "difficulty": {
-        "easy": "سهل (تسارع لطيف)",
+        "easy": "سهل (تدرج لطيف)",
         "medium": "متوسط (عادي)",
-        "hard": "صعب (تسارع حاد)"
+        "hard": "صعب (تدرج حاد)"
       }
     },
     "decodeTranslate": {
-      "title": "فكّ وترجم",
-      "cardDescription": "اسمع كلمة كاملة بالمورس. واكتب الكلمة المفكوكة قبل نفاد الوقت.",
-      "instructions": "استمع إلى تسلسل المورس، ثم اكتب الكلمة التي يتهجّاها. يقلّ الوقت مع كل إجابة صحيحة.",
+      "title": "فك الترميز والترجمة",
+      "cardDescription": "استمع إلى كلمة كاملة بلغة مورس — اكتب الكلمة قبل انتهاء الوقت.",
+      "instructions": "استمع إلى تسلسل مورس، ثم اكتب الكلمة التي يمثلها. يقل الوقت مع كل إجابة صحيحة.",
       "replay": "إعادة",
       "inputPlaceholder": "اكتب الكلمة…",
-      "correctWord": "{{word}}، صحيح!",
+      "correctWord": "{{word}} — صحيح!",
       "incorrectWord": "كانت '{{word}}'",
       "difficulty": {
         "easy": "سهل (كلمات من 3 أحرف)",
         "medium": "متوسط (كلمات من 5 أحرف)",
-        "hard": "صعب (جُمل وعلامات ترقيم)"
+        "hard": "صعب (جمل وعلامات ترقيم)"
       },
       "round": "الجولة {{n}}",
       "bestScore": "أفضل نتيجة: {{score}}"
     },
     "morseMatch": {
-      "title": "مطابقة المورس",
-      "cardDescription": "اقلب البطاقات لمطابقة كل حرف مع شيفرة مورس الخاصة به. ذاكرة بصرية خالصة.",
-      "instructions": "اقلب بطاقتين في كل مرة لإيجاد أزواج الحرف/المورس المتطابقة. إيجاد كل الأزواج = الفوز بالجولة.",
+      "title": "أزواج مورس",
+      "cardDescription": "اقلب البطاقات لمطابقة كل حرف مع شفرة مورس الخاصة به — ذاكرة بصرية خالصة.",
+      "instructions": "اقلب بطاقتين في كل مرة للعثور على أزواج الحرف/مورس المتطابقة. العثور على كل الأزواج = الفوز بالجولة.",
       "pairsFound": "الأزواج: {{count}}/{{total}}",
       "flips": "القلبات: {{count}}",
       "timeBonus": "مكافأة الوقت",
-      "youWon": "تم إيجاد كل الأزواج!",
+      "youWon": "تم العثور على كل الأزواج!",
       "difficulty": {
         "easy": "سهل (4×4)",
         "hard": "صعب (6×6)"
@@ -278,16 +287,20 @@
       "bestScore": "أفضل نتيجة: {{score}}"
     },
     "emergencyRelay": {
-      "title": "تتابع الطوارئ",
-      "cardDescription": "استجب لإشارات الاستغاثة تحت مؤقّت متقلّص. يزداد الضغط مع كل خطأ.",
-      "instructions": "تومض إشارة استغاثة. أرسل شيفرة المورس الصحيحة قبل نفاد المؤقّت. الأخطاء تسرّع الساعة.",
+      "title": "الاستغاثة الطارئة",
+      "cardDescription": "استجب لإشارات الاستغاثة تحت مؤقت يتقلص — يزداد الضغط مع كل خطأ.",
+      "instructions": "تومض إشارة استغاثة. أرسل شفرة مورس الصحيحة قبل انتهاء الوقت. الأخطاء تسرّع المؤقت.",
       "timer": "{{ms}}ms",
-      "lifeLost": "بطيء جدًا!",
+      "lifeLost": "بطيء جداً!",
       "bestScore": "أفضل نتيجة: {{score}}",
       "difficulty": {
-        "easy": "سهل (SOS + حروف)",
-        "hard": "صعب (يشمل علامات الترقيم)"
-      }
+        "easy": "سهل (SOS + أحرف)",
+        "hard": "صعب (مع علامات الترقيم)"
+      },
+      "decodedPreview": "معاينة فك التشفير",
+      "readReport": "اقرأ التقرير الميداني، ثم أدخل الرسالة بلغة مورس قبل انتهاء الوقت.",
+      "hearReference": "اسمع النموذج",
+      "inputPlaceholder": "أدخل الرسالة بلغة مورس (. و -)"
     },
     "accuracy": "الدقة",
     "bestCombo": "أفضل كومبو",
@@ -296,7 +309,7 @@
   },
   "progress": {
     "title": "تحليلات التقدّم",
-    "description": "شاهد ما أتقنته وما يحتاج إلى مزيد من العمل.",
+    "description": "تتبع إتقانك وحدد مجالات التحسين.",
     "exportReport": "تصدير التقرير",
     "mastery": "الإتقان",
     "practiceTime": "وقت التمرين",
@@ -309,7 +322,7 @@
     "notPracticedYet": "لم يُتمرّن بعد",
     "accuracyLabel": "الدقة: {{percent}}% ({{attempts}} محاولات)",
     "confusingPairs": "أزواج متشابهة",
-    "noMixups": "لم يتم تسجيل أي أخطاء بعد. استمر في التمرين وسيتم ملء هذا تلقائياً.",
+    "noMixups": "لم يتم تسجيل أي أخطاء بعد — استمر في التمرين وسيتم ملء هذا تلقائياً.",
     "mixupCount": "{{count}} خلط",
     "mixupCount_other": "{{count}} أخطاء خلط",
     "focusedPractice": "تمرين مركّز",
@@ -319,7 +332,7 @@
     "xpProgress": "{{current}} / {{total}} نقاط خبرة",
     "activityHeatmap": "النشاط",
     "dueForReview": "بحاجة للمراجعة",
-    "dueForReviewEmpty": "لا شيء مستحق حالياً. استمر في التمرين للحفاظ على ذلك.",
+    "dueForReviewEmpty": "لا شيء مستحق حالياً — استمر في التمرين للحفاظ على ذلك.",
     "reviewNow": "راجع الآن",
     "badgesTitle": "الشارات",
     "badges": {
@@ -337,12 +350,18 @@
       "level5": "المستوى 5",
       "level10": "المستوى 10"
     },
-    "activeDaysThisMonth": "{{count}} active days this month",
-    "masteryLabel": "{{percent}}% mastery"
+    "activeDaysThisMonth": "{{count}} أيام نشطة هذا الشهر",
+    "masteryLabel": "{{percent}}% إتقان",
+    "mistakeNotebook": "دفتر الأخطاء",
+    "noMistakes": "لم تُسجَّل أخطاء بعد — واصل التدريب!",
+    "missedCount": "{{misses}} خطأ · {{percent}}٪ دقة",
+    "allCaughtUp": "كل شيء مُنجز",
+    "notReachedYet": "لم تصل إليه بعد",
+    "last12Weeks": "آخر 12 أسبوعاً"
   },
   "encyclopedia": {
     "title": "الموسوعة",
-    "description": "كل حرف مع شفرته وتوقيته وقليل من تاريخه.",
+    "description": "كل رمز مع الصوت، التوقيت، التاريخ، والأحرف ذات الصلة.",
     "searchPlaceholder": "ابحث عن أحرف أو صوتيات…",
     "categories": {
       "all": "الكل",
@@ -355,15 +374,17 @@
     "prosignsTitle": "الإشارات الخاصة",
     "abbreviationsTitle": "اختصارات شائعة",
     "historyTitle": "نبذة تاريخية",
-    "historyText": "طُوّرت شفرة مورس في ثلاثينيات وأربعينيات القرن التاسع عشر بواسطة صامويل مورس وألفريد فيال لاستخدامها في التلغراف الكهربائي. تم لاحقاً تحسين شفرة مورس الأمريكية الأصلية إلى شفرة مورس الدولية المستخدمة اليوم، مع توحيد التوقيت وإضافة دعم للأحرف المنقوطة. بعد فترة طويلة من تلاشي التلغراف، استمرت الشفرة في الحياة في الراديو الهاوي والطيران والإشارات البحرية، مقدرةً لمدى قدرة إشارة بسيطة (تشغيل/إيقاف) على الانتقال عبر الضوضاء التي قد تطغى على الصوت."
+    "historyText": "طُوّرت شفرة مورس في ثلاثينيات وأربعينيات القرن التاسع عشر بواسطة صامويل مورس وألفريد فيال لاستخدامها في التلغراف الكهربائي. تم لاحقاً تحسين شفرة مورس الأمريكية الأصلية إلى شفرة مورس الدولية المستخدمة اليوم، مع توحيد التوقيت وإضافة دعم للأحرف المنقوطة. بعد فترة طويلة من تلاشي التلغراف، استمرت الشفرة في الحياة في الراديو الهاوي والطيران والإشارات البحرية — مقدرةً لمدى قدرة إشارة بسيطة (تشغيل/إيقاف) على الانتقال عبر الضوضاء التي قد تطغى على الصوت.",
+    "detailTitle": "فاحص الرمز",
+    "practiceSymbol": "تدرّب على «{{char}}»"
   },
   "translator": {
     "title": "مترجم",
-    "description": "ترجم النص إلى مورس والعكس، أو فكّ تشفير تسجيل صوتي. يعمل دون اتصال.",
+    "description": "ترجم النص وشفرة مورس مباشرةً، استمع إليها، أو قم بفك تشفير تسجيل صوتي — كل ذلك دون اتصال.",
     "plainText": "نص عادي",
     "morseCode": "شفرة مورس",
     "textPlaceholder": "اكتب نصاً للترجمة...",
-    "morsePlaceholder": ".. --- ...",
+    "morsePlaceholder": "... --- ...",
     "swapDirection": "تبديل اتجاه الترجمة",
     "decodeAudio": "فك تشفير الصوت",
     "decodeAudioDescription": "حمّل تسجيلاً لشفرة مورس وسيتم فك تشفيره إلى نص، بالكامل على هذا الجهاز.",
@@ -371,13 +392,13 @@
     "orDragAndDrop": "أو اسحب وأفلت",
     "fileSizeLimit": "ملفات صوتية حتى 10 ميجابايت",
     "decoding": "جارٍ فك التشفير…",
-    "decoded": "تم فك التشفير بثقة {{confidence}}%",
+    "decoded": "تم فك التشفير — الثقة {{confidence}}%",
     "unrecognizedSequences": "تسلسلات غير معروفة: {{sequences}}",
     "useThisText": "استخدم هذا النص",
-    "fileTooLarge": "الملف كبير جداً. يُرجى الحفاظ على حجم أقل من 10 ميجابايت.",
+    "fileTooLarge": "الملف كبير جداً — يُرجى الحفاظ على حجم أقل من 10 ميجابايت.",
     "notAudioFile": "هذا لا يبدو كملف صوتي.",
     "noSignalDetected": "لم يتم اكتشاف إشارة مورس في هذا التسجيل.",
-    "decodeFailed": "تعذّر فك تشفير هذا الملف. قد يكون تالفاً أو بتنسيق غير مدعوم.",
+    "decodeFailed": "تعذّر فك تشفير هذا الملف — قد يكون تالفاً أو بتنسيق غير مدعوم.",
     "speedWpm": "السرعة (كلمة/دقيقة)",
     "toneHz": "التردد (هرتز)",
     "exportTxt": "تصدير TXT",
@@ -401,9 +422,9 @@
       "character": "الحرف",
       "code": "شفرة مورس",
       "addEntry": "إضافة حرف",
-      "conflictWarning": "'{{code}}' مستخدم بالفعل بواسطة '{{other}}'، سيكون فك التشفير غامضاً.",
+      "conflictWarning": "'{{code}}' مستخدم بالفعل بواسطة '{{other}}' — سيكون فك التشفير غامضاً.",
       "invalidCode": "يُسمح فقط بالنقاط والشرطات.",
-      "noEntries": "لا توجد أحرف مخصصة بعد. أضف واحداً أدناه.",
+      "noEntries": "لا توجد أحرف مخصصة بعد — أضف واحداً أدناه.",
       "removeEntry": "إزالة"
     },
     "script": {
@@ -421,11 +442,12 @@
       "zh": "Chinese (中文)",
       "el": "Greek (Ελληνικά)",
       "he": "Hebrew (עברית)"
-    }
+    },
+    "signalStats": "{{dits}} نقطة · {{dahs}} شرطة · ~{{seconds}}ث"
   },
   "settings": {
     "title": "الإعدادات",
-    "description": "السمات والصوت والتوقيت والنسخ الاحتياطي والمساعد الذكي.",
+    "description": "السمات، اللغات، توقيت الصوت، إمكانية الوصول، النسخ الاحتياطي، وحول التطبيق.",
     "sections": {
       "language": "اللغة",
       "backup": "البيانات والنسخ الاحتياطي",
@@ -433,10 +455,11 @@
       "appearance": "المظهر",
       "audio": "الصوت والتوقيت",
       "accessibility": "إمكانية الوصول",
-      "shortcuts": "اختصارات لوحة المفاتيح"
+      "shortcuts": "اختصارات لوحة المفاتيح",
+      "about": "حول التطبيق"
     },
     "language": {
-      "description": "اختر لغة العرض. معظم الأقسام مترجمة، لكن بعض النصوص قد تظهر بالإنجليزية حتى تكتمل الترجمة.",
+      "description": "اختر لغة عرض التطبيق.",
       "placeholderBadge": "عنصر نائب"
     },
     "backup": {
@@ -448,7 +471,7 @@
       "neverBackedUp": "لا يوجد نسخ احتياطي تلقائي بعد",
       "downloadNow": "تنزيل النسخ الاحتياطي الآن",
       "saveToFolder": "حفظ في مجلد متزامن",
-      "saveToFolderDescription": "اختر مجلداً متزامناً مع Google Drive أو Dropbox أو iCloud، وسيقوم Relay بكتابة نسختك الاحتياطية هناك مباشرة. لا حاجة لحساب.",
+      "saveToFolderDescription": "اختر مجلداً متزامناً مع Google Drive أو Dropbox أو iCloud، وسيقوم Relay بكتابة نسختك الاحتياطية هناك مباشرة — لا حاجة لحساب.",
       "saveToFolderUnsupported": "متصفحك لا يدعم الحفظ مباشرة في مجلد. استخدم «تنزيل النسخ الاحتياطي الآن» بدلاً من ذلك، ثم انقل الملف إلى مجلدك المتزامن.",
       "restoreFromFile": "استعادة من ملف",
       "restoreWarning": "الاستعادة ستستبدل تقدّمك الحالي.",
@@ -457,10 +480,17 @@
       "factoryReset": "إعادة ضبط المصنع",
       "factoryResetWarning": "سيؤدي هذا إلى حذف جميع التقدّم والإحصائيات والإعدادات على هذا الجهاز بشكل دائم. لا يمكن التراجع عن هذا.",
       "factoryResetConfirm": "نعم، احذف كل شيء",
-      "resetFailed": "حدث خطأ ما ولم تتم إعادة تعيين بياناتك. لم يتم حذف أي شيء."
+      "resetFailed": "حدث خطأ ما ولم تتم إعادة تعيين بياناتك. لم يتم حذف أي شيء.",
+      "copyBackup": "نسخ النسخة الاحتياطية",
+      "backupCopied": "تم نسخ النسخة الاحتياطية. الصقها في مكان آمن، مثل الملاحظات أو رسالة بريد إلكتروني إلى نفسك أو التخزين السحابي.",
+      "restoreFromClipboard": "الاستعادة من الحافظة",
+      "restoreClipboardHint": "انسخ نسخة Relay الاحتياطية أولاً، ثم اضغط على «الاستعادة من الحافظة».",
+      "restoreClipboardInvalid": "لا تحتوي الحافظة على نسخة احتياطية صالحة من Relay.",
+      "transferError": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+      "resetDone": "تم مسح جميع البيانات المحلية."
     },
     "ai": {
-      "description": "اطرح أسئلة حول شفرة مورس أو التوقيت أو كيفية عمل التطبيق، داخل Relay مباشرةً. يستخدم مفتاح API الخاص بك ولا يرسل أبداً أي شيء باستثناء رسائل الدردشة الخاصة بك.",
+      "description": "اطرح أسئلة حول شفرة مورس أو التوقيت أو كيفية عمل التطبيق — داخل Relay مباشرةً. يستخدم مفتاح API الخاص بك ولا يرسل أبداً أي شيء باستثناء رسائل الدردشة الخاصة بك.",
       "provider": "المزوّد",
       "apiKey": "مفتاح API",
       "apiKeyPlaceholder": "الصق مفتاح API الخاص بك",
@@ -496,7 +526,15 @@
       "installDescription": "قم بتثبيت التطبيق لتجربة كاملة الشاشة وقابلة للعمل دون اتصال مع أيقونة خاصة.",
       "install": "تثبيت التطبيق",
       "installed": "مثبّت بالفعل",
-      "installUnsupported": "متصفحك لا يدعم التثبيت بنقرة واحدة هنا. ابحث عن «إضافة إلى الشاشة الرئيسية» أو «تثبيت» في قائمة المتصفح بدلاً من ذلك."
+      "installUnsupported": "متصفحك لا يدعم التثبيت بنقرة واحدة هنا — ابحث عن «إضافة إلى الشاشة الرئيسية» أو «تثبيت» في قائمة المتصفح بدلاً من ذلك.",
+      "searchThemes": "البحث في 42 سمة…",
+      "filterAll": "الكل (42)",
+      "filterCore": "الأساسية (8)",
+      "filterMh3njDark": "Mh3nj داكنة (17)",
+      "filterMh3njLight": "Mh3nj فاتحة (17)",
+      "lightTag": "فاتح",
+      "darkTag": "داكن",
+      "noThemes": "لم يتم العثور على سمات"
     },
     "audioSettings": {
       "title": "السرعة والنغمة الافتراضية",
@@ -504,7 +542,7 @@
       "wpm": "السرعة الافتراضية (كلمة/دقيقة)",
       "farnsworth": "تباعد فارنسوورث",
       "farnsworthOff": "إيقاف (مطابقة سرعة الحرف)",
-      "farnsworthHelp": "يبطّئ التباعد بين الأحرف والكلمات مع إبقاء سرعة كل حرف عالية، وهي تقنية كلاسيكية للتعلّم بسرعة حرف عالية.",
+      "farnsworthHelp": "يبطّئ التباعد بين الأحرف/الكلمات مع الحفاظ على سرعة كل حرف عالية — تقنية كلاسيكية للتعلّم بسرعة حرف عالية.",
       "frequency": "التردد (هرتز)",
       "volume": "مستوى الصوت",
       "reset": "إعادة التعيين إلى الافتراضي"
@@ -533,155 +571,202 @@
       "morseInvadersDash": "إرسال شرطة",
       "spaceKey": "مسافة",
       "dotKey": ". أو 4",
-      "dashKey": "- أو 6"
+      "dashKey": "- أو 6",
+      "description": "انقر على أي اختصار واضغط على أي مفتاح أو تركيبة لإعادة التعيين. اضغط Esc للإلغاء.",
+      "pressAnyKey": "اضغط أي مفتاح…",
+      "resetAll": "إعادة تعيين الكل",
+      "unbind": "إلغاء الربط",
+      "swap": "تبديل",
+      "conflictWith": "يتعارض مع {{other}}",
+      "actions": {
+        "transmit": "المفتاح المباشر (ضغط مطوّل)",
+        "dot": "إدخال نقطة (•)",
+        "dotAlt": "مفتاح بديل للنقطة (•)",
+        "dash": "إدخال شرطة (−)",
+        "dashAlt": "مفتاح بديل للشرطة (−)",
+        "letterSpace": "مسافة بين الأحرف",
+        "wordSpace": "مسافة بين الكلمات (/)",
+        "backspace": "مسح / تراجع"
+      },
+      "contexts": {
+        "keyer": "التعلم، الأكاديمية، التدريب، الترحيل",
+        "allInput": "التعلم، التدريب، الألعاب، المفتاح",
+        "relay": "الترحيل الطارئ",
+        "editing": "شجرة مورس والترحيل"
+      }
+    },
+    "about": {
+      "developedBy": "طُوِّر بواسطة محسن جعفري (mh3n.com) من دهگان (dahgan.com) بمساعدة استوديو الهوية البصرية پارسگان (parsegan.com).",
+      "website": "موقع Relay"
+    },
+    "sync": {
+      "title": "المزامنة عبر الشبكة المحلية",
+      "description": "زامن كل البيانات مع جهاز Relay آخر على نفس شبكة Wi-Fi أو نقطة الاتصال. المزامنة اليدوية فقط.",
+      "serverUrl": "عنوان خادم المزامنة",
+      "token": "رمز المزامنة",
+      "tokenPlaceholder": "الصق رمز الخادم",
+      "now": "زامن الآن",
+      "syncing": "جارٍ المزامنة…",
+      "synced": "تمت المزامنة مع الجهاز الآخر.",
+      "failed": "فشلت المزامنة. تحقق من عنوان الخادم/الرمز وحاول مرة أخرى.",
+      "conflictTitle": "تعارضات المزامنة",
+      "conflictDescription": "غيّر كل من الجهازين هذه البيانات منذ آخر مزامنة. اختر النسخة التي تريد الإبقاء عليها لكل عنصر.",
+      "mine": "هذا الجهاز",
+      "theirs": "الجهاز الآخر",
+      "useMineAll": "استخدم هذا الجهاز للكل",
+      "useTheirsAll": "استخدم الجهاز الآخر للكل",
+      "resolve": "حلّ التعارضات وزامن",
+      "resolved": "تم حلّ التعارضات والمزامنة.",
+      "cancel": "إلغاء",
+      "hint": "شغّل خادم المزامنة المرفق على هذا الحاسوب، ثم انسخ عنوان IP للشبكة المحلية والرمز هنا. يمكن لتطبيق الجوال اكتشاف الخادم تلقائياً."
     }
   },
   "mnemonics": {
     "0": {
-      "hint": "Five dashes: the longest number.",
+      "hint": "خمس شرطات — أطول رقم.",
       "examples": "Zero"
     },
     "1": {
-      "hint": "One dot, four dashes.",
+      "hint": "نقطة واحدة، أربع شرطات.",
       "examples": "First"
     },
     "2": {
-      "hint": "Two dots, three dashes.",
+      "hint": "نقطتان، ثلاث شرطات.",
       "examples": "Second"
     },
     "3": {
-      "hint": "Three dots, two dashes.",
+      "hint": "ثلاث نقاط، شرطتان.",
       "examples": "Third"
     },
     "4": {
-      "hint": "Four dots, one dash.",
+      "hint": "أربع نقاط، شرطة واحدة.",
       "examples": "Fourth"
     },
     "5": {
-      "hint": "Five dots: all short.",
+      "hint": "خمس نقاط — كلها قصيرة.",
       "examples": "Fifth"
     },
     "6": {
-      "hint": "One dash, four dots.",
+      "hint": "شرطة واحدة، أربع نقاط.",
       "examples": "Sixth"
     },
     "7": {
-      "hint": "Two dashes, three dots.",
+      "hint": "شرطتان، ثلاث نقاط.",
       "examples": "Seventh"
     },
     "8": {
-      "hint": "Three dashes, two dots.",
+      "hint": "ثلاث شرطات، نقطتان.",
       "examples": "Eighth"
     },
     "9": {
-      "hint": "Four dashes, one dot.",
+      "hint": "أربع شرطات، نقطة واحدة.",
       "examples": "Ninth"
     },
     "A": {
-      "hint": "A short dot, then a long dash: like saying 'a-BOUT'.",
+      "hint": "نقطة قصيرة ثم شرطة طويلة — مثل قول 'a-BOUT'.",
       "examples": "Apple|Around|Ago"
     },
     "B": {
-      "hint": "One long dash, then three short dots.",
+      "hint": "شرطة طويلة ثم ثلاث نقاط قصيرة.",
       "examples": "Banana|Bottle|Beacon"
     },
     "C": {
-      "hint": "Dash dot dash dot: a rhythmic, rocking pattern.",
+      "hint": "شرطة نقطة شرطة نقطة — نمط إيقاعي متأرجح.",
       "examples": "Coconut|Circle|Compass"
     },
     "D": {
-      "hint": "One dash, two dots: 'DAH-dit-dit'.",
+      "hint": "شرطة، نقطتان — 'DAH-dit-dit'.",
       "examples": "Dog|Delta|Drum"
     },
     "E": {
-      "hint": "The shortest, sharpest sound: just one dot.",
+      "hint": "أقصر صوت وأحدّه — نقطة واحدة فقط.",
       "examples": "Echo|Egg|Elephant"
     },
     "F": {
-      "hint": "Dot dot dash dot: fast and fluttery.",
+      "hint": "نقطة نقطة شرطة نقطة — سريع ومرفرف.",
       "examples": "Falcon|Forest|Flute"
     },
     "G": {
-      "hint": "Two dashes, then a dot: 'GAH-gah-dit'.",
+      "hint": "شرطتان ثم نقطة — 'GAH-gah-dit'.",
       "examples": "Garden|Guitar|Galaxy"
     },
     "H": {
-      "hint": "Four quick dots in a row: like a giggle.",
+      "hint": "أربع نقاط سريعة متتالية — مثل الضحك.",
       "examples": "Harbor|Hello|Horizon"
     },
     "I": {
-      "hint": "Two short dots: brief and light.",
+      "hint": "نقطتان قصيرتان — خفيف وسريع.",
       "examples": "Island|Ice|Igloo"
     },
     "J": {
-      "hint": "One dot, three dashes: starts short, stays long.",
+      "hint": "نقطة، ثلاث شرطات — يبدأ قصيراً ويبقى طويلاً.",
       "examples": "Jungle|Jupiter|Journey"
     },
     "K": {
-      "hint": "Dash dot dash: 'KAH-dit-DAH'.",
+      "hint": "شرطة نقطة شرطة — 'KAH-dit-DAH'.",
       "examples": "Kite|Koala|Kettle"
     },
     "L": {
-      "hint": "Dot dash dot dot: a lilting little run.",
+      "hint": "نقطة شرطة نقطة نقطة — جري صغير رشيق.",
       "examples": "Lantern|Lighthouse|Lemon"
     },
     "M": {
-      "hint": "Two dashes: 'MAH-dah', slow and heavy.",
+      "hint": "شرطتان — 'MAH-dah'، بطيء وثقيل.",
       "examples": "Mountain|Moon|Music"
     },
     "N": {
-      "hint": "One dash, one dot: 'NAH-dit'.",
+      "hint": "شرطة، نقطة — 'NAH-dit'.",
       "examples": "Nest|North|Nova"
     },
     "O": {
-      "hint": "Three long dashes: the roundest, heaviest letter.",
+      "hint": "ثلاث شرطات طويلة — الحرف الأكثر استدارة وثِقلاً.",
       "examples": "Ocean|Orbit|Oasis"
     },
     "P": {
-      "hint": "Dot dash dash dot: bookended by dots.",
+      "hint": "نقطة شرطة شرطة نقطة — نقطتان في الطرفين.",
       "examples": "Puzzle|Planet|Piano"
     },
     "Q": {
-      "hint": "Dash dash dot dash: mostly long, one short.",
+      "hint": "شرطة شرطة نقطة شرطة — معظمها طويل وواحدة قصيرة.",
       "examples": "Quartz|Quest|Quiet"
     },
     "R": {
-      "hint": "Dot dash dot: a little arch shape.",
+      "hint": "نقطة شرطة نقطة — شكل قوس صغير.",
       "examples": "River|Rocket|Rainbow"
     },
     "S": {
-      "hint": "Three quick dots: 'dit-dit-dit', like a snake hiss.",
+      "hint": "ثلاث نقاط سريعة — 'dit-dit-dit'، مثل فحيح الأفعى.",
       "examples": "Sunset|Silver|Star"
     },
     "T": {
-      "hint": "A single dash: the longest, simplest sound.",
+      "hint": "شرطة واحدة — أطول وأبسط صوت.",
       "examples": "Tree|Thunder|Torch"
     },
     "U": {
-      "hint": "Dot dot dash: two short, one long.",
+      "hint": "نقطة نقطة شرطة — قصيرتان وواحدة طويلة.",
       "examples": "Umbrella|Universe|Uphill"
     },
     "V": {
-      "hint": "Dot dot dot dash: Beethoven's Fifth Symphony.",
+      "hint": "نقطة نقطة نقطة شرطة — السيمفونية الخامسة لبيتهوفن.",
       "examples": "Valley|Violet|Voyage"
     },
     "W": {
-      "hint": "Dot dash dash: starts short, ends long.",
+      "hint": "نقطة شرطة شرطة — يبدأ قصيراً وينتهي طويلاً.",
       "examples": "Waterfall|Wonder|Willow"
     },
     "X": {
-      "hint": "Dash dot dot dash: long, short, short, long.",
+      "hint": "شرطة نقطة نقطة شرطة — طويل، قصير، قصير، طويل.",
       "examples": "Xylophone|Xenon"
     },
     "Y": {
-      "hint": "Dash dot dash dash: mostly dashes.",
+      "hint": "شرطة نقطة شرطة شرطة — معظمها شرطات.",
       "examples": "Yellow|Yonder|Yoga"
     },
     "Z": {
-      "hint": "Dash dash dot dot: heavy start, light end.",
+      "hint": "شرطة شرطة نقطة نقطة — بداية ثقيلة ونهاية خفيفة.",
       "examples": "Zephyr|Zigzag|Zenith"
     },
-    "fallbackHint": "No mnemonic yet for this symbol."
+    "fallbackHint": "لا يوجد تلميح لهذا الرمز بعد."
   },
   "aiChat": {
     "openLabel": "فتح المساعد الذكي",
@@ -697,5 +782,206 @@
     "clearChat": "مسح المحادثة",
     "disclaimer": "قد تكون الإجابات غير دقيقة. يستخدم مفتاح API الخاص بك وحصتك.",
     "title": "AI Assistant"
+  },
+  "academy": {
+    "title": "أكاديمية مورس",
+    "description": "منهج متدرج، استوديو مفتاح تلغراف مباشر، محاكي اتصالات راديوية QSO، ومختبر توقيت PARIS.",
+    "tabs": {
+      "curriculum": "المنهج",
+      "keyer": "استوديو المفتاح",
+      "qso": "راديو QSO",
+      "timing": "مختبر التوقيت"
+    },
+    "curriculumOverviewTitle": "خريطة الإتقان",
+    "curriculumOverviewSummary": "تم إتقان {{mastered}} من أصل {{total}} رمزاً (دقة ≥80% خلال 3 محاولات على الأقل).",
+    "launchFocusedDrill": "بدء تدريب مركّز",
+    "stageMastered": "تم الإتقان",
+    "drillStage": "تدريب المرحلة",
+    "stages": {
+      "foundations": {
+        "title": "الأساسيات وإيقاع الإشارة",
+        "description": "إتقان النبضات الأحادية والثنائية لبناء الذاكرة الإيقاعية."
+      },
+      "coreLetters": {
+        "title": "الحروف عالية التكرار",
+        "description": "الركائز الأساسية للاتصالات اللاسلكية الدولية."
+      },
+      "extendedAlpha": {
+        "title": "أبجدية كوخ الموسّعة",
+        "description": "إكمال الأبجدية والتمييز بين الرموز المتشابهة."
+      },
+      "digitsProsigns": {
+        "title": "الأرقام وإشارات التشغيل",
+        "description": "تقارير الإشارة الرقمية وعلامات الترقيم الإجرائية."
+      },
+      "operatorFluency": {
+        "title": "طلاقة المشغّل (25 WPM)",
+        "description": "تطوير الفهم السمعي المباشر دون ترجمة بصرية."
+      }
+    },
+    "keyer": {
+      "title": "مفتاح التلغراف المباشر ومحلل الإيقاع",
+      "subtitle": "أرسل باستخدام مفتاح المسافة أو اللمس، أو بدّل إلى المضرب المزدوج (. / -).",
+      "straightKey": "مفتاح مستقيم",
+      "iambicPaddle": "مضرب مزدوج",
+      "pulseTrace": "راسم نبضات التوقيت",
+      "emptyTrace": "اضغط مطولاً على المسافة أو انقر أدناه لقياس إيقاعك.",
+      "keyingActive": "جارٍ الإرسال…",
+      "holdToKey": "اضغط مطولاً على المسافة أو انقر هنا",
+      "straightHint": "ضغطة قصيرة = نقطة (1u) · طويلة = شرطة (3u) · فواصل تلقائية",
+      "liveDecode": "فك التشفير المباشر",
+      "letterGap": "+ مسافة حرف",
+      "wordGap": "+ مسافة كلمة",
+      "metricsTitle": "القياسات",
+      "actualSpeed": "السرعة الفعلية",
+      "rhythmScore": "تناسق الإيقاع",
+      "targetSpeed": "السرعة المرجعية"
+    },
+    "qso": {
+      "listenTransmission": "استقبال المحطة",
+      "rxSignal": "جهاز الاستقبال",
+      "hideRx": "إخفاء النص",
+      "revealRx": "إظهار النص",
+      "hint": "تلميح",
+      "audioHiddenNotice": "وضع النسخ السمعي نشط. استمع جيداً أو انقر إظهار النص للتحقق.",
+      "yourReplyLabel": "ردك بشفرة مورس",
+      "transmitReply": "إرسال الرد",
+      "contactConfirmed": "تم تأكيد الاتصال اللاسلكي بنجاح!",
+      "partialCopy": "تطابق جزئي ({{score}}%)",
+      "expectedFormat": "الصيغة القياسية",
+      "bandControls": "إعدادات المستقبل",
+      "stationSpeed": "سرعة المحطة",
+      "qrmStatic": "تشويش النطاق (QRM)",
+      "scenarioList": "سيناريوهات الاتصال",
+      "scenarios": {
+        "cq": {
+          "title": "الرد على نداء CQ",
+          "context": "المحطة W1AW تنادي الجميع. رد بالصيغة القياسية."
+        },
+        "rst": {
+          "title": "تقرير الإشارة والموقع",
+          "context": "أكد الاستلام وأرسل تقرير إشارة 599."
+        },
+        "qrs": {
+          "title": "طلب إبطاء السرعة (QRS)",
+          "context": "المشغّل يرسل بسرعة؛ اطلب الإبطاء باستخدام QRS."
+        },
+        "sota": {
+          "title": "اتصال محطة قمة جبلية SOTA",
+          "context": "تواصل مع المحطة المحمولة EP3MJ/P وأرسل تقريراً سريعاً."
+        },
+        "signoff": {
+          "title": "إنهاء الاتصال (73 SK)",
+          "context": "أغلق الاتصال برموز الإجراء القياسية."
+        }
+      }
+    },
+    "timing": {
+      "title": "توقيت PARIS وفيزياء فارنسورث",
+      "subtitle": "استكشف النسب الدقيقة بالملي ثانية بين النقاط والشرطات والفواصل.",
+      "elementGap": "فاصل العنصر",
+      "letterGap": "فاصل الحرف",
+      "wordGap": "فاصل الكلمة",
+      "samplePhrase": "عبارة نموذجية",
+      "parameters": "معاملات التوقيت"
+    }
+  },
+  "coach": {
+    "title": "المدرب اليومي",
+    "subtitle": "نحو 10 دقائق: تسخين، مراجعة، استماع، راديو وإرسال.",
+    "open": "افتح المدرب اليومي",
+    "close": "إغلاق",
+    "start": "ابدأ الجلسة",
+    "continue": "أكمل الجلسة",
+    "doneToday": "انتهت جلسة اليوم. عُد غداً.",
+    "startAnother": "ابدأ جلسة أخرى",
+    "planTitle": "خطة اليوم",
+    "stepWarmup": "تسخين",
+    "stepWarmupDesc": "استمع إلى أضعف حروفك واكتبها.",
+    "stepReview": "مراجعة متباعدة",
+    "stepReviewDesc": "حروف يحين موعد مراجعتها اليوم.",
+    "stepListen": "نسخ سماعي",
+    "stepListenDesc": "استمع إلى مجموعات الحروف دون نص. تدريب على النسخ في الذهن.",
+    "stepRadio": "نسخ لاسلكي",
+    "stepRadioDesc": "انسخ علامة نداء وتقرير إشارة من نداء بأسلوب حقيقي.",
+    "stepSend": "إرسال",
+    "stepSendDesc": "أرسل الحرف بمفتاح مورس وافحص توقيتك.",
+    "task": "مهمة {{n}} من {{total}}",
+    "play": "شغّل مرة أخرى",
+    "promptLetter": "استمع واكتب الحرف",
+    "promptWord": "استمع واكتب مجموعة الحروف",
+    "promptCallsign": "انسخ علامة النداء من النداء",
+    "promptReport": "انسخ تقرير الإشارة",
+    "promptSend": "أرسل هذا الحرف بمورس",
+    "answerPlaceholder": "اكتب ما تسمعه",
+    "check": "تحقق",
+    "skip": "تخطٍ",
+    "showAnswer": "أظهر الإجابة",
+    "correct": "صحيح!",
+    "incorrect": "ليس تماماً. الإجابة هي {{answer}}.",
+    "next": "التالي",
+    "finish": "إنهاء",
+    "sessionDone": "اكتملت الجلسة. تم حفظ النقاط والتقدم.",
+    "keyGood": "توقيت جيد",
+    "keyLong": "طويل قليلاً (+{{percent}}٪)",
+    "keyShort": "قصير قليلاً (-{{percent}}٪)",
+    "tapToSend": "اضغط نقطة أو شرطة لكل عنصر. اضغط أطول قليلاً للشرطة.",
+    "reportTitle": "التقرير الأسبوعي",
+    "reportSessions": "الجلسات",
+    "reportAvgWpm": "متوسط السرعة",
+    "reportAccuracy": "الدقة",
+    "reportActiveDays": "الأيام النشطة",
+    "reportWeakest": "أضعف الحروف",
+    "reportDue": "مستحق للمراجعة",
+    "goalReview": "الهدف التالي: راجع {{count}} حرفاً مستحقاً.",
+    "goalPractice": "الهدف التالي: أكمل جلسة واحدة اليوم.",
+    "goalKeep": "الهدف التالي: حافظ على سلسلتك ودقة 90٪.",
+    "missionsTitle": "مهام الأسبوع",
+    "missionDays": "تدرّب في {{n}} أيام مختلفة",
+    "missionSessions": "أكمل {{n}} جلسات مدرب",
+    "missionCorrect": "أجب عن {{n}} مهام بشكل صحيح",
+    "claim": "احصل على {{xp}} نقطة",
+    "claimed": "تم الاستلام",
+    "challengeTitle": "تحدّي الأسبوع",
+    "challengeDesc": "شارك رمز هذا الأسبوع مع صديق. الأعلى دقة يفوز، ثم أكثر إجابات صحيحة.",
+    "challengeCode": "رمزك",
+    "challengeCopy": "انسخ الرمز",
+    "challengeCopied": "تم النسخ",
+    "challengeInput": "الصق رمز صديق",
+    "compare": "قارن",
+    "challengeWin": "فزت هذا الأسبوع!",
+    "challengeLose": "صديقك متقدم. حاول مرة أخرى هذا الأسبوع.",
+    "challengeDraw": "النتيجة تعادل.",
+    "challengeInvalid": "هذا الرمز غير صالح لهذا الأسبوع.",
+    "challengeNeedData": "أكمل مهمة واحدة للحصول على رمزك.",
+    "storyTitle": "حملة القصة",
+    "storyDesc": "أنت المشغّل الذي يعيد خط ترحيل بعيداً، فصلاً بعد فصل.",
+    "storyCurrent": "الفصل الحالي",
+    "storyGoLesson": "افتح الدرس {{char}}",
+    "story0Title": "الفصل 1: أول اتصال",
+    "story0Desc": "تعلّم المحاور K وM وU وR وE واسمع الإشارة تنبض بالحياة.",
+    "story1Title": "الفصل 2: الفريق الأساسي",
+    "story1Desc": "ابنِ الحروف الشائعة وحافظ على ثبات الخط.",
+    "story2Title": "الفصل 3: الليل الطويل",
+    "story2Desc": "وسّع الأبجدية وميّز الحروف المتشابهة في الصوت.",
+    "story3Title": "الفصل 4: أرقام في العاصفة",
+    "story3Desc": "انسخ الأرقام والرموز الإجرائية لإرسال تقارير الموقع.",
+    "story4Title": "الفصل 5: الإشارة الكاملة",
+    "story4Desc": "انسخ بسرعة دون النظر. عاد الخط بالكامل.",
+    "listenOnly": "لا يظهر النص حتى تجيب",
+    "speedLabel": "الصوت {{wpm}} WPM، الفواصل مثل {{gap}} WPM",
+    "leaderTitle": "الترتيب الأسبوعي",
+    "leaderDesc": "انشر نتيجتك على لوحة الأسبوع المشتركة. الدقة الأعلى أولاً، ثم عدد الإجابات الصحيحة.",
+    "leaderName": "اسمك",
+    "leaderPublish": "انشر نتيجتي",
+    "leaderPublishing": "جارٍ النشر…",
+    "leaderPublished": "نتيجتك على اللوحة.",
+    "leaderRefresh": "تحديث",
+    "leaderEmpty": "لا نتائج هذا الأسبوع بعد. كن الأول.",
+    "leaderError": "تعذر الوصول إلى لوحة الترتيب. تحقق من اتصالك وحاول مرة أخرى.",
+    "leaderYou": "أنت",
+    "leaderNoScore": "أجب عن مهمة واحدة أولاً ثم انشر نتيجتك.",
+    "leaderAnon": "مجهول",
+    "leaderScore": "{{accuracy}}% · {{correct}} صحيحة"
   }
 }

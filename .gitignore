@@ -1,50 +1,65 @@
 # Dependencies
-node_modules
-
-# Build output
-dist
-dist-ssr
-
-# Dependencies
 node_modules/
-**/node_modules/
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# Build output
+# Build and test output
 dist/
+dist-ssr/
 build/
 coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+.vite/
 
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Logs
+# Logs, caches, and diagnostics
 *.log
 npm-debug.log*
-
-# Test / tooling caches
-coverage
-*.tsbuildinfo
-
-# Dev server logs and pid files
-*.log
+yarn-debug.log*
+pnpm-debug.log*
 *.pid
+*.seed
+.eslintcache
+.cache/
+.parcel-cache/
 
-# Editor and OS files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.local
-
-# Secrets and local credentials
+# Local environment and secrets
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+*.keystore
+*.jks
+key.properties
 
-# Test reports
-playwright-report/
-test-results/
+# Runtime sync data and learner snapshots
+sync-data.json
+sync-data.json.tmp
+*.sqlite
+*.db
+
+# Python and generated files
+__pycache__/
+*.py[cod]
+*.bak
+*.orig
+*.swp
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.local
+
+# Local tool folders
+.freebuff/
+.cloud-attachments/

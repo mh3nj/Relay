@@ -12,7 +12,8 @@
     "progress": "Fortschritt",
     "encyclopedia": "Enzyklopädie",
     "settings": "Einstellungen",
-    "freeForever": "Für immer kostenlos"
+    "freeForever": "Für immer kostenlos",
+    "academy": "Akademie"
   },
   "common": {
     "copy": "Kopieren",
@@ -52,30 +53,33 @@
     "chartRange": "Diagrammbereich",
     "clearTranslation": "Übersetzung löschen",
     "reviewWeakSymbols": "Alle schwachen Symbole überprüfen",
-    "percent": "{{percent}} percent",
-    "less": "less",
-    "more": "more",
-    "requestFailed": "Request failed.",
+    "percent": "{{percent}} Prozent",
+    "less": "weniger",
+    "more": "mehr",
+    "requestFailed": "Anfrage fehlgeschlagen.",
     "rangeWeek": "1W",
     "rangeMonth": "1M",
-    "rangeAll": "ALL",
-    "daySun": "Sun",
-    "dayMon": "Mon",
-    "dayTue": "Tue",
-    "dayWed": "Wed",
-    "dayThu": "Thu",
-    "dayFri": "Fri",
-    "daySat": "Sat",
-    "eg": "e.g.",
-    "playMorseFor": "Play Morse for {{char}}"
+    "rangeAll": "ALLE",
+    "daySun": "So",
+    "dayMon": "Mo",
+    "dayTue": "Di",
+    "dayWed": "Mi",
+    "dayThu": "Do",
+    "dayFri": "Fr",
+    "daySat": "Sa",
+    "eg": "z. B.",
+    "playMorseFor": "Morse für {{char}} abspielen",
+    "review": "Wiederholen",
+    "drill": "Üben",
+    "send": "Senden"
   },
   "errorBoundary": {
-    "description": "Relay ist auf einen unerwarteten Fehler gestoßen. Dein gespeicherter Fortschritt ist nicht betroffen. Ein Neuladen behebt das Problem normalerweise.",
+    "description": "Relay ist auf einen unerwarteten Fehler gestoßen. Dein gespeicherter Fortschritt ist nicht betroffen — ein Neuladen behebt das Problem normalerweise.",
     "goHome": "Zur Startseite"
   },
   "dashboard": {
     "title": "Dashboard",
-    "description": "Mach dort weiter, wo du aufgehört hast, und sieh, was sich verändert hat.",
+    "description": "Verfolge deinen Fortschritt und werde zum Morse-Profi.",
     "startLearning": "Lernen starten",
     "streakDays": "{{count}} Tage Serie",
     "welcomeBack": "Willkommen zurück, Operator.",
@@ -89,17 +93,18 @@
     "recentBadges": "Letzte Abzeichen",
     "locked": "Gesperrt: {{label}}",
     "speedProgression": "Geschwindigkeitsentwicklung (WPM)",
-    "accuracyTooltip": "Accuracy: {{accuracy}}%",
+    "accuracyTooltip": "Genauigkeit: {{accuracy}}%",
     "greetingMorning": "Guten Morgen, Operator.",
     "greetingAfternoon": "Guten Tag, Operator.",
     "greetingEvening": "Guten Abend, Operator.",
-    "challengeComplete": "Gut gemacht. Die heutige Herausforderung ist geschafft.",
+    "challengeComplete": "Gut gemacht — die heutige Herausforderung ist geschafft.",
     "noSpeedDataYet": "In diesem Zeitraum gibt es noch keine Zeitsitzungen.",
-    "playAGame": "Ein Spiel spielen"
+    "playAGame": "Ein Spiel spielen",
+    "weakEmpty": "Noch nichts markiert – übe weiter."
   },
   "learn": {
     "title": "Lernen",
-    "description": "Koch-Lektionen, die jeweils einen Buchstaben ergänzen, mit Timing und Audio zum Nachhören.",
+    "description": "Progressive Koch-Methode-Lektionen mit animierter Zeichendarstellung, Timing und Wellenform-Wiedergabe.",
     "progress": "Fortschritt",
     "character": "Zeichen",
     "signalAnalysis": "Signalanalyse",
@@ -121,15 +126,15 @@
     "nextCharacter": "Nächstes Zeichen",
     "masteryGate": {
       "progress": "{{correct}}/{{needed}} richtig, um das nächste Zeichen freizuschalten",
-      "readyHint": "Gut gemacht. Du kannst weitermachen, wann immer du bereit bist.",
+      "readyHint": "Gut gemacht — du kannst weitermachen, wann immer du bereit bist.",
       "kochExplainer": "Die Lernreihenfolge folgt der Koch-Methode: Sie beginnt mit K und M (nicht A), weil sie sich maximal unterschiedlich anhören, was ein besseres Gehör für das Timing aufbaut, bevor kniffligere Ähnlichkeiten hinzukommen."
     },
-    "dot": "Dot",
-    "dash": "Dash"
+    "dot": "Punkt",
+    "dash": "Strich"
   },
   "practice": {
     "title": "Üben",
-    "description": "Kurze Übungen zu den Zeichen, die du immer wieder verwechselst.",
+    "description": "Verbessere Tempo und Erkennung mit gezielten Übungen, die sich auf deine schwächsten Symbole konzentrieren.",
     "modes": {
       "hearAndType": "Hören & Tippen",
       "readAndType": "Lesen & Tippen",
@@ -142,13 +147,14 @@
         "title": "Morsebaum-Explorer",
         "idle": "Drücke Start, um den Morsebaum zu erkunden",
         "path": "Pfad",
-        "deadEnd": "✕ Sackgasse: zurück zur Wurzel",
-        "hint": "Zum Navigieren die Punkt-Taste (L-Strg, . oder 4) oder die Strich-Taste (R-Strg, - oder 6) drücken",
+        "deadEnd": "✕ Sackgasse — zurück zur Wurzel",
+        "hint": "Drücke • (L-Ctrl / . / 4) oder − (R-Ctrl / - / 6) zum Navigieren",
         "pathEquals": " = {{char}}",
         "correct": "Richtig",
         "incorrect": "Falsch",
         "accuracy": "Genauigkeit",
-        "streak": "Serie"
+        "streak": "Serie",
+        "stepBack": "Schritt zurück"
       }
     },
     "hearAndType": {
@@ -156,27 +162,27 @@
       "replay": "Wiederholen",
       "inputPlaceholder": "Tippe das Zeichen…",
       "correct": "Richtig!",
-      "incorrect": "Nicht ganz. Das war '{{answer}}'",
-      "inputPlaceholderShort": "Type"
+      "incorrect": "Nicht ganz — das war '{{answer}}'",
+      "inputPlaceholderShort": "Tippen"
     },
     "readAndType": {
       "instructions": "Lies den Morsecode und tippe das dargestellte Zeichen.",
       "inputPlaceholder": "Tippe das Zeichen…",
-      "inputPlaceholderShort": "Type"
+      "inputPlaceholderShort": "Tippen"
     },
     "translateDrill": {
       "instructions": "Sende den Morsecode für das angezeigte Zeichen mit . und - Tasten.",
       "spaceToKey": "Tippe . und - direkt oder verwende L-Strg / R-Strg"
     },
     "endless": {
-      "instructions": "Höre zu und tippe in deinem eigenen Tempo. Kein Timer, kein Druck. Höre auf, wann immer du möchtest.",
+      "instructions": "Höre zu und tippe in deinem eigenen Tempo — kein Timer, kein Druck. Höre auf, wann immer du möchtest.",
       "stop": "Sitzung beenden",
       "summary": "Sitzungszusammenfassung"
     },
     "memory": {
       "instructions": "Sieh dir die Sequenz an und gib sie in der richtigen Reihenfolge wieder.",
       "watchPrompt": "Beobachten…",
-      "yourTurn": "Du bist dran. Tippe die gesehene Sequenz",
+      "yourTurn": "Du bist dran — tippe die gesehene Sequenz",
       "sequenceLength": "Sequenz: {{length}}",
       "bestLength": "Beste: {{length}}",
       "roundFailed": "Das ist nicht ganz richtig. Beste Sequenz: {{length}}",
@@ -207,22 +213,24 @@
     "focusedFilter": {
       "label": "Fokussiertes Üben: {{chars}}",
       "clear": "Filter löschen"
+    },
+    "morseTree": {
+      "tapToWalk": "Tippe Punkt/Strich, um im Baum zu einem Zeichen zu gehen."
     }
   },
   "games": {
     "title": "Spiele",
-    "description": "Fünf kleine Spiele für zwischendurch, ganz ohne Lektion.",
+    "description": "Spielerische Mini-Spiele, die Timing und Wiedererkennung in etwas Verspieltes verwandeln.",
     "notPlayedYet": "Noch nicht gespielt",
     "best": "Beste: {{score}}",
     "play": "Spielen",
     "score": "Punktzahl",
     "topWpm": "Höchste WPM",
     "destroyed": "Zerstört",
-    "rounds": "Runden",
     "newHighScore": "Neuer Highscore!",
     "morseInvaders": {
-      "title": "Morse-Invasoren",
-      "cardDescription": "Buchstaben fallen von oben. Tippe ihren Punkt/Strich-Code, bevor sie landen.",
+      "title": "Morse Invaders",
+      "cardDescription": "Buchstaben fallen von oben — tippe ihren Punkt/Strich-Code, bevor sie landen.",
       "instructions": "Buchstaben fallen von oben. Tippe ihren Morsecode (Punkt/Strich), bevor sie landen. Drei Fehler und das Spiel ist aus.",
       "hint": "Tippe auf die Tasten, drücke . / -, oder verwende L-Strg / R-Strg",
       "bestScore": "Beste Punktzahl: {{score}}",
@@ -230,33 +238,34 @@
       "dash": "Strich",
       "dot": "Punkt",
       "difficulty": {
-        "easy": "Einfach (langsames Fallen)",
+        "easy": "Leicht (langsames Fallen)",
         "medium": "Mittel (normal)",
         "hard": "Schwer (schnelles Fallen)"
-      }
+      },
+      "tapToKey": "Tippe Punkt/Strich, um das fallende Zeichen einzugeben, bevor es landet."
     },
     "signalRush": {
-      "title": "Signalrausch",
+      "title": "Signal Rush",
       "cardDescription": "Höre zu und tippe so schnell du kannst. Die Geschwindigkeit steigt mit jeder richtigen Antwort.",
       "instructions": "Höre zu und tippe so schnell du kannst. Die Geschwindigkeit erhöht sich mit jeder richtigen Antwort. Drei Fehler beenden den Lauf.",
       "speedLabel": "Geschwindigkeit: {{wpm}} WPM",
       "bestScore": "Beste Punktzahl: {{score}}",
       "difficulty": {
-        "easy": "Einfach (sanfte Steigerung)",
+        "easy": "Leicht (sanfte Steigerung)",
         "medium": "Mittel (normal)",
         "hard": "Schwer (starke Steigerung)"
       }
     },
     "decodeTranslate": {
       "title": "Entschlüsseln & Übersetzen",
-      "cardDescription": "Höre ein ganzes Wort in Morsecode. Tippe das entschlüsselte Wort, bevor die Zeit abläuft.",
-      "instructions": "Höre die Morsecode-Folge und tippe dann das Wort, das sie ergibt. Mit jeder richtigen Antwort wird die Zeit knapper.",
-      "replay": "Nochmal anhören",
+      "cardDescription": "Höre ein ganzes Wort in Morsecode — tippe das Wort, bevor die Zeit abläuft.",
+      "instructions": "Höre die Morsefolge und tippe dann das Wort, das sie ergibt. Mit jeder richtigen Antwort wird die Zeit kürzer.",
+      "replay": "Nochmal",
       "inputPlaceholder": "Wort eingeben…",
-      "correctWord": "{{word}}, richtig!",
-      "incorrectWord": "Das war „{{word}}“",
+      "correctWord": "{{word}} — Richtig!",
+      "incorrectWord": "Das war '{{word}}'",
       "difficulty": {
-        "easy": "Einfach (3-Buchstaben-Wörter)",
+        "easy": "Leicht (3-Buchstaben-Wörter)",
         "medium": "Mittel (5-Buchstaben-Wörter)",
         "hard": "Schwer (Sätze & Satzzeichen)"
       },
@@ -265,29 +274,33 @@
     },
     "morseMatch": {
       "title": "Morse-Paare",
-      "cardDescription": "Decke Karten auf und finde zu jedem Buchstaben seinen Morsecode. Reines visuelles Gedächtnis.",
-      "instructions": "Decke jeweils zwei Karten auf, um passende Buchstaben/Morse-Paare zu finden. Alle Paare gefunden = Runde gewonnen.",
+      "cardDescription": "Drehe Karten um und finde Paare aus Buchstabe und Morsecode — reines visuelles Gedächtnis.",
+      "instructions": "Drehe zwei Karten auf einmal um und finde passende Paare aus Buchstabe und Morsecode. Alle Paare gefunden = Runde gewonnen.",
       "pairsFound": "Paare: {{count}}/{{total}}",
-      "flips": "Aufdeckungen: {{count}}",
+      "flips": "Umdrehungen: {{count}}",
       "timeBonus": "Zeitbonus",
       "youWon": "Alle Paare gefunden!",
       "difficulty": {
-        "easy": "Einfach (4×4)",
+        "easy": "Leicht (4×4)",
         "hard": "Schwer (6×6)"
       },
       "bestScore": "Bestwert: {{score}}"
     },
     "emergencyRelay": {
-      "title": "Notruf-Staffel",
-      "cardDescription": "Reagiere auf Notrufsignale unter einem schrumpfenden Timer. Mit jedem Fehler steigt der Druck.",
-      "instructions": "Ein Notrufsignal blinkt auf. Sende den richtigen Morsecode, bevor der Timer abläuft. Fehler beschleunigen die Uhr.",
+      "title": "Notfall-Relais",
+      "cardDescription": "Reagiere auf Notrufsignale, während der Timer schrumpft — jeder Fehler erhöht den Druck.",
+      "instructions": "Ein Notsignal blinkt auf. Sende den richtigen Morsecode, bevor die Zeit abläuft. Fehler beschleunigen die Uhr.",
       "timer": "{{ms}}ms",
       "lifeLost": "Zu langsam!",
       "bestScore": "Bestwert: {{score}}",
       "difficulty": {
-        "easy": "Einfach (SOS + Buchstaben)",
+        "easy": "Leicht (SOS + Buchstaben)",
         "hard": "Schwer (mit Satzzeichen)"
-      }
+      },
+      "decodedPreview": "Dekodierte Vorschau",
+      "readReport": "Lies den Einsatzbericht und gib die Nachricht dann vor Ablauf der Zeit in Morsecode ein.",
+      "hearReference": "Referenz anhören",
+      "inputPlaceholder": "Nachricht in Morsecode eingeben (. und -)"
     },
     "accuracy": "Genauigkeit",
     "bestCombo": "Beste Combo",
@@ -296,7 +309,7 @@
   },
   "progress": {
     "title": "Fortschrittsanalyse",
-    "description": "Sieh, was du schon beherrschst und was noch Arbeit braucht.",
+    "description": "Verfolge deine Meisterschaft und erkenne Verbesserungsbereiche.",
     "exportReport": "Bericht exportieren",
     "mastery": "Meisterschaft",
     "practiceTime": "Übungszeit",
@@ -309,7 +322,7 @@
     "notPracticedYet": "Noch nicht geübt",
     "accuracyLabel": "Gen.: {{percent}}% ({{attempts}} Versuche)",
     "confusingPairs": "Verwechslungspaare",
-    "noMixups": "Noch keine Verwechslungen aufgezeichnet. Übe weiter und dies füllt sich automatisch.",
+    "noMixups": "Noch keine Verwechslungen aufgezeichnet — übe weiter und dies füllt sich automatisch.",
     "mixupCount": "{{count}} Verwechslung",
     "mixupCount_other": "{{count}} Verwechslungen",
     "focusedPractice": "Fokussiertes Üben",
@@ -319,7 +332,7 @@
     "xpProgress": "{{current}} / {{total}} XP",
     "activityHeatmap": "Aktivität",
     "dueForReview": "Zur Wiederholung fällig",
-    "dueForReviewEmpty": "Momentan nichts fällig. Übe weiter, um das so zu halten.",
+    "dueForReviewEmpty": "Momentan nichts fällig — übe weiter, um das so zu halten.",
     "reviewNow": "Jetzt wiederholen",
     "badgesTitle": "Abzeichen",
     "badges": {
@@ -337,12 +350,18 @@
       "level5": "Level 5",
       "level10": "Level 10"
     },
-    "activeDaysThisMonth": "{{count}} active days this month",
-    "masteryLabel": "{{percent}}% mastery"
+    "activeDaysThisMonth": "{{count}} aktive Tage diesen Monat",
+    "masteryLabel": "{{percent}}% beherrscht",
+    "mistakeNotebook": "Fehlerheft",
+    "noMistakes": "Noch keine Fehler erfasst — weiter üben!",
+    "missedCount": "{{misses}} verfehlt · {{percent}}% Genauigkeit",
+    "allCaughtUp": "Alles erledigt",
+    "notReachedYet": "Noch nicht erreicht",
+    "last12Weeks": "Letzte 12 Wochen"
   },
   "encyclopedia": {
     "title": "Enzyklopädie",
-    "description": "Jedes Zeichen mit Code, Timing und ein wenig Geschichte.",
+    "description": "Jedes Symbol mit Audio, Timing, Geschichte und verwandten Zeichen.",
     "searchPlaceholder": "Zeichen oder Phonetik suchen…",
     "categories": {
       "all": "Alle",
@@ -355,15 +374,17 @@
     "prosignsTitle": "Prosigns & Spezielle Signale",
     "abbreviationsTitle": "Häufige Abkürzungen",
     "historyTitle": "Eine kurze Geschichte",
-    "historyText": "Der Morsecode wurde in den 1830er und 1840er Jahren von Samuel Morse und Alfred Vail für den elektrischen Telegrafen entwickelt. Der ursprüngliche amerikanische Morsecode wurde später zum heute verwendeten internationalen Morsecode weiterentwickelt, der das Timing standardisiert und Unterstützung für akzentuierte Buchstaben hinzufügt. Lange nachdem die Telegrafie verschwand, lebte der Code im Amateurfunk, in der Luftfahrt und in der Schifffahrt weiter, geschätzt dafür, wie weit ein einfaches Ein/Aus-Signal durch Rauschen tragen kann, das Sprache übertönen würde."
+    "historyText": "Der Morsecode wurde in den 1830er und 1840er Jahren von Samuel Morse und Alfred Vail für den elektrischen Telegrafen entwickelt. Der ursprüngliche amerikanische Morsecode wurde später zum heute verwendeten internationalen Morsecode weiterentwickelt, der das Timing standardisiert und Unterstützung für akzentuierte Buchstaben hinzufügt. Lange nachdem die Telegrafie verschwand, lebte der Code im Amateurfunk, in der Luftfahrt und in der Schifffahrt weiter — geschätzt dafür, wie weit ein einfaches Ein/Aus-Signal durch Rauschen tragen kann, das Sprache übertönen würde.",
+    "detailTitle": "Symbol-Inspektor",
+    "practiceSymbol": "'{{char}}' üben"
   },
   "translator": {
     "title": "Übersetzer",
-    "description": "Übersetze Text in Morsecode und zurück oder dekodiere eine Audioaufnahme. Funktioniert offline.",
+    "description": "Übersetze Text und Morsecode live, höre ihn dir an oder dekodiere eine Audioaufnahme — alles offline.",
     "plainText": "Klartext",
     "morseCode": "Morsecode",
     "textPlaceholder": "Text zum Übersetzen eingeben...",
-    "morsePlaceholder": ".. --- ...",
+    "morsePlaceholder": "... --- ...",
     "swapDirection": "Übersetzungsrichtung tauschen",
     "decodeAudio": "Audio dekodieren",
     "decodeAudioDescription": "Lade eine Morsecode-Aufnahme hoch, die auf diesem Gerät dekodiert wird.",
@@ -371,13 +392,13 @@
     "orDragAndDrop": "oder per Drag & Drop",
     "fileSizeLimit": "Audiodateien bis zu 10 MB",
     "decoding": "Dekodieren…",
-    "decoded": "Dekodiert, Konfidenz {{confidence}}%",
+    "decoded": "Dekodiert — Konfidenz {{confidence}}%",
     "unrecognizedSequences": "Nicht erkannte Sequenzen: {{sequences}}",
     "useThisText": "Diesen Text verwenden",
-    "fileTooLarge": "Die Datei ist zu groß. Bitte unter 10 MB halten.",
+    "fileTooLarge": "Die Datei ist zu groß — bitte unter 10 MB halten.",
     "notAudioFile": "Das sieht nicht wie eine Audiodatei aus.",
     "noSignalDetected": "In dieser Aufnahme wurde kein Morse-Signal erkannt.",
-    "decodeFailed": "Diese Datei konnte nicht dekodiert werden. Sie könnte beschädigt oder in einem nicht unterstützten Format sein.",
+    "decodeFailed": "Diese Datei konnte nicht dekodiert werden — sie könnte beschädigt oder in einem nicht unterstützten Format sein.",
     "speedWpm": "Geschwindigkeit (WPM)",
     "toneHz": "Ton (Hz)",
     "exportTxt": "TXT exportieren",
@@ -401,9 +422,9 @@
       "character": "Zeichen",
       "code": "Morsecode",
       "addEntry": "Zeichen hinzufügen",
-      "conflictWarning": "'{{code}}' wird bereits von '{{other}}' verwendet, daher wird die Dekodierung mehrdeutig.",
+      "conflictWarning": "'{{code}}' wird bereits von '{{other}}' verwendet — die Dekodierung wird mehrdeutig sein.",
       "invalidCode": "Nur Punkte und Striche sind erlaubt.",
-      "noEntries": "Noch keine benutzerdefinierten Zeichen. Füge unten eines hinzu.",
+      "noEntries": "Noch keine benutzerdefinierten Zeichen — füge unten eines hinzu.",
       "removeEntry": "Entfernen"
     },
     "script": {
@@ -421,11 +442,12 @@
       "zh": "Chinese (中文)",
       "el": "Greek (Ελληνικά)",
       "he": "Hebrew (עברית)"
-    }
+    },
+    "signalStats": "{{dits}} Dits · {{dahs}} Dahs · ~{{seconds}}s"
   },
   "settings": {
     "title": "Einstellungen",
-    "description": "Design, Audio, Timing, Backups und der KI-Assistent.",
+    "description": "Designs, Sprachen, Audiotiming, Barrierefreiheit, Datensicherung und Info.",
     "sections": {
       "language": "Sprache",
       "backup": "Daten & Backup",
@@ -433,10 +455,11 @@
       "appearance": "Erscheinungsbild",
       "audio": "Audio & Timing",
       "accessibility": "Barrierefreiheit",
-      "shortcuts": "Tastaturkürzel"
+      "shortcuts": "Tastaturkürzel",
+      "about": "Über Relay"
     },
     "language": {
-      "description": "Wähle die Anzeigesprache der App. Die meisten Bereiche sind übersetzt, einzelne Texte können noch auf Englisch erscheinen.",
+      "description": "Wähle die Anzeigesprache der App.",
       "placeholderBadge": "Platzhalter"
     },
     "backup": {
@@ -448,7 +471,7 @@
       "neverBackedUp": "Noch kein automatisches Backup",
       "downloadNow": "Jetzt Backup herunterladen",
       "saveToFolder": "In synchronisierten Ordner speichern",
-      "saveToFolderDescription": "Wähle einen mit Google Drive, Dropbox oder iCloud synchronisierten Ordner aus, und Relay schreibt dein Backup direkt dorthin. Kein Konto erforderlich.",
+      "saveToFolderDescription": "Wähle einen mit Google Drive, Dropbox oder iCloud synchronisierten Ordner aus, und Relay schreibt dein Backup direkt dorthin — kein Konto erforderlich.",
       "saveToFolderUnsupported": "Dein Browser unterstützt das direkte Speichern in einem Ordner nicht. Verwende stattdessen „Jetzt Backup herunterladen\" und verschiebe die Datei dann in deinen synchronisierten Ordner.",
       "restoreFromFile": "Aus Datei wiederherstellen",
       "restoreWarning": "Die Wiederherstellung überschreibt deinen aktuellen Fortschritt.",
@@ -457,10 +480,17 @@
       "factoryReset": "Zurücksetzen",
       "factoryResetWarning": "Dies löscht dauerhaft alle Fortschritte, Statistiken und Einstellungen auf diesem Gerät. Dies kann nicht rückgängig gemacht werden.",
       "factoryResetConfirm": "Ja, alles löschen",
-      "resetFailed": "Etwas ist schiefgelaufen und deine Daten wurden nicht zurückgesetzt. Es wurde nichts gelöscht."
+      "resetFailed": "Etwas ist schiefgelaufen und deine Daten wurden nicht zurückgesetzt. Es wurde nichts gelöscht.",
+      "copyBackup": "Backup kopieren",
+      "backupCopied": "Backup kopiert. Füge es an einem sicheren Ort ein, z. B. in Notizen, einer E-Mail an dich selbst oder einem Cloud-Speicher.",
+      "restoreFromClipboard": "Aus Zwischenablage wiederherstellen",
+      "restoreClipboardHint": "Kopiere zuerst ein Relay-Backup und tippe dann auf „Aus Zwischenablage wiederherstellen“.",
+      "restoreClipboardInvalid": "Die Zwischenablage enthält kein gültiges Relay-Backup.",
+      "transferError": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+      "resetDone": "Alle lokalen Daten wurden gelöscht."
     },
     "ai": {
-      "description": "Stelle Fragen zu Morsecode, Timing oder zur Funktionsweise der App, direkt in Relay. Dies verwendet deinen eigenen API-Schlüssel und sendet niemals etwas außer deinen Chat-Nachrichten.",
+      "description": "Stelle Fragen zu Morsecode, Timing oder zur Funktionsweise der App — direkt in Relay. Dies verwendet deinen eigenen API-Schlüssel und sendet niemals etwas außer deinen Chat-Nachrichten.",
       "provider": "Anbieter",
       "apiKey": "API-Schlüssel",
       "apiKeyPlaceholder": "API-Schlüssel einfügen",
@@ -496,7 +526,15 @@
       "installDescription": "Installiere die App für ein vollbildfähiges, offlinefähiges Erlebnis mit eigenem Symbol.",
       "install": "App installieren",
       "installed": "Bereits installiert",
-      "installUnsupported": "Dein Browser unterstützt hier keine Ein-Klick-Installation. Suche stattdessen in deinem Browsermenü nach „Zum Startbildschirm hinzufügen\" oder „Installieren\"."
+      "installUnsupported": "Dein Browser unterstützt hier keine Ein-Klick-Installation — suche stattdessen in deinem Browsermenü nach „Zum Startbildschirm hinzufügen\" oder „Installieren\".",
+      "searchThemes": "42 Designs durchsuchen…",
+      "filterAll": "Alle (42)",
+      "filterCore": "Relay Basis (8)",
+      "filterMh3njDark": "Mh3nj Dunkel (17)",
+      "filterMh3njLight": "Mh3nj Hell (17)",
+      "lightTag": "Hell",
+      "darkTag": "Dunkel",
+      "noThemes": "Keine Designs gefunden"
     },
     "audioSettings": {
       "title": "Standardgeschwindigkeit & Ton",
@@ -504,7 +542,7 @@
       "wpm": "Standardgeschwindigkeit (WPM)",
       "farnsworth": "Farnsworth-Abstand",
       "farnsworthOff": "Aus (der Zeichengeschwindigkeit entsprechen)",
-      "farnsworthHelp": "Verlangsamt den Abstand zwischen Buchstaben/Wörtern, während die Geschwindigkeit jedes Buchstabens schnell bleibt, eine klassische Technik zum Lernen mit hoher Zeichengeschwindigkeit.",
+      "farnsworthHelp": "Verlangsamt den Abstand zwischen Buchstaben/Wörtern, während die Geschwindigkeit jedes Buchstabens schnell bleibt — eine klassische Technik zum Lernen mit hoher Zeichengeschwindigkeit.",
       "frequency": "Ton (Hz)",
       "volume": "Lautstärke",
       "reset": "Auf Standard zurücksetzen"
@@ -533,155 +571,202 @@
       "morseInvadersDash": "Strich senden",
       "spaceKey": "Leertaste",
       "dotKey": ". oder 4",
-      "dashKey": "- oder 6"
+      "dashKey": "- oder 6",
+      "description": "Klicke auf eine Tastenbelegung und drücke eine beliebige Taste (oder Kombination). Esc bricht ab.",
+      "pressAnyKey": "Taste drücken…",
+      "resetAll": "Alle zurücksetzen",
+      "unbind": "Lösen",
+      "swap": "Tauschen",
+      "conflictWith": "Konflikt mit {{other}}",
+      "actions": {
+        "transmit": "Handtaste (Halten)",
+        "dot": "Punkt (•)",
+        "dotAlt": "Alt. Punkt (•)",
+        "dash": "Strich (−)",
+        "dashAlt": "Alt. Strich (−)",
+        "letterSpace": "Buchstabenabstand",
+        "wordSpace": "Wortabstand (/)",
+        "backspace": "Rücktaste / Zurück"
+      },
+      "contexts": {
+        "keyer": "Lernen, Akademie, Üben, Relay",
+        "allInput": "Lernen, Üben, Spiele, Taste",
+        "relay": "Notfall-Relay",
+        "editing": "Morsebaum & Relay"
+      }
+    },
+    "about": {
+      "developedBy": "Entwickelt von Mohsen Jafari (mh3n.com) bei Dahgan (dahgan.com) mit Unterstützung des Markenstudios Parsegan (parsegan.com).",
+      "website": "Relay-Website"
+    },
+    "sync": {
+      "title": "LAN-Synchronisierung",
+      "description": "Synchronisiere alle Daten mit einem anderen Relay-Gerät im selben WLAN/Hotspot. Nur manuelle Synchronisierung.",
+      "serverUrl": "Server-URL für Synchronisierung",
+      "token": "Synchronisierungs-Token",
+      "tokenPlaceholder": "Server-Token einfügen",
+      "now": "Jetzt synchronisieren",
+      "syncing": "Synchronisiere…",
+      "synced": "Mit dem anderen Gerät synchronisiert.",
+      "failed": "Synchronisierung fehlgeschlagen. Prüfe Server-URL/Token und versuche es erneut.",
+      "conflictTitle": "Synchronisierungskonflikte",
+      "conflictDescription": "Beide Geräte haben diese Daten seit der letzten Synchronisierung geändert. Wähle für jeden Eintrag, welche Version bleiben soll.",
+      "mine": "Dieses Gerät",
+      "theirs": "Anderes Gerät",
+      "useMineAll": "Für alle dieses Gerät verwenden",
+      "useTheirsAll": "Für alle anderes Gerät verwenden",
+      "resolve": "Lösen & synchronisieren",
+      "resolved": "Konflikte gelöst und synchronisiert.",
+      "cancel": "Abbrechen",
+      "hint": "Starte den mitgelieferten Synchronisierungsserver auf diesem Rechner und kopiere dann seine LAN-IP und den Token hierher. Die mobile App kann den Server automatisch finden."
     }
   },
   "mnemonics": {
     "0": {
-      "hint": "Five dashes: the longest number.",
+      "hint": "Fünf Striche — die längste Ziffer.",
       "examples": "Zero"
     },
     "1": {
-      "hint": "One dot, four dashes.",
+      "hint": "Ein Punkt, vier Striche.",
       "examples": "First"
     },
     "2": {
-      "hint": "Two dots, three dashes.",
+      "hint": "Zwei Punkte, drei Striche.",
       "examples": "Second"
     },
     "3": {
-      "hint": "Three dots, two dashes.",
+      "hint": "Drei Punkte, zwei Striche.",
       "examples": "Third"
     },
     "4": {
-      "hint": "Four dots, one dash.",
+      "hint": "Vier Punkte, ein Strich.",
       "examples": "Fourth"
     },
     "5": {
-      "hint": "Five dots: all short.",
+      "hint": "Fünf Punkte — alle kurz.",
       "examples": "Fifth"
     },
     "6": {
-      "hint": "One dash, four dots.",
+      "hint": "Ein Strich, vier Punkte.",
       "examples": "Sixth"
     },
     "7": {
-      "hint": "Two dashes, three dots.",
+      "hint": "Zwei Striche, drei Punkte.",
       "examples": "Seventh"
     },
     "8": {
-      "hint": "Three dashes, two dots.",
+      "hint": "Drei Striche, zwei Punkte.",
       "examples": "Eighth"
     },
     "9": {
-      "hint": "Four dashes, one dot.",
+      "hint": "Vier Striche, ein Punkt.",
       "examples": "Ninth"
     },
     "A": {
-      "hint": "A short dot, then a long dash: like saying 'a-BOUT'.",
+      "hint": "Ein kurzer Punkt, dann ein langer Strich — wie „a-BOUT“.",
       "examples": "Apple|Around|Ago"
     },
     "B": {
-      "hint": "One long dash, then three short dots.",
+      "hint": "Ein langer Strich, dann drei kurze Punkte.",
       "examples": "Banana|Bottle|Beacon"
     },
     "C": {
-      "hint": "Dash dot dash dot: a rhythmic, rocking pattern.",
+      "hint": "Strich Punkt Strich Punkt — ein rhythmisches, wiegendes Muster.",
       "examples": "Coconut|Circle|Compass"
     },
     "D": {
-      "hint": "One dash, two dots: 'DAH-dit-dit'.",
+      "hint": "Ein Strich, zwei Punkte — „DAH-dit-dit“.",
       "examples": "Dog|Delta|Drum"
     },
     "E": {
-      "hint": "The shortest, sharpest sound: just one dot.",
+      "hint": "Der kürzeste, schärfste Klang — nur ein Punkt.",
       "examples": "Echo|Egg|Elephant"
     },
     "F": {
-      "hint": "Dot dot dash dot: fast and fluttery.",
+      "hint": "Punkt Punkt Strich Punkt — schnell und flatterig.",
       "examples": "Falcon|Forest|Flute"
     },
     "G": {
-      "hint": "Two dashes, then a dot: 'GAH-gah-dit'.",
+      "hint": "Zwei Striche, dann ein Punkt — „GAH-gah-dit“.",
       "examples": "Garden|Guitar|Galaxy"
     },
     "H": {
-      "hint": "Four quick dots in a row: like a giggle.",
+      "hint": "Vier schnelle Punkte hintereinander — wie ein Kichern.",
       "examples": "Harbor|Hello|Horizon"
     },
     "I": {
-      "hint": "Two short dots: brief and light.",
+      "hint": "Zwei kurze Punkte — knapp und leicht.",
       "examples": "Island|Ice|Igloo"
     },
     "J": {
-      "hint": "One dot, three dashes: starts short, stays long.",
+      "hint": "Ein Punkt, drei Striche — beginnt kurz, bleibt lang.",
       "examples": "Jungle|Jupiter|Journey"
     },
     "K": {
-      "hint": "Dash dot dash: 'KAH-dit-DAH'.",
+      "hint": "Strich Punkt Strich — „KAH-dit-DAH“.",
       "examples": "Kite|Koala|Kettle"
     },
     "L": {
-      "hint": "Dot dash dot dot: a lilting little run.",
+      "hint": "Punkt Strich Punkt Punkt — ein beschwingter kleiner Lauf.",
       "examples": "Lantern|Lighthouse|Lemon"
     },
     "M": {
-      "hint": "Two dashes: 'MAH-dah', slow and heavy.",
+      "hint": "Zwei Striche — „MAH-dah“, langsam und schwer.",
       "examples": "Mountain|Moon|Music"
     },
     "N": {
-      "hint": "One dash, one dot: 'NAH-dit'.",
+      "hint": "Ein Strich, ein Punkt — „NAH-dit“.",
       "examples": "Nest|North|Nova"
     },
     "O": {
-      "hint": "Three long dashes: the roundest, heaviest letter.",
+      "hint": "Drei lange Striche — der rundeste, schwerste Buchstabe.",
       "examples": "Ocean|Orbit|Oasis"
     },
     "P": {
-      "hint": "Dot dash dash dot: bookended by dots.",
+      "hint": "Punkt Strich Strich Punkt — von Punkten eingefasst.",
       "examples": "Puzzle|Planet|Piano"
     },
     "Q": {
-      "hint": "Dash dash dot dash: mostly long, one short.",
+      "hint": "Strich Strich Punkt Strich — meist lang, einer kurz.",
       "examples": "Quartz|Quest|Quiet"
     },
     "R": {
-      "hint": "Dot dash dot: a little arch shape.",
+      "hint": "Punkt Strich Punkt — eine kleine Bogenform.",
       "examples": "River|Rocket|Rainbow"
     },
     "S": {
-      "hint": "Three quick dots: 'dit-dit-dit', like a snake hiss.",
+      "hint": "Drei schnelle Punkte — „dit-dit-dit“, wie ein Zischen.",
       "examples": "Sunset|Silver|Star"
     },
     "T": {
-      "hint": "A single dash: the longest, simplest sound.",
+      "hint": "Ein einzelner Strich — der längste, einfachste Klang.",
       "examples": "Tree|Thunder|Torch"
     },
     "U": {
-      "hint": "Dot dot dash: two short, one long.",
+      "hint": "Punkt Punkt Strich — zwei kurz, einer lang.",
       "examples": "Umbrella|Universe|Uphill"
     },
     "V": {
-      "hint": "Dot dot dot dash: Beethoven's Fifth Symphony.",
+      "hint": "Punkt Punkt Punkt Strich — Beethovens Fünfte.",
       "examples": "Valley|Violet|Voyage"
     },
     "W": {
-      "hint": "Dot dash dash: starts short, ends long.",
+      "hint": "Punkt Strich Strich — beginnt kurz, endet lang.",
       "examples": "Waterfall|Wonder|Willow"
     },
     "X": {
-      "hint": "Dash dot dot dash: long, short, short, long.",
+      "hint": "Strich Punkt Punkt Strich — lang, kurz, kurz, lang.",
       "examples": "Xylophone|Xenon"
     },
     "Y": {
-      "hint": "Dash dot dash dash: mostly dashes.",
+      "hint": "Strich Punkt Strich Strich — meist Striche.",
       "examples": "Yellow|Yonder|Yoga"
     },
     "Z": {
-      "hint": "Dash dash dot dot: heavy start, light end.",
+      "hint": "Strich Strich Punkt Punkt — schwerer Anfang, leichtes Ende.",
       "examples": "Zephyr|Zigzag|Zenith"
     },
-    "fallbackHint": "No mnemonic yet for this symbol."
+    "fallbackHint": "Noch kein Merksatz für dieses Zeichen."
   },
   "aiChat": {
     "openLabel": "KI-Assistent öffnen",
@@ -697,5 +782,206 @@
     "clearChat": "Unterhaltung löschen",
     "disclaimer": "Antworten können ungenau sein. Verwendet deinen eigenen API-Schlüssel und dein Kontingent.",
     "title": "AI Assistant"
+  },
+  "academy": {
+    "title": "Morse-Akademie",
+    "description": "Strukturierte Lernstufen, Live-Morsetaste mit Rhythmusanalyse, QSO-Funktrainer und PARIS-Timing-Labor.",
+    "tabs": {
+      "curriculum": "Lehrplan",
+      "keyer": "Tasten-Studio",
+      "qso": "QSO-Funk",
+      "timing": "Timing-Labor"
+    },
+    "curriculumOverviewTitle": "Lernpfad-Fortschritt",
+    "curriculumOverviewSummary": "{{mastered}} von {{total}} Zeichen gemeistert (≥80 % Genauigkeit bei mind. 3 Versuchen).",
+    "launchFocusedDrill": "Gezieltes Training starten",
+    "stageMastered": "Gemeistert",
+    "drillStage": "Stufe trainieren",
+    "stages": {
+      "foundations": {
+        "title": "Grundlagen & Signalrhythmus",
+        "description": "Kurze und lange Basiszeichen für verlässliches Taktgefühl meistern."
+      },
+      "coreLetters": {
+        "title": "Häufige Kernbuchstaben",
+        "description": "Die wichtigsten Buchstaben im internationalen Funkverkehr."
+      },
+      "extendedAlpha": {
+        "title": "Erweitertes Koch-Alphabet",
+        "description": "Das gesamte Alphabet vervollständigen und Verwechslungen auflösen."
+      },
+      "digitsProsigns": {
+        "title": "Ziffern & Betriebszeichen",
+        "description": "Signalrapporte, Koordinaten und Satzzeichen sicher beherrschen."
+      },
+      "operatorFluency": {
+        "title": "Hör-Flüssigkeit (25 WpM)",
+        "description": "Direktes Kopfhören ohne gedankliche Übersetzung trainieren."
+      }
+    },
+    "keyer": {
+      "title": "Live-Morsetaste & Rhythmus-Oszilloskop",
+      "subtitle": "Geben Sie Zeichen per Leertaste/Touch oder über Punkt/Strich-Paddles (. / -) ein.",
+      "straightKey": "Handtaste",
+      "iambicPaddle": "Doppelpaddle",
+      "pulseTrace": "Puls-Timing-Spur",
+      "emptyTrace": "Leertaste gedrückt halten oder tippen, um den Rhythmus zu messen.",
+      "keyingActive": "Sendet…",
+      "holdToKey": "Leertaste halten oder hier drücken",
+      "straightHint": "Kurz = Punkt (1u) · Lang = Strich (3u) · Automatische Buchstabenpause",
+      "liveDecode": "Live-Dekodierung",
+      "letterGap": "+ Buchstabenpause",
+      "wordGap": "+ Wortpause",
+      "metricsTitle": "Telemetrie",
+      "actualSpeed": "Gemessenes Tempo",
+      "rhythmScore": "Rhythmus-Konstanz",
+      "targetSpeed": "Referenztempo"
+    },
+    "qso": {
+      "listenTransmission": "Station abhören",
+      "rxSignal": "Empfänger",
+      "hideRx": "Text verbergen",
+      "revealRx": "Text anzeigen",
+      "hint": "Hinweis",
+      "audioHiddenNotice": "Hörtrainings-Modus aktiv. Aufmerksam zuhören oder Text anzeigen.",
+      "yourReplyLabel": "Ihre CW-Antwort",
+      "transmitReply": "Antwort senden",
+      "contactConfirmed": "QSO bestätigt — sauberer Funkkontakt!",
+      "partialCopy": "Teilweise erkannt ({{score}} % Übereinstimmung)",
+      "expectedFormat": "Standardantwort",
+      "bandControls": "Empfänger-Regler",
+      "stationSpeed": "Stationstempo",
+      "qrmStatic": "Bandrauschen (QRM)",
+      "scenarioList": "Funkszenarien",
+      "scenarios": {
+        "cq": {
+          "title": "Antwort auf CQ-Ruf",
+          "context": "Station W1AW ruft allgemein. Antworten Sie nach Funkstandard."
+        },
+        "rst": {
+          "title": "Signalrapport & QTH",
+          "context": "Empfang bestätigen und Rapport 599 zurücksenden."
+        },
+        "qrs": {
+          "title": "Langsamer geben (QRS)",
+          "context": "Der Funker sendet zu schnell. Bitten Sie mit QRS um langsameres Tempo."
+        },
+        "sota": {
+          "title": "Portabler SOTA-Gipfelkontakt",
+          "context": "Kontaktieren Sie EP3MJ/P mit einem schnellen Rapport."
+        },
+        "signoff": {
+          "title": "Verabschiedung (73 SK)",
+          "context": "Beenden Sie die Verbindung sauber mit Standardkürzeln."
+        }
+      }
+    },
+    "timing": {
+      "title": "PARIS-Timing & Farnsworth-Physik",
+      "subtitle": "Millisekunden-Verhältnisse zwischen Elementen, Buchstaben und Wörtern.",
+      "elementGap": "Elementpause",
+      "letterGap": "Buchstabenpause",
+      "wordGap": "Wortpause",
+      "samplePhrase": "Beispieltext",
+      "parameters": "Timing-Parameter"
+    }
+  },
+  "coach": {
+    "title": "Täglicher Coach",
+    "subtitle": "Etwa 10 Minuten: Aufwärmen, Wiederholung, Hören, Funk und Geben.",
+    "open": "Täglichen Coach öffnen",
+    "close": "Schließen",
+    "start": "Sitzung starten",
+    "continue": "Sitzung fortsetzen",
+    "doneToday": "Die heutige Sitzung ist fertig. Komm morgen wieder.",
+    "startAnother": "Noch eine Sitzung starten",
+    "planTitle": "Heutiger Plan",
+    "stepWarmup": "Aufwärmen",
+    "stepWarmupDesc": "Höre deine schwächsten Buchstaben und tippe sie ein.",
+    "stepReview": "Verteiltes Wiederholen",
+    "stepReviewDesc": "Buchstaben, die heute wieder fällig sind.",
+    "stepListen": "Hörkopieren",
+    "stepListenDesc": "Höre Buchstabengruppen ohne Text. Training fürs Kopieren im Kopf.",
+    "stepRadio": "Funk kopieren",
+    "stepRadioDesc": "Kopiere ein Rufzeichen und einen Signalbericht aus einem Funkgespräch.",
+    "stepSend": "Geben",
+    "stepSendDesc": "Gib den Buchstaben und prüfe deinen Takt.",
+    "task": "Aufgabe {{n}} von {{total}}",
+    "play": "Noch mal abspielen",
+    "promptLetter": "Höre zu und tippe den Buchstaben",
+    "promptWord": "Höre zu und tippe die Buchstabengruppe",
+    "promptCallsign": "Kopiere das Rufzeichen aus dem Anruf",
+    "promptReport": "Kopiere den Signalbericht",
+    "promptSend": "Gib diesen Buchstaben in Morse",
+    "answerPlaceholder": "Tippe, was du hörst",
+    "check": "Prüfen",
+    "skip": "Überspringen",
+    "showAnswer": "Antwort zeigen",
+    "correct": "Richtig!",
+    "incorrect": "Nicht ganz. Die Antwort ist {{answer}}.",
+    "next": "Weiter",
+    "finish": "Fertig",
+    "sessionDone": "Sitzung fertig. XP und Fortschritt sind gespeichert.",
+    "keyGood": "Guter Takt",
+    "keyLong": "Etwas lang (+{{percent}} %)",
+    "keyShort": "Etwas kurz (-{{percent}} %)",
+    "tapToSend": "Tippe Punkt oder Strich für jedes Zeichen. Halte für einen Strich etwas länger.",
+    "reportTitle": "Wochenbericht",
+    "reportSessions": "Sitzungen",
+    "reportAvgWpm": "Durchschnittstempo",
+    "reportAccuracy": "Genauigkeit",
+    "reportActiveDays": "Aktive Tage",
+    "reportWeakest": "Schwächste Buchstaben",
+    "reportDue": "Fällig zur Wiederholung",
+    "goalReview": "Nächstes Ziel: wiederhole {{count}} fällige Buchstaben.",
+    "goalPractice": "Nächstes Ziel: schließe heute eine Sitzung ab.",
+    "goalKeep": "Nächstes Ziel: halte deine Serie und 90 % Genauigkeit.",
+    "missionsTitle": "Wochenaufgaben",
+    "missionDays": "An {{n}} verschiedenen Tagen üben",
+    "missionSessions": "{{n}} Coach-Sitzungen abschließen",
+    "missionCorrect": "{{n}} Aufgaben richtig beantworten",
+    "claim": "{{xp}} XP holen",
+    "claimed": "Erledigt",
+    "challengeTitle": "Wochenherausforderung",
+    "challengeDesc": "Teile den Code der Woche mit einem Freund. Mehr Genauigkeit gewinnt, dann mehr richtige Antworten.",
+    "challengeCode": "Dein Code",
+    "challengeCopy": "Code kopieren",
+    "challengeCopied": "Kopiert",
+    "challengeInput": "Code eines Freundes einfügen",
+    "compare": "Vergleichen",
+    "challengeWin": "Du gewinnst diese Woche!",
+    "challengeLose": "Dein Freund liegt vorn. Versuche es diese Woche noch mal.",
+    "challengeDraw": "Es ist Gleichstand.",
+    "challengeInvalid": "Dieser Code gilt nicht für diese Woche.",
+    "challengeNeedData": "Beantworte eine Aufgabe, um deinen Code zu bekommen.",
+    "storyTitle": "Story-Kampagne",
+    "storyDesc": "Du bist der Funker, der eine ferne Relaisstrecke wieder aufbaut, Kapitel für Kapitel.",
+    "storyCurrent": "Aktuelles Kapitel",
+    "storyGoLesson": "Lektion {{char}} öffnen",
+    "story0Title": "Kapitel 1: Erster Kontakt",
+    "story0Desc": "Lerne die Anker K, M, U, R, E und höre das Signal lebendig werden.",
+    "story1Title": "Kapitel 2: Das Kernteam",
+    "story1Desc": "Baue die häufigen Buchstaben auf und halte die Strecke stabil.",
+    "story2Title": "Kapitel 3: Die lange Nacht",
+    "story2Desc": "Erweitere das Alphabet und trenne ähnlich klingende Buchstaben.",
+    "story3Title": "Kapitel 4: Zahlen im Sturm",
+    "story3Desc": "Kopiere Ziffern und Verfahrenszeichen für Positionsmeldungen.",
+    "story4Title": "Kapitel 5: Volles Signal",
+    "story4Desc": "Kopiere im Tempo, ohne hinzusehen. Die Strecke ist wieder da.",
+    "listenOnly": "Kein Text bis zur Antwort",
+    "speedLabel": "Ton {{wpm}} WPM, Pausen wie {{gap}} WPM",
+    "leaderTitle": "Wochenrangliste",
+    "leaderDesc": "Veröffentliche dein Ergebnis auf der gemeinsamen Wochenliste. Höhere Genauigkeit steht oben, dann mehr richtige Antworten.",
+    "leaderName": "Dein Name",
+    "leaderPublish": "Ergebnis veröffentlichen",
+    "leaderPublishing": "Wird veröffentlicht…",
+    "leaderPublished": "Dein Ergebnis steht auf der Liste.",
+    "leaderRefresh": "Aktualisieren",
+    "leaderEmpty": "Diese Woche gibt es noch keine Ergebnisse. Sei der Erste.",
+    "leaderError": "Die Rangliste ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.",
+    "leaderYou": "Du",
+    "leaderNoScore": "Beantworte zuerst eine Aufgabe und veröffentliche dann dein Ergebnis.",
+    "leaderAnon": "Anonym",
+    "leaderScore": "{{accuracy}} % · {{correct}} richtig"
   }
 }

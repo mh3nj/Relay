@@ -1,34 +1,45 @@
 # Privacy and Data Handling
 
-Relay is designed as a browser-first learning application. This document describes the intended behavior of the source currently being prepared for publication; verify it against the exact deployed build before making privacy claims about a hosted instance.
+Relay works locally on the device. There is no Relay account, no analytics SDK and no advertising. This page lists what is stored, what can leave the device and when.
 
-## Local application data
+## Data stored on the device
 
-The application uses browser storage for user-facing state and progress. Browser storage is scoped to the browser profile and site origin, not to a Relay account. It may be lost if site data is cleared, the browser profile is removed, storage is evicted, or the device fails.
+Web stores app data in `localStorage` under the `relay:kv:` prefix. Android stores the same keys in `SharedPreferences`. The keys hold lesson progress, symbol statistics, confusion pairs, XP, active days, session log, daily challenge, custom dictionaries, audio defaults, theme, language, Daily Coach state, keyboard shortcuts and the leaderboard profile.
 
-Use the application's backup/export controls to keep an independent copy of data you care about. Treat exported backups as personal data: anyone who obtains a backup may be able to inspect its contents.
+Browser storage belongs to the browser profile and site address. Clearing site data, removing the profile, eviction under storage pressure or losing the device can remove it. Export a JSON backup from Settings before you clear anything.
 
-## Network requests
+## Data that leaves the device
 
-Core learning features are designed to work without a Relay-owned application backend. Normal web delivery, PWA resource caching, and any configured external features can still involve network requests.
+| Feature | When it runs | What it sends |
+| --- | --- | --- |
+| Shared weekly leaderboard | Only when the learner presses Publish my score or Refresh in the Daily Coach | Publishing sends the display name, weekly accuracy and correct-answer count to `jsonstorage.com`. Refresh reads the public board. |
+| LAN sync | Only when the learner connects from Settings, LAN Sync | Sends a full snapshot (all keys above except network and backup bookkeeping keys) to a server on the local network. That server stores it in `sync-data.json`. |
+| Google Fonts (web only) | When the web page loads | A request to `fonts.googleapis.com` and `fonts.gstatic.com` for the interface fonts. |
 
-### Optional AI assistance
+No other network request is made in normal use.
 
-AI functionality is optional and depends on the provider and endpoint configured by the user. When enabled, the relevant prompt or request content is sent to that external provider over the network. The provider's privacy policy, retention practices, and terms apply to those requests.
+### Leaderboard details
 
-Do not send sensitive personal information, passwords, API secrets, or data you do not have permission to disclose. Keep provider API keys private and out of public issues, source files, screenshots, and backups.
+The leaderboard bin is public: anyone with its address can read every entry. The display name is free text. Relay removes control and bidirectional-override characters, collapses whitespace and cuts the name to 16 characters before upload, but the learner decides what to type. Do not publish a real full name. The profile (device id and name) stays in local storage under `leaderboardProfile` and can be included in snapshots and backups.
 
-## Data minimisation and user control
+The bin expires after 30 days without a write. The bin id and write key ship inside the client, so the board is trust-based. See [SECURITY.md](../SECURITY.md).
 
-- No Relay account is required by the supplied application source.
-- Use in-app settings and backup/export controls to manage local application data.
-- Removing the application or clearing browser data may remove local progress; export a backup first.
-- Do not assume local data synchronises between browsers or devices unless you explicitly configure a separate mechanism.
+### LAN sync details
 
-## Third-party services and dependencies
+The sync server runs on a computer chosen by the learner. It keeps the latest snapshot in `sync-data.json`. The bearer token is created at server start or set with `SYNC_TOKEN`, is printed in the server console and is saved on the devices that connect. It is not part of snapshots or backups.
 
-The browser, hosting provider, optional AI provider, and third-party dependencies may have their own data practices. This document does not supersede their policies.
+## Backups
+
+JSON snapshots go where the learner puts them: a downloaded file, the clipboard, an automatic backup slot in local storage, or a folder the learner picks on supported browsers. Treat backups as personal data. Import only snapshots you trust.
+
+## Audio files
+
+Uploaded `.wav` files for decoding are read in memory by the browser or the app. They are not uploaded anywhere.
+
+## Third-party services
+
+The hosting provider, the browser or Android system, Google Fonts and `jsonstorage.com` have their own privacy terms. This page covers Relay only.
 
 ## Reporting a privacy concern
 
-For a reproducible privacy or data-handling concern, use the private reporting route described in [SECURITY.md](../SECURITY.md). Avoid posting personal data, exported backups, or secrets in public issues.
+Use the private route in [SECURITY.md](../SECURITY.md). Do not post backups, tokens or personal data in a public issue.

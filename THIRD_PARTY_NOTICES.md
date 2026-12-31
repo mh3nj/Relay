@@ -1,38 +1,47 @@
 # Third-Party Notices
 
-Relay uses third-party packages and may include third-party assets. This file is an initial inventory guide, not a complete license audit. Check the exact versions in `package-lock.json`, each package's published license, and the provenance of all bundled assets before a release.
+Relay uses third-party packages, fonts and icons. This file is an inventory, not a full license audit. Check `package-lock.json`, `pubspec.lock` and the upstream packages before you redistribute the project.
 
-## Runtime dependencies
+## Web runtime dependencies
 
-The current `package.json` declares the following direct runtime dependencies:
+| Package | License |
+| --- | --- |
+| i18next | MIT |
+| jspdf | MIT |
+| lucide-react | ISC |
+| react | MIT |
+| react-dom | MIT |
+| react-i18next | MIT |
 
-- `@fortawesome/fontawesome-svg-core`
-- `@fortawesome/free-regular-svg-icons`
-- `@fortawesome/free-solid-svg-icons`
-- `@fortawesome/react-fontawesome`
-- `clsx`
-- `i18next`
-- `idb`
-- `jspdf`
-- `react`
-- `react-dom`
-- `react-i18next`
-- `react-router-dom`
+## Web build and test dependencies
 
-## Development and build dependencies
+| Package | License |
+| --- | --- |
+| vite | MIT |
+| typescript | Apache-2.0 |
+| tailwindcss | MIT |
+| @tailwindcss/vite | MIT |
+| @vitejs/plugin-react | MIT |
+| esbuild | MIT |
+| @types/react | MIT |
+| @types/react-dom | MIT |
 
-The current `package.json` also declares build, test, type-checking, and styling dependencies including Vite, TypeScript, Vitest, Testing Library, Tailwind CSS, the Vite PWA plugin, and Oxlint. Consult `package.json` and `package-lock.json` for the complete versioned list.
+Versions are listed in `package.json` and `package-lock.json`.
 
-## Assets
+## Fonts
 
-The repository includes application icons and other static assets. Asset authorship and license provenance must be verified individually before redistributing the project. Do not assume that an asset is covered by the license of a JavaScript package or by Relay's custom license.
+The web app loads Plus Jakarta Sans, DM Sans and JetBrains Mono from Google Fonts. These families are published under the SIL Open Font License 1.1. Check the font directories for the full text and copyright lines.
 
-## Before release
+## Icons and artwork
 
-- Generate or review a complete third-party license inventory from the lockfile.
-- Confirm the license and attribution requirements for each direct and transitive dependency.
-- Identify the origin and license of bundled images, icons, fonts, audio, and other media.
-- Preserve required upstream notices and provide any required source or attribution.
-- Update this file with exact names, versions, license identifiers, and source links where required.
+Icons come from Lucide (ISC). The Relay name, Parsegan logo paths and brand images belong to their owners and are not covered by the licenses above. Character mnemonic artwork under `public/map/` and `flutter/assets/map/` belongs to the Relay project.
 
-Third-party materials remain under their own licenses. Relay's custom license does not override rights or obligations granted by those licenses.
+## Flutter app dependencies
+
+The Flutter app declares `provider`, `shared_preferences` (with `shared_preferences_android` pinned to 2.4.27), `audioplayers`, `http`, `file_picker`, `share_plus`, `path_provider`, `path`, `flutter_localizations` and `cupertino_icons`. Each package keeps its own license. Check `flutter/pubspec.lock` and the package pages for the exact terms.
+
+## Before a release
+
+- Review the lockfiles.
+- Keep required copyright and license notices with any distributed copy.
+- Confirm the origin and terms of any image or audio asset added to the project.

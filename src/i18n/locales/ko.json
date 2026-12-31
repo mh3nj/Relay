@@ -12,7 +12,8 @@
     "progress": "진행 상황",
     "encyclopedia": "백과사전",
     "settings": "설정",
-    "freeForever": "영원히 무료"
+    "freeForever": "영원히 무료",
+    "academy": "아카데미"
   },
   "common": {
     "copy": "복사",
@@ -52,30 +53,33 @@
     "chartRange": "차트 범위",
     "clearTranslation": "번역 지우기",
     "reviewWeakSymbols": "취약한 기호 모두 복습",
-    "percent": "{{percent}} percent",
-    "less": "less",
-    "more": "more",
-    "requestFailed": "Request failed.",
-    "rangeWeek": "1W",
-    "rangeMonth": "1M",
-    "rangeAll": "ALL",
-    "daySun": "Sun",
-    "dayMon": "Mon",
-    "dayTue": "Tue",
-    "dayWed": "Wed",
-    "dayThu": "Thu",
-    "dayFri": "Fri",
-    "daySat": "Sat",
-    "eg": "e.g.",
-    "playMorseFor": "Play Morse for {{char}}"
+    "percent": "{{percent}} 퍼센트",
+    "less": "적음",
+    "more": "많음",
+    "requestFailed": "요청하지 못했습니다.",
+    "rangeWeek": "1주",
+    "rangeMonth": "1개월",
+    "rangeAll": "전체",
+    "daySun": "일",
+    "dayMon": "월",
+    "dayTue": "화",
+    "dayWed": "수",
+    "dayThu": "목",
+    "dayFri": "금",
+    "daySat": "토",
+    "eg": "예:",
+    "playMorseFor": "{{char}}의 모스 부호 재생",
+    "review": "복습",
+    "drill": "연습",
+    "send": "보내기"
   },
   "errorBoundary": {
-    "description": "Relay에 예상치 못한 오류가 발생했습니다. 저장된 진행 상황은 안전합니다. 보통 새로고침으로 해결됩니다.",
+    "description": "Relay에 예상치 못한 오류가 발생했습니다. 저장된 진행 상황은 안전합니다 — 보통 새로고침으로 해결됩니다.",
     "goHome": "대시보드로 이동"
   },
   "dashboard": {
     "title": "대시보드",
-    "description": "멈춘 곳에서 이어서 하고 무엇이 달라졌는지 확인하세요.",
+    "description": "진행 상황을 추적하고 모스 부호 마스터를 계속하세요.",
     "startLearning": "학습 시작",
     "streakDays": "{{count}}일 연속",
     "welcomeBack": "돌아오신 것을 환영합니다, 오퍼레이터.",
@@ -89,17 +93,18 @@
     "recentBadges": "최근 배지",
     "locked": "잠김: {{label}}",
     "speedProgression": "속도 진행 (WPM)",
-    "accuracyTooltip": "Accuracy: {{accuracy}}%",
+    "accuracyTooltip": "정확도: {{accuracy}}%",
     "greetingMorning": "좋은 아침입니다, 오퍼레이터.",
     "greetingAfternoon": "좋은 오후입니다, 오퍼레이터.",
     "greetingEvening": "좋은 저녁입니다, 오퍼레이터.",
-    "challengeComplete": "잘하셨어요. 오늘의 챌린지를 완료했습니다.",
+    "challengeComplete": "잘하셨어요 — 오늘의 챌린지를 완료했습니다.",
     "noSpeedDataYet": "이 기간에는 아직 시간 측정 세션이 없습니다.",
-    "playAGame": "게임 플레이"
+    "playAGame": "게임 플레이",
+    "weakEmpty": "아직 표시된 문자가 없습니다 — 계속 연습하세요."
   },
   "learn": {
     "title": "학습",
-    "description": "한 번에 한 글자씩 늘리는 Koch 방식 레슨. 타이밍과 다시 들을 수 있는 오디오가 함께합니다.",
+    "description": "Koch 방법 기반의 점진적 레슨 — 애니메이션 문자 구성, 타이밍, 파형 재생 포함.",
     "progress": "진행률",
     "character": "문자",
     "signalAnalysis": "신호 분석",
@@ -121,15 +126,15 @@
     "nextCharacter": "다음 문자",
     "masteryGate": {
       "progress": "다음 문자 잠금 해제에 {{correct}}/{{needed}}개 정답 필요",
-      "readyHint": "잘 하셨습니다. 준비가 되면 언제든지 넘어가세요.",
+      "readyHint": "잘 하셨습니다 — 준비가 되면 언제든지 넘어가세요.",
       "kochExplainer": "학습 순서는 Koch 방법을 따릅니다: K와 M으로 시작합니다(A가 아닌). 그 이유는 이 두 글자가 청각적으로 가장 다르게 들리기 때문에, 까다로운 유사 문자를 추가하기 전에 더 강한 청각 타이밍 감각을 기를 수 있습니다."
     },
-    "dot": "Dot",
-    "dash": "Dash"
+    "dot": "점",
+    "dash": "선"
   },
   "practice": {
     "title": "연습",
-    "description": "자꾸 헷갈리는 기호에 집중하는 짧은 연습.",
+    "description": "집중 훈련으로 기억력과 속도를 향상시키되, 가장 어려워하는 기호에 가중치를 둡니다.",
     "modes": {
       "hearAndType": "듣고 입력",
       "readAndType": "읽고 입력",
@@ -142,13 +147,14 @@
         "title": "모스 트리 탐색기",
         "idle": "시작을 눌러 모스 트리를 탐색하세요",
         "path": "경로",
-        "deadEnd": "✕ 막다른 길: 루트로 돌아갑니다",
-        "hint": "이동하려면 점 키(L-Ctrl, . 또는 4) 또는 선 키(R-Ctrl, - 또는 6)를 누르세요",
+        "deadEnd": "✕ 막다른 길 — 루트로 돌아갑니다",
+        "hint": "• (L-Ctrl / . / 4) 또는 − (R-Ctrl / - / 6)를 눌러 이동하세요",
         "pathEquals": " = {{char}}",
         "correct": "정답",
         "incorrect": "오답",
         "accuracy": "정확도",
-        "streak": "연속"
+        "streak": "연속",
+        "stepBack": "한 단계 뒤로"
       }
     },
     "hearAndType": {
@@ -156,27 +162,27 @@
       "replay": "다시 듣기",
       "inputPlaceholder": "문자 입력…",
       "correct": "정답!",
-      "incorrect": "틀렸습니다. 정답은 '{{answer}}'입니다",
-      "inputPlaceholderShort": "Type"
+      "incorrect": "틀렸습니다 — 정답은 '{{answer}}'입니다",
+      "inputPlaceholderShort": "입력"
     },
     "readAndType": {
       "instructions": "모스 부호를 읽고, 해당하는 문자를 입력하세요.",
       "inputPlaceholder": "문자 입력…",
-      "inputPlaceholderShort": "Type"
+      "inputPlaceholderShort": "입력"
     },
     "translateDrill": {
       "instructions": "표시된 문자에 해당하는 모스 부호를 .과 - 키를 사용하여 입력하세요.",
       "spaceToKey": ".과 -를 직접 입력하거나, L-Ctrl / R-Ctrl을 사용하세요"
     },
     "endless": {
-      "instructions": "자신의 속도로 듣고 입력하세요. 타이머 없음, 압박 없음. 언제든지 중단할 수 있습니다.",
+      "instructions": "자신의 속도로 듣고 입력하세요 — 타이머 없음, 압박 없음. 언제든지 중단할 수 있습니다.",
       "stop": "세션 중단",
       "summary": "세션 요약"
     },
     "memory": {
       "instructions": "순서를 지켜본 후, 그대로 재현하세요.",
       "watchPrompt": "관찰 중…",
-      "yourTurn": "당신의 차례. 본 순서를 입력하세요",
+      "yourTurn": "당신의 차례 — 본 순서를 입력하세요",
       "sequenceLength": "순서: {{length}}",
       "bestLength": "최고: {{length}}",
       "roundFailed": "정확하지 않습니다. 최고 순서: {{length}}",
@@ -207,22 +213,24 @@
     "focusedFilter": {
       "label": "집중 연습: {{chars}}",
       "clear": "필터 지우기"
+    },
+    "morseTree": {
+      "tapToWalk": "점/선을 눌러 트리를 따라 문자로 이동하세요."
     }
   },
   "games": {
     "title": "게임",
-    "description": "레슨 없이 연습하고 싶을 때 쓰는 다섯 가지 작은 게임.",
+    "description": "타이밍과 암기 연습을 즐거운 놀이로 바꿔주는 점수 기반 미니 게임.",
     "notPlayedYet": "아직 플레이하지 않음",
     "best": "최고: {{score}}",
     "play": "플레이",
     "score": "점수",
     "topWpm": "최고 WPM",
     "destroyed": "격추",
-    "rounds": "라운드",
     "newHighScore": "신기록!",
     "morseInvaders": {
       "title": "모스 인베이더",
-      "cardDescription": "문자가 위에서 떨어집니다. 떨어지기 전에 점/선 코드를 입력하세요.",
+      "cardDescription": "문자가 위에서 떨어집니다 — 떨어지기 전에 점/선 코드를 입력하세요.",
       "instructions": "문자가 위에서 떨어집니다. 떨어지기 전에 모스 부호(점/선)를 입력하세요. 세 번 놓치면 게임 오버입니다.",
       "hint": "버튼을 누르거나, . / -를 입력하거나, L-Ctrl / R-Ctrl을 사용하세요",
       "bestScore": "최고 점수: {{score}}",
@@ -233,40 +241,41 @@
         "easy": "쉬움 (느린 낙하)",
         "medium": "보통 (기본)",
         "hard": "어려움 (빠른 낙하)"
-      }
+      },
+      "tapToKey": "떨어지는 문자가 바닥에 닿기 전에 점/선을 눌러 입력하세요."
     },
     "signalRush": {
-      "title": "신호 러시",
+      "title": "시그널 러시",
       "cardDescription": "듣고 최대한 빨리 입력하세요. 정답을 맞힐 때마다 속도가 올라갑니다.",
       "instructions": "듣고 최대한 빨리 입력하세요. 정답을 맞힐 때마다 속도가 증가합니다. 세 번 실패하면 종료됩니다.",
       "speedLabel": "속도: {{wpm}} WPM",
       "bestScore": "최고 점수: {{score}}",
       "difficulty": {
-        "easy": "쉬움 (완만한 가속)",
+        "easy": "쉬움 (완만한 상승)",
         "medium": "보통 (기본)",
-        "hard": "어려움 (급격한 가속)"
+        "hard": "어려움 (급격한 상승)"
       }
     },
     "decodeTranslate": {
-      "title": "해독과 번역",
-      "cardDescription": "모스 부호로 된 단어를 듣고, 시간이 다 되기 전에 해독한 단어를 입력하세요.",
-      "instructions": "모스 부호 순서를 듣고 그것이 만드는 단어를 입력하세요. 정답을 맞힐 때마다 시간이 줄어듭니다.",
+      "title": "해독 및 번역",
+      "cardDescription": "모스 부호로 된 단어 전체를 듣고, 시간이 끝나기 전에 단어를 입력하세요.",
+      "instructions": "모스 부호 순서를 듣고 그것이 나타내는 단어를 입력하세요. 정답을 맞힐 때마다 시간이 줄어듭니다.",
       "replay": "다시 듣기",
-      "inputPlaceholder": "단어를 입력하세요…",
-      "correctWord": "{{word}}, 정답!",
+      "inputPlaceholder": "단어 입력…",
+      "correctWord": "{{word}} — 정답!",
       "incorrectWord": "정답은 '{{word}}'였습니다",
       "difficulty": {
         "easy": "쉬움 (3글자 단어)",
         "medium": "보통 (5글자 단어)",
-        "hard": "어려움 (문장과 문장부호)"
+        "hard": "어려움 (문장과 문장 부호)"
       },
-      "round": "{{n}} 라운드",
+      "round": "라운드 {{n}}",
       "bestScore": "최고 점수: {{score}}"
     },
     "morseMatch": {
-      "title": "모스 매칭",
-      "cardDescription": "카드를 뒤집어 각 알파벳과 모스 부호를 짝지으세요. 순수한 시각 기억력 게임.",
-      "instructions": "한 번에 카드 두 장을 뒤집어 알파벳/모스 부호 짝을 찾으세요. 모든 짝을 찾으면 라운드 승리.",
+      "title": "모스 짝 맞추기",
+      "cardDescription": "카드를 뒤집어 각 문자와 모스 부호를 짝지으세요 — 순수한 시각 기억력.",
+      "instructions": "한 번에 카드 두 장을 뒤집어 문자/모스 부호 짝을 찾으세요. 모든 짝을 찾으면 라운드 승리.",
       "pairsFound": "짝: {{count}}/{{total}}",
       "flips": "뒤집기: {{count}}",
       "timeBonus": "시간 보너스",
@@ -279,15 +288,19 @@
     },
     "emergencyRelay": {
       "title": "긴급 중계",
-      "cardDescription": "줄어드는 타이머 속에서 조난 신호에 응답하세요. 실수할 때마다 압박이 커집니다.",
-      "instructions": "조난 신호가 깜빡입니다. 타이머가 끝나기 전에 올바른 모스 부호를 보내세요. 실수하면 시계가 빨라집니다.",
+      "cardDescription": "줄어드는 타이머 속에서 조난 신호에 응답하세요 — 실수할 때마다 압박이 커집니다.",
+      "instructions": "조난 신호가 깜박입니다. 시간이 끝나기 전에 올바른 모스 부호를 보내세요. 실수하면 시계가 빨라집니다.",
       "timer": "{{ms}}ms",
       "lifeLost": "너무 느립니다!",
       "bestScore": "최고 점수: {{score}}",
       "difficulty": {
-        "easy": "쉬움 (SOS + 알파벳)",
-        "hard": "어려움 (문장부호 포함)"
-      }
+        "easy": "쉬움 (SOS + 문자)",
+        "hard": "어려움 (문장 부호 포함)"
+      },
+      "decodedPreview": "해독 미리보기",
+      "readReport": "현장 보고서를 읽은 뒤 시간이 끝나기 전에 메시지를 모스 부호로 입력하세요.",
+      "hearReference": "기준음 듣기",
+      "inputPlaceholder": "메시지를 모스 부호로 입력 (. 과 -)"
     },
     "accuracy": "정확도",
     "bestCombo": "최고 콤보",
@@ -296,7 +309,7 @@
   },
   "progress": {
     "title": "진행 분석",
-    "description": "무엇을 익혔고 무엇이 더 필요한지 확인하세요.",
+    "description": "숙련도를 추적하고 개선이 필요한 영역을 확인하세요.",
     "exportReport": "보고서 내보내기",
     "mastery": "숙련도",
     "practiceTime": "연습 시간",
@@ -309,7 +322,7 @@
     "notPracticedYet": "아직 연습하지 않음",
     "accuracyLabel": "정확도: {{percent}}% ({{attempts}}회 시도)",
     "confusingPairs": "혼동 쌍",
-    "noMixups": "아직 기록된 혼동이 없습니다. 계속 연습하면 자동으로 채워집니다.",
+    "noMixups": "아직 기록된 혼동이 없습니다 — 계속 연습하면 자동으로 채워집니다.",
     "mixupCount": "혼동 {{count}}회",
     "mixupCount_other": "혼동 {{count}}회",
     "focusedPractice": "집중 연습",
@@ -319,7 +332,7 @@
     "xpProgress": "{{current}} / {{total}} XP",
     "activityHeatmap": "활동",
     "dueForReview": "복습 예정",
-    "dueForReviewEmpty": "현재 복습할 항목이 없습니다. 계속 연습하세요.",
+    "dueForReviewEmpty": "현재 복습할 항목이 없습니다 — 계속 연습하세요.",
     "reviewNow": "지금 복습",
     "badgesTitle": "배지",
     "badges": {
@@ -337,12 +350,18 @@
       "level5": "레벨 5",
       "level10": "레벨 10"
     },
-    "activeDaysThisMonth": "{{count}} active days this month",
-    "masteryLabel": "{{percent}}% mastery"
+    "activeDaysThisMonth": "이번 달 활성 일수 {{count}}일",
+    "masteryLabel": "숙련도 {{percent}}%",
+    "mistakeNotebook": "오답 노트",
+    "noMistakes": "아직 틀린 기호가 없습니다 — 계속 연습해 보세요!",
+    "missedCount": "{{misses}}회 오답 · 정확도 {{percent}}%",
+    "allCaughtUp": "모두 완료",
+    "notReachedYet": "아직 도달하지 않음",
+    "last12Weeks": "최근 12주"
   },
   "encyclopedia": {
     "title": "백과사전",
-    "description": "모든 문자를 부호, 타이밍, 짧은 역사와 함께.",
+    "description": "모든 기호 — 오디오, 타이밍, 역사, 관련 문자 포함.",
     "searchPlaceholder": "문자 또는 발음 검색…",
     "categories": {
       "all": "전체",
@@ -355,15 +374,17 @@
     "prosignsTitle": "프로사인 및 특수 신호",
     "abbreviationsTitle": "일반 약어",
     "historyTitle": "간략한 역사",
-    "historyText": "모스 부호는 1830~40년대에 새뮤얼 모스와 알프레드 베일에 의해 전신기용으로 개발되었습니다. 원래의 미국식 모스 부호는 나중에 오늘날 사용되는 국제 모스 부호로 개량되어 타이밍이 표준화되고 악센트 문자가 추가되었습니다. 전신 시대가 지난 후에도 이 부호는 아마추어 무선, 항공, 해상 통신에서 계속 사용되었습니다. 단순한 온/오프 신호가 잡음 속에서도 멀리 전달되기 때문입니다."
+    "historyText": "모스 부호는 1830~40년대에 새뮤얼 모스와 알프레드 베일에 의해 전신기용으로 개발되었습니다. 원래의 미국식 모스 부호는 나중에 오늘날 사용되는 국제 모스 부호로 개량되어 타이밍이 표준화되고 악센트 문자가 추가되었습니다. 전신 시대가 지난 후에도 이 부호는 아마추어 무선, 항공, 해상 통신에서 계속 사용되었습니다 — 단순한 온/오프 신호가 잡음 속에서도 멀리 전달될 수 있다는 가치 덕분입니다.",
+    "detailTitle": "기호 상세 정보",
+    "practiceSymbol": "'{{char}}' 연습하기"
   },
   "translator": {
     "title": "번역기",
-    "description": "텍스트를 모스 부호로, 또는 그 반대로 바꾸고 오디오 녹음을 해독하세요. 오프라인에서도 됩니다.",
+    "description": "텍스트와 모스 부호를 실시간으로 번역하고, 들어보거나 오디오 녹음을 디코딩하세요 — 모두 오프라인에서 가능합니다.",
     "plainText": "일반 텍스트",
     "morseCode": "모스 부호",
     "textPlaceholder": "번역할 텍스트 입력...",
-    "morsePlaceholder": ".. --- ...",
+    "morsePlaceholder": "... --- ...",
     "swapDirection": "번역 방향 전환",
     "decodeAudio": "오디오 디코딩",
     "decodeAudioDescription": "모스 부호 녹음을 업로드하면 텍스트로 디코딩됩니다. 모든 처리는 이 기기에서 이루어집니다.",
@@ -371,13 +392,13 @@
     "orDragAndDrop": "또는 드래그 앤 드롭",
     "fileSizeLimit": "오디오 파일 최대 10MB",
     "decoding": "디코딩 중…",
-    "decoded": "디코딩 완료, 신뢰도 {{confidence}}%",
+    "decoded": "디코딩 완료 — 신뢰도 {{confidence}}%",
     "unrecognizedSequences": "인식되지 않은 시퀀스: {{sequences}}",
     "useThisText": "이 텍스트 사용",
-    "fileTooLarge": "파일이 너무 큽니다. 10MB 미만으로 유지해 주세요.",
+    "fileTooLarge": "파일이 너무 큽니다 — 10MB 미만으로 유지해 주세요.",
     "notAudioFile": "오디오 파일로 보이지 않습니다.",
     "noSignalDetected": "이 녹음에서 모스 신호가 감지되지 않았습니다.",
-    "decodeFailed": "이 파일을 디코딩할 수 없습니다. 손상되었거나 지원되지 않는 형식일 수 있습니다.",
+    "decodeFailed": "이 파일을 디코딩할 수 없습니다 — 손상되었거나 지원되지 않는 형식일 수 있습니다.",
     "speedWpm": "속도 (WPM)",
     "toneHz": "음색 (Hz)",
     "exportTxt": "TXT 내보내기",
@@ -401,9 +422,9 @@
       "character": "문자",
       "code": "모스 부호",
       "addEntry": "문자 추가",
-      "conflictWarning": "'{{code}}'는 이미 '{{other}}'에서 사용 중이므로 디코딩할 때 모호해집니다.",
+      "conflictWarning": "'{{code}}'는 이미 '{{other}}'에서 사용 중입니다 — 디코딩 시 모호해집니다.",
       "invalidCode": "점과 선만 허용됩니다.",
-      "noEntries": "아직 사용자 정의 문자가 없습니다. 아래에서 추가하세요.",
+      "noEntries": "아직 사용자 정의 문자가 없습니다 — 아래에서 추가하세요.",
       "removeEntry": "제거"
     },
     "script": {
@@ -421,11 +442,12 @@
       "zh": "Chinese (中文)",
       "el": "Greek (Ελληνικά)",
       "he": "Hebrew (עברית)"
-    }
+    },
+    "signalStats": "단점 {{dits}} · 장점 {{dahs}} · 약 {{seconds}}초"
   },
   "settings": {
     "title": "설정",
-    "description": "테마, 오디오, 타이밍, 백업, AI 어시스턴트.",
+    "description": "테마, 언어, 오디오 타이밍, 접근성, 백업 및 앱 정보를 설정합니다.",
     "sections": {
       "language": "언어",
       "backup": "데이터 및 백업",
@@ -433,10 +455,11 @@
       "appearance": "외관",
       "audio": "오디오 및 타이밍",
       "accessibility": "접근성",
-      "shortcuts": "키보드 단축키"
+      "shortcuts": "키보드 단축키",
+      "about": "정보"
     },
     "language": {
-      "description": "앱의 표시 언어를 선택하세요. 대부분의 화면이 번역되어 있지만 일부 문구는 아직 영어로 보일 수 있습니다.",
+      "description": "앱의 표시 언어를 선택하세요.",
       "placeholderBadge": "플레이스홀더"
     },
     "backup": {
@@ -448,7 +471,7 @@
       "neverBackedUp": "아직 자동 백업 없음",
       "downloadNow": "지금 백업 다운로드",
       "saveToFolder": "동기화 폴더에 저장",
-      "saveToFolderDescription": "Google Drive, Dropbox 또는 iCloud와 동기화된 폴더를 선택하면, Relay가 백업을 해당 폴더에 직접 저장합니다. 계정이 필요하지 않습니다.",
+      "saveToFolderDescription": "Google Drive, Dropbox 또는 iCloud와 동기화된 폴더를 선택하면, Relay가 백업을 해당 폴더에 직접 저장합니다 — 계정이 필요하지 않습니다.",
       "saveToFolderUnsupported": "브라우저가 폴더에 직접 저장하는 기능을 지원하지 않습니다. 대신 \"지금 백업 다운로드\"를 사용한 후 파일을 동기화 폴더로 이동하세요.",
       "restoreFromFile": "파일에서 복원",
       "restoreWarning": "복원하면 현재 진행 상황이 덮어쓰여집니다.",
@@ -457,10 +480,17 @@
       "factoryReset": "공장 초기화",
       "factoryResetWarning": "이 기기의 모든 진행 상황, 통계 및 설정이 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
       "factoryResetConfirm": "네, 모두 삭제합니다",
-      "resetFailed": "문제가 발생하여 데이터가 초기화되지 않았습니다. 삭제된 항목은 없습니다."
+      "resetFailed": "문제가 발생하여 데이터가 초기화되지 않았습니다. 삭제된 항목은 없습니다.",
+      "copyBackup": "백업 복사",
+      "backupCopied": "백업이 복사되었습니다. 메모, 나에게 보내는 이메일, 클라우드 드라이브 등 안전한 곳에 붙여넣으세요.",
+      "restoreFromClipboard": "클립보드에서 복원",
+      "restoreClipboardHint": "먼저 Relay 백업을 복사한 다음 '클립보드에서 복원'을 탭하세요.",
+      "restoreClipboardInvalid": "클립보드에 유효한 Relay 백업이 없습니다.",
+      "transferError": "문제가 발생했습니다. 다시 시도해 주세요.",
+      "resetDone": "모든 로컬 데이터를 삭제했습니다."
     },
     "ai": {
-      "description": "모스 부호, 타이밍, 앱 사용법에 대해 Relay 안에서 바로 물어보세요. 본인의 API 키를 사용하며 채팅 메시지 외에는 아무것도 전송하지 않습니다.",
+      "description": "모스 부호, 타이밍 또는 앱 사용 방법에 대해 질문하세요 — Relay 안에서 바로 가능합니다. 사용자의 API 키를 사용하며 채팅 메시지 외에는 아무것도 전송하지 않습니다.",
       "provider": "제공자",
       "apiKey": "API 키",
       "apiKeyPlaceholder": "API 키를 붙여넣으세요",
@@ -496,7 +526,15 @@
       "installDescription": "앱을 설치하면 전체 화면, 오프라인 사용 가능한 경험과 자체 아이콘을 이용할 수 있습니다.",
       "install": "앱 설치",
       "installed": "이미 설치됨",
-      "installUnsupported": "브라우저가 원클릭 설치를 지원하지 않습니다. 브라우저 메뉴에서 \"홈 화면에 추가\" 또는 \"설치\"를 찾아보세요."
+      "installUnsupported": "브라우저가 원클릭 설치를 지원하지 않습니다 — 브라우저 메뉴에서 \"홈 화면에 추가\" 또는 \"설치\"를 찾아보세요.",
+      "searchThemes": "42개 테마 검색…",
+      "filterAll": "전체 (42)",
+      "filterCore": "기본 테마 (8)",
+      "filterMh3njDark": "Mh3nj 다크 (17)",
+      "filterMh3njLight": "Mh3nj 라이트 (17)",
+      "lightTag": "라이트",
+      "darkTag": "다크",
+      "noThemes": "테마를 찾을 수 없습니다"
     },
     "audioSettings": {
       "title": "기본 속도 및 음색",
@@ -504,7 +542,7 @@
       "wpm": "기본 속도 (WPM)",
       "farnsworth": "판스워스 간격",
       "farnsworthOff": "끄기 (문자 속도와 일치)",
-      "farnsworthHelp": "글자와 단어 사이의 간격을 늘리면서 각 문자의 속도는 빠르게 유지합니다. 높은 문자 속도로 배울 때 쓰는 고전적인 방법입니다.",
+      "farnsworthHelp": "문자 간/단어 간 간격을 느리게 하면서 각 문자 자체의 타이밍은 빠르게 유지합니다 — 높은 문자 속도로 학습하기 위한 고전적인 기법입니다.",
       "frequency": "음색 (Hz)",
       "volume": "볼륨",
       "reset": "기본값으로 초기화"
@@ -533,155 +571,202 @@
       "morseInvadersDash": "선 보내기",
       "spaceKey": "스페이스",
       "dotKey": ". 또는 4",
-      "dashKey": "- 또는 6"
+      "dashKey": "- 또는 6",
+      "description": "단축키 버튼을 클릭한 뒤 원하는 키(또는 조합)를 누르세요. 취소하려면 Esc를 누르세요.",
+      "pressAnyKey": "아무 키나 누르세요…",
+      "resetAll": "모두 초기화",
+      "unbind": "해제",
+      "swap": "교체",
+      "conflictWith": "{{other}}와(과) 충돌",
+      "actions": {
+        "transmit": "스트레이트 키 (길게)",
+        "dot": "점 입력 (•)",
+        "dotAlt": "보조 점 입력 (•)",
+        "dash": "선 입력 (−)",
+        "dashAlt": "보조 선 입력 (−)",
+        "letterSpace": "글자 띄우기",
+        "wordSpace": "단어 띄우기 (/)",
+        "backspace": "지우기 / 되돌리기"
+      },
+      "contexts": {
+        "keyer": "학습, 아카데미, 연습, 릴레이",
+        "allInput": "학습, 연습, 게임, 키어",
+        "relay": "긴급 릴레이",
+        "editing": "모스 트리 & 릴레이"
+      }
+    },
+    "about": {
+      "developedBy": "Dahgan(dahgan.com)의 Mohsen Jafari(mh3n.com)가 브랜드 아이덴티티 스튜디오 Parsegan(parsegan.com)의 지원으로 개발했습니다.",
+      "website": "Relay 웹사이트"
+    },
+    "sync": {
+      "title": "LAN 동기화",
+      "description": "같은 Wi-Fi/핫스팟에 있는 다른 Relay 기기와 모든 데이터를 동기화합니다. 수동 동기화만 지원합니다.",
+      "serverUrl": "동기화 서버 URL",
+      "token": "동기화 토큰",
+      "tokenPlaceholder": "서버 토큰 붙여넣기",
+      "now": "지금 동기화",
+      "syncing": "동기화 중…",
+      "synced": "다른 기기와 동기화했습니다.",
+      "failed": "동기화하지 못했습니다. 서버 URL/토큰을 확인한 뒤 다시 시도하세요.",
+      "conflictTitle": "동기화 충돌",
+      "conflictDescription": "마지막 동기화 이후 두 기기 모두 이 데이터를 변경했습니다. 항목마다 유지할 버전을 선택하세요.",
+      "mine": "이 기기",
+      "theirs": "다른 기기",
+      "useMineAll": "모두 이 기기 사용",
+      "useTheirsAll": "모두 다른 기기 사용",
+      "resolve": "해결 및 동기화",
+      "resolved": "충돌을 해결하고 동기화했습니다.",
+      "cancel": "취소",
+      "hint": "이 컴퓨터에서 포함된 동기화 서버를 시작한 다음, LAN IP와 토큰을 여기에 복사하세요. 모바일 앱은 서버를 자동으로 찾을 수 있습니다."
     }
   },
   "mnemonics": {
     "0": {
-      "hint": "Five dashes: the longest number.",
+      "hint": "다섯 개의 선 — 가장 긴 숫자.",
       "examples": "Zero"
     },
     "1": {
-      "hint": "One dot, four dashes.",
+      "hint": "점 하나, 선 네 개.",
       "examples": "First"
     },
     "2": {
-      "hint": "Two dots, three dashes.",
+      "hint": "점 두 개, 선 세 개.",
       "examples": "Second"
     },
     "3": {
-      "hint": "Three dots, two dashes.",
+      "hint": "점 세 개, 선 두 개.",
       "examples": "Third"
     },
     "4": {
-      "hint": "Four dots, one dash.",
+      "hint": "점 네 개, 선 하나.",
       "examples": "Fourth"
     },
     "5": {
-      "hint": "Five dots: all short.",
+      "hint": "점 다섯 개 — 모두 짧음.",
       "examples": "Fifth"
     },
     "6": {
-      "hint": "One dash, four dots.",
+      "hint": "선 하나, 점 네 개.",
       "examples": "Sixth"
     },
     "7": {
-      "hint": "Two dashes, three dots.",
+      "hint": "선 두 개, 점 세 개.",
       "examples": "Seventh"
     },
     "8": {
-      "hint": "Three dashes, two dots.",
+      "hint": "선 세 개, 점 두 개.",
       "examples": "Eighth"
     },
     "9": {
-      "hint": "Four dashes, one dot.",
+      "hint": "선 네 개, 점 하나.",
       "examples": "Ninth"
     },
     "A": {
-      "hint": "A short dot, then a long dash: like saying 'a-BOUT'.",
+      "hint": "짧은 점 다음에 긴 선 — 'a-BOUT'이라고 말하듯.",
       "examples": "Apple|Around|Ago"
     },
     "B": {
-      "hint": "One long dash, then three short dots.",
+      "hint": "긴 선 하나 다음에 짧은 점 세 개.",
       "examples": "Banana|Bottle|Beacon"
     },
     "C": {
-      "hint": "Dash dot dash dot: a rhythmic, rocking pattern.",
+      "hint": "선 점 선 점 — 리듬감 있게 흔들리는 패턴.",
       "examples": "Coconut|Circle|Compass"
     },
     "D": {
-      "hint": "One dash, two dots: 'DAH-dit-dit'.",
+      "hint": "선 하나, 점 두 개 — 'DAH-dit-dit'.",
       "examples": "Dog|Delta|Drum"
     },
     "E": {
-      "hint": "The shortest, sharpest sound: just one dot.",
+      "hint": "가장 짧고 날카로운 소리 — 점 하나뿐.",
       "examples": "Echo|Egg|Elephant"
     },
     "F": {
-      "hint": "Dot dot dash dot: fast and fluttery.",
+      "hint": "점 점 선 점 — 빠르고 가볍게.",
       "examples": "Falcon|Forest|Flute"
     },
     "G": {
-      "hint": "Two dashes, then a dot: 'GAH-gah-dit'.",
+      "hint": "선 두 개 다음에 점 하나 — 'GAH-gah-dit'.",
       "examples": "Garden|Guitar|Galaxy"
     },
     "H": {
-      "hint": "Four quick dots in a row: like a giggle.",
+      "hint": "빠른 점 네 개가 이어짐 — 깔깔 웃는 듯.",
       "examples": "Harbor|Hello|Horizon"
     },
     "I": {
-      "hint": "Two short dots: brief and light.",
+      "hint": "짧은 점 두 개 — 짧고 가벼움.",
       "examples": "Island|Ice|Igloo"
     },
     "J": {
-      "hint": "One dot, three dashes: starts short, stays long.",
+      "hint": "점 하나, 선 세 개 — 짧게 시작해 길게 이어짐.",
       "examples": "Jungle|Jupiter|Journey"
     },
     "K": {
-      "hint": "Dash dot dash: 'KAH-dit-DAH'.",
+      "hint": "선 점 선 — 'KAH-dit-DAH'.",
       "examples": "Kite|Koala|Kettle"
     },
     "L": {
-      "hint": "Dot dash dot dot: a lilting little run.",
+      "hint": "점 선 점 점 — 가볍게 굴러가는 리듬.",
       "examples": "Lantern|Lighthouse|Lemon"
     },
     "M": {
-      "hint": "Two dashes: 'MAH-dah', slow and heavy.",
+      "hint": "선 두 개 — 'MAH-dah', 느리고 무겁게.",
       "examples": "Mountain|Moon|Music"
     },
     "N": {
-      "hint": "One dash, one dot: 'NAH-dit'.",
+      "hint": "선 하나, 점 하나 — 'NAH-dit'.",
       "examples": "Nest|North|Nova"
     },
     "O": {
-      "hint": "Three long dashes: the roundest, heaviest letter.",
+      "hint": "긴 선 세 개 — 가장 둥글고 무거운 글자.",
       "examples": "Ocean|Orbit|Oasis"
     },
     "P": {
-      "hint": "Dot dash dash dot: bookended by dots.",
+      "hint": "점 선 선 점 — 양 끝이 점.",
       "examples": "Puzzle|Planet|Piano"
     },
     "Q": {
-      "hint": "Dash dash dot dash: mostly long, one short.",
+      "hint": "선 선 점 선 — 대부분 길고 하나만 짧음.",
       "examples": "Quartz|Quest|Quiet"
     },
     "R": {
-      "hint": "Dot dash dot: a little arch shape.",
+      "hint": "점 선 점 — 작은 아치 모양.",
       "examples": "River|Rocket|Rainbow"
     },
     "S": {
-      "hint": "Three quick dots: 'dit-dit-dit', like a snake hiss.",
+      "hint": "빠른 점 세 개 — 'dit-dit-dit', 뱀의 쉿 소리처럼.",
       "examples": "Sunset|Silver|Star"
     },
     "T": {
-      "hint": "A single dash: the longest, simplest sound.",
+      "hint": "선 하나 — 가장 길고 단순한 소리.",
       "examples": "Tree|Thunder|Torch"
     },
     "U": {
-      "hint": "Dot dot dash: two short, one long.",
+      "hint": "점 점 선 — 짧은 둘, 긴 하나.",
       "examples": "Umbrella|Universe|Uphill"
     },
     "V": {
-      "hint": "Dot dot dot dash: Beethoven's Fifth Symphony.",
+      "hint": "점 점 점 선 — 베토벤의 운명 교향곡.",
       "examples": "Valley|Violet|Voyage"
     },
     "W": {
-      "hint": "Dot dash dash: starts short, ends long.",
+      "hint": "점 선 선 — 짧게 시작해 길게 끝남.",
       "examples": "Waterfall|Wonder|Willow"
     },
     "X": {
-      "hint": "Dash dot dot dash: long, short, short, long.",
+      "hint": "선 점 점 선 — 길게, 짧게, 짧게, 길게.",
       "examples": "Xylophone|Xenon"
     },
     "Y": {
-      "hint": "Dash dot dash dash: mostly dashes.",
+      "hint": "선 점 선 선 — 대부분 선.",
       "examples": "Yellow|Yonder|Yoga"
     },
     "Z": {
-      "hint": "Dash dash dot dot: heavy start, light end.",
+      "hint": "선 선 점 점 — 무겁게 시작해 가볍게 끝남.",
       "examples": "Zephyr|Zigzag|Zenith"
     },
-    "fallbackHint": "No mnemonic yet for this symbol."
+    "fallbackHint": "이 기호의 암기 팁은 아직 없습니다."
   },
   "aiChat": {
     "openLabel": "AI 어시스턴트 열기",
@@ -697,5 +782,206 @@
     "clearChat": "대화 지우기",
     "disclaimer": "답변은 부정확할 수 있습니다. 사용자 본인의 API 키와 할당량을 사용합니다.",
     "title": "AI Assistant"
+  },
+  "academy": {
+    "title": "모스 아카데미",
+    "description": "단계별 커리큘럼, 실시간 전건 키어 스튜디오, QSO 무선 교신 시뮬레이터 및 PARIS 타이밍 연구실.",
+    "tabs": {
+      "curriculum": "커리큘럼",
+      "keyer": "키어 스튜디오",
+      "qso": "QSO 무전",
+      "timing": "타이밍 연구실"
+    },
+    "curriculumOverviewTitle": "마스터리 로드맵",
+    "curriculumOverviewSummary": "총 {{total}}개 기호 중 {{mastered}}개 숙달 (최소 3회 시도, 정확도 80% 이상).",
+    "launchFocusedDrill": "집중 훈련 시작",
+    "stageMastered": "숙달 완료",
+    "drillStage": "단계 연습",
+    "stages": {
+      "foundations": {
+        "title": "기초와 신호 리듬",
+        "description": "짧은 점과 긴 선의 기본 감각을 몸에 익힙니다."
+      },
+      "coreLetters": {
+        "title": "고빈도 핵심 문자",
+        "description": "국제 교신에서 가장 자주 쓰이는 문자들을 훈련합니다."
+      },
+      "extendedAlpha": {
+        "title": "확장 코흐 알파벳",
+        "description": "전체 알파벳을 완성하고 혼동하기 쉬운 부호를 구분합니다."
+      },
+      "digitsProsigns": {
+        "title": "숫자 및 운용 부호",
+        "description": "신호 리포트, 좌표, 문장 부호를 정확히 송수신합니다."
+      },
+      "operatorFluency": {
+        "title": "실전 유창성 (25 WPM)",
+        "description": "시각적 변환 없이 소리로 바로 이해하는 능력을 기릅니다."
+      }
+    },
+    "keyer": {
+      "title": "실시간 전건 키어 및 리듬 스코프",
+      "subtitle": "스페이스바나 터치로 직접 타전하거나 아이앰빅 패들(. / -)을 사용하세요.",
+      "straightKey": "스트레이트 키",
+      "iambicPaddle": "아이앰빅 패들",
+      "pulseTrace": "펄스 타이밍 파형",
+      "emptyTrace": "스페이스바를 누르거나 아래 버튼을 눌러 리듬을 측정하세요.",
+      "keyingActive": "송신 중…",
+      "holdToKey": "스페이스바를 누르거나 여기를 터치하세요",
+      "straightHint": "짧게 = 돈(1u) · 길게 = 쓰(3u) · 문자 간격 자동 인식",
+      "liveDecode": "실시간 해독 결과",
+      "letterGap": "+ 문자 간격",
+      "wordGap": "+ 단어 간격",
+      "metricsTitle": "측정 지표",
+      "actualSpeed": "실제 송신 속도",
+      "rhythmScore": "리듬 일관성",
+      "targetSpeed": "기준 속도"
+    },
+    "qso": {
+      "listenTransmission": "신호 수신",
+      "rxSignal": "수신 모니터",
+      "hideRx": "텍스트 숨기기",
+      "revealRx": "텍스트 보기",
+      "hint": "힌트",
+      "audioHiddenNotice": "청취 전용 모드입니다. 소리를 듣고 응답하거나 텍스트 보기를 누르세요.",
+      "yourReplyLabel": "나의 CW 응답",
+      "transmitReply": "응답 송신",
+      "contactConfirmed": "QSO 교신 완료!",
+      "partialCopy": "부분 일치 ({{score}}% 일치)",
+      "expectedFormat": "표준 교신 예문",
+      "bandControls": "수신기 설정",
+      "stationSpeed": "상대국 속도",
+      "qrmStatic": "무선 잡음 (QRM)",
+      "scenarioList": "교신 시나리오",
+      "scenarios": {
+        "cq": {
+          "title": "CQ 호출 응답",
+          "context": "W1AW 국이 일반 호출 중입니다. 표준 절차로 응답하세요."
+        },
+        "rst": {
+          "title": "신호 리포트 교환",
+          "context": "수신 확인 후 599 신호 리포트를 보내세요."
+        },
+        "qrs": {
+          "title": "속도 감속 요청 (QRS)",
+          "context": "상대국 속도가 빠릅니다. QRS로 천천히 보내달라고 요청하세요."
+        },
+        "sota": {
+          "title": "SOTA 이동국 교신",
+          "context": "이동 운용 중인 EP3MJ/P 국에 신호 리포트를 보내세요."
+        },
+        "signoff": {
+          "title": "교신 종료 (73 SK)",
+          "context": "표준 약어로 깔끔하게 교신을 마무리하세요."
+        }
+      }
+    },
+    "timing": {
+      "title": "PARIS 타이밍 & 판스워스 물리 연구실",
+      "subtitle": "부호, 문자, 단어 간 정확한 밀리초 비율을 확인하고 재생해 보세요.",
+      "elementGap": "부호 간격",
+      "letterGap": "문자 간격",
+      "wordGap": "단어 간격",
+      "samplePhrase": "샘플 문구",
+      "parameters": "타이밍 설정"
+    }
+  },
+  "coach": {
+    "title": "데일리 코치",
+    "subtitle": "약 10분: 워밍업, 복습, 듣기, 무전, 송신.",
+    "open": "데일리 코치 열기",
+    "close": "닫기",
+    "start": "세션 시작",
+    "continue": "세션 계속",
+    "doneToday": "오늘 세션을 마쳤습니다. 내일 다시 오세요.",
+    "startAnother": "세션 하나 더 시작",
+    "planTitle": "오늘의 계획",
+    "stepWarmup": "워밍업",
+    "stepWarmupDesc": "가장 약한 글자를 듣고 입력하세요.",
+    "stepReview": "간격 복습",
+    "stepReviewDesc": "오늘 다시 복습할 차례인 글자입니다.",
+    "stepListen": "듣기 복사",
+    "stepListenDesc": "글자 묶음을 글자 없이 듣습니다. 머리로 복사하는 연습.",
+    "stepRadio": "무전 복사",
+    "stepRadioDesc": "실제 교신 같은 호출에서 호출부호와 신호 보고를 복사하세요.",
+    "stepSend": "송신",
+    "stepSendDesc": "글자를 키로 보내고 리듬을 확인하세요.",
+    "task": "작업 {{n}} / {{total}}",
+    "play": "다시 재생",
+    "promptLetter": "듣고 글자 입력",
+    "promptWord": "듣고 글자 묶음 입력",
+    "promptCallsign": "호출에서 호출부호 복사",
+    "promptReport": "신호 보고 복사",
+    "promptSend": "이 글자를 모스로 보내기",
+    "answerPlaceholder": "들리는 대로 입력",
+    "check": "확인",
+    "skip": "건너뛰기",
+    "showAnswer": "정답 보기",
+    "correct": "정답!",
+    "incorrect": "아깝습니다. 정답은 {{answer}}입니다.",
+    "next": "다음",
+    "finish": "끝내기",
+    "sessionDone": "세션 완료. XP와 진행이 저장되었습니다.",
+    "keyGood": "좋은 리듬",
+    "keyLong": "조금 깁니다 (+{{percent}}%)",
+    "keyShort": "조금 짧습니다 (-{{percent}}%)",
+    "tapToSend": "요소마다 점이나 선을 누르세요. 선은 조금 더 길게 누르세요.",
+    "reportTitle": "주간 보고서",
+    "reportSessions": "세션",
+    "reportAvgWpm": "평균 속도",
+    "reportAccuracy": "정확도",
+    "reportActiveDays": "활동 일수",
+    "reportWeakest": "약한 글자",
+    "reportDue": "복습 예정",
+    "goalReview": "다음 목표: 복습 예정 글자 {{count}}개를 되짚으세요.",
+    "goalPractice": "다음 목표: 오늘 세션 하나를 끝내세요.",
+    "goalKeep": "다음 목표: 연속 기록을 지키고 정확도 90%를 유지하세요.",
+    "missionsTitle": "주간 임무",
+    "missionDays": "서로 다른 {{n}}일 동안 연습",
+    "missionSessions": "코치 세션 {{n}}회 완료",
+    "missionCorrect": "작업 {{n}}개 정답",
+    "claim": "{{xp}} XP 받기",
+    "claimed": "받음",
+    "challengeTitle": "주간 도전",
+    "challengeDesc": "이번 주 코드를 친구와 공유하세요. 정확도가 먼저, 그다음 정답 수가 승부를 가립니다.",
+    "challengeCode": "내 코드",
+    "challengeCopy": "코드 복사",
+    "challengeCopied": "복사됨",
+    "challengeInput": "친구 코드 붙여넣기",
+    "compare": "비교",
+    "challengeWin": "이번 주는 내가 이겼습니다!",
+    "challengeLose": "친구가 앞서 있습니다. 이번 주에 다시 도전하세요.",
+    "challengeDraw": "무승부입니다.",
+    "challengeInvalid": "이 코드는 이번 주 것이 아닙니다.",
+    "challengeNeedData": "코드를 받으려면 작업 하나를 끝내세요.",
+    "storyTitle": "이야기 캠페인",
+    "storyDesc": "당신은 먼 중계 회선을 장마다 복구하는 운용사입니다.",
+    "storyCurrent": "현재 장",
+    "storyGoLesson": "레슨 {{char}} 열기",
+    "story0Title": "제1장: 첫 접촉",
+    "story0Desc": "K, M, U, R, E를 배우고 신호가 살아나는 소리를 들으세요.",
+    "story1Title": "제2장: 핵심 팀",
+    "story1Desc": "자주 쓰는 글자를 익히고 회선을 안정시키세요.",
+    "story2Title": "제3장: 긴 밤",
+    "story2Desc": "글자를 늘리고 비슷한 소리의 글자를 구분하세요.",
+    "story3Title": "제4장: 폭풍 속의 숫자",
+    "story3Desc": "위치 보고를 위해 숫자와 절차 기호를 복사하세요.",
+    "story4Title": "제5장: 완전한 신호",
+    "story4Desc": "보지 않고 빠르게 복사하세요. 회선이 완전히 복구되었습니다.",
+    "listenOnly": "답하기 전에는 글자가 보이지 않습니다",
+    "speedLabel": "소리 {{wpm}} WPM, 간격 {{gap}} WPM 기준",
+    "leaderTitle": "주간 순위표",
+    "leaderDesc": "점수를 공유 주간 게시판에 올리세요. 정확도가 높은 순, 그다음 정답 수가 많은 순입니다.",
+    "leaderName": "이름",
+    "leaderPublish": "내 점수 올리기",
+    "leaderPublishing": "올리는 중…",
+    "leaderPublished": "점수가 게시판에 올라갔습니다.",
+    "leaderRefresh": "새로고침",
+    "leaderEmpty": "이번 주에는 아직 점수가 없습니다. 첫 번째가 되어 보세요.",
+    "leaderError": "순위표에 연결하지 못했습니다. 연결을 확인하고 다시 시도하세요.",
+    "leaderYou": "나",
+    "leaderNoScore": "먼저 문제 하나를 푼 다음 점수를 올리세요.",
+    "leaderAnon": "익명",
+    "leaderScore": "{{accuracy}}% · {{correct}}개 정답"
   }
 }

@@ -12,7 +12,8 @@
     "progress": "پیشرفت",
     "encyclopedia": "دانشنامه",
     "settings": "تنظیمات",
-    "freeForever": "تا ابد رایگان"
+    "freeForever": "تا ابد رایگان",
+    "academy": "آکادمی"
   },
   "common": {
     "copy": "کپی",
@@ -52,30 +53,33 @@
     "chartRange": "محدوده نمودار",
     "clearTranslation": "پاک کردن ترجمه",
     "reviewWeakSymbols": "مرور همه نمادهای ضعیف",
-    "percent": "{{percent}} percent",
-    "less": "less",
-    "more": "more",
-    "requestFailed": "Request failed.",
-    "rangeWeek": "1W",
-    "rangeMonth": "1M",
-    "rangeAll": "ALL",
-    "daySun": "Sun",
-    "dayMon": "Mon",
-    "dayTue": "Tue",
-    "dayWed": "Wed",
-    "dayThu": "Thu",
-    "dayFri": "Fri",
-    "daySat": "Sat",
-    "eg": "e.g.",
-    "playMorseFor": "Play Morse for {{char}}"
+    "percent": "{{percent}} درصد",
+    "less": "کمتر",
+    "more": "بیشتر",
+    "requestFailed": "درخواست ناموفق بود.",
+    "rangeWeek": "۱هفته",
+    "rangeMonth": "۱ماه",
+    "rangeAll": "همه",
+    "daySun": "یکشنبه",
+    "dayMon": "دوشنبه",
+    "dayTue": "سه‌شنبه",
+    "dayWed": "چهارشنبه",
+    "dayThu": "پنجشنبه",
+    "dayFri": "جمعه",
+    "daySat": "شنبه",
+    "eg": "مثلاً",
+    "playMorseFor": "پخش مورس برای {{char}}",
+    "review": "مرور",
+    "drill": "تمرین",
+    "send": "ارسال"
   },
   "errorBoundary": {
-    "description": "Relay با خطای غیرمنتظره‌ای مواجه شد. پیشرفت ذخیره‌شده شما آسیبی ندیده است. بارگذاری مجدد معمولاً این مشکل را برطرف می‌کند.",
+    "description": "Relay با خطای غیرمنتظره‌ای مواجه شد. پیشرفت ذخیره‌شده شما آسیبی ندیده است — بارگذاری مجدد معمولاً این مشکل را برطرف می‌کند.",
     "goHome": "رفتن به داشبورد"
   },
   "dashboard": {
     "title": "داشبورد",
-    "description": "از همان‌جا که بودی ادامه بده و ببین چه چیزی تغییر کرده.",
+    "description": "پیشرفت خود را دنبال کنید و به استاد شدن در کد مورس ادامه دهید.",
     "startLearning": "شروع یادگیری",
     "streakDays": "{{count}} روز پیاپی",
     "welcomeBack": "خوش آمدی، اپراتور.",
@@ -89,17 +93,18 @@
     "recentBadges": "نشان‌های اخیر",
     "locked": "قفل شده: {{label}}",
     "speedProgression": "پیشرفت سرعت (WPM)",
-    "accuracyTooltip": "Accuracy: {{accuracy}}%",
+    "accuracyTooltip": "دقت: {{accuracy}}%",
     "greetingMorning": "صبح بخیر، اپراتور.",
     "greetingAfternoon": "ظهر بخیر، اپراتور.",
     "greetingEvening": "عصر بخیر، اپراتور.",
-    "challengeComplete": "آفرین. چالش امروز تمام شد.",
+    "challengeComplete": "آفرین — چالش امروز تمام شد.",
     "noSpeedDataYet": "هنوز در این بازه جلسهٔ زمان‌دار ثبت نشده.",
-    "playAGame": "یک بازی کن"
+    "playAGame": "یک بازی کن",
+    "weakEmpty": "هنوز چیزی علامت نخورده — به تمرین ادامه بده."
   },
   "learn": {
     "title": "یادگیری",
-    "description": "درس‌های روش کخ که هر بار یک حرف اضافه می‌کنند، با زمان‌بندی و صدایی که می‌توانی دوباره پخش کنی.",
+    "description": "درس‌های تدریجی به روش کخ با ساختار متحرک کاراکترها، زمان‌بندی و پخش شکل موج.",
     "progress": "پیشرفت",
     "character": "کاراکتر",
     "signalAnalysis": "تحلیل سیگنال",
@@ -121,15 +126,15 @@
     "nextCharacter": "کاراکتر بعدی",
     "masteryGate": {
       "progress": "{{correct}}/{{needed}} پاسخ درست برای باز کردن کاراکتر بعدی",
-      "readyHint": "کار عالی. هر وقت آماده بودی می‌توانی ادامه دهی.",
+      "readyHint": "کار عالی — هر وقت آماده بودی می‌توانی ادامه دهی.",
       "kochExplainer": "ترتیب یادگیری از روش کخ پیروی می‌کند: با K و M شروع می‌شود (نه A) چون از نظر صوتی حداکثر تفاوت را دارند، که گوش بهتری برای زمان‌بندی می‌سازد قبل از اضافه شدن حروف مشابه و پیچیده‌تر."
     },
-    "dot": "Dot",
-    "dash": "Dash"
+    "dot": "نقطه",
+    "dash": "خط"
   },
   "practice": {
     "title": "تمرین",
-    "description": "تمرین‌های کوتاه که روی نمادهایی تمرکز می‌کنند که مرتب اشتباه می‌کنی.",
+    "description": "سرعت و به‌خاطرآوری را با تمرین‌های متمرکز تقویت کن، با وزن‌دهی به نمادهایی که برایت سخت‌تر هستند.",
     "modes": {
       "hearAndType": "بشنو و تایپ کن",
       "readAndType": "بخوان و تایپ کن",
@@ -142,13 +147,14 @@
         "title": "کاوشگر درخت مورس",
         "idle": "برای کاوش درخت مورس شروع را بزن",
         "path": "مسیر",
-        "deadEnd": "✕ بن‌بست: بازگشت به ریشه",
-        "hint": "برای حرکت کلید نقطه (L-Ctrl، . یا 4) یا کلید خط تیره (R-Ctrl، - یا 6) را بزن",
+        "deadEnd": "✕ بن‌بست — بازگشت به ریشه",
+        "hint": "برای حرکت • (L-Ctrl / . / 4) یا − (R-Ctrl / - / 6) را بزن",
         "pathEquals": " = {{char}}",
         "correct": "درست",
         "incorrect": "نادرست",
         "accuracy": "دقت",
-        "streak": "روند پیاپی"
+        "streak": "روند پیاپی",
+        "stepBack": "یک گام به عقب"
       }
     },
     "hearAndType": {
@@ -156,27 +162,27 @@
       "replay": "پخش مجدد",
       "inputPlaceholder": "کاراکتر را تایپ کن…",
       "correct": "درست!",
-      "incorrect": "کمی اشتباه. جواب '{{answer}}' بود",
-      "inputPlaceholderShort": "Type"
+      "incorrect": "کمی اشتباه — جواب '{{answer}}' بود",
+      "inputPlaceholderShort": "تایپ کن"
     },
     "readAndType": {
       "instructions": "کد مورس را بخوان، سپس کاراکتری را که نشان می‌دهد تایپ کن.",
       "inputPlaceholder": "کاراکتر را تایپ کن…",
-      "inputPlaceholderShort": "Type"
+      "inputPlaceholderShort": "تایپ کن"
     },
     "translateDrill": {
       "instructions": "کد مورس کاراکتر نشان داده شده را با استفاده از کلیدهای . و - ارسال کن.",
       "spaceToKey": "مستقیماً . و - را تایپ کن، یا از Ctrl-چپ / Ctrl-راست استفاده کن"
     },
     "endless": {
-      "instructions": "با سرعت خودت گوش کن و تایپ کن. بدون تایمر، بدون فشار. هر وقت خواستی متوقف شو.",
+      "instructions": "با سرعت خودت گوش کن و تایپ کن — بدون تایمر، بدون فشار. هر وقت خواستی متوقف شو.",
       "stop": "پایان جلسه",
       "summary": "خلاصه جلسه"
     },
     "memory": {
       "instructions": "دنباله را تماشا کن، سپس آن را به ترتیب درست بازتولید کن.",
       "watchPrompt": "در حال تماشا…",
-      "yourTurn": "نوبت توست. دنباله‌ای را که دیدی تایپ کن",
+      "yourTurn": "نوبت توست — دنباله‌ای را که دیدی تایپ کن",
       "sequenceLength": "دنباله: {{length}}",
       "bestLength": "بهترین: {{length}}",
       "roundFailed": "کاملاً درست نیست. بهترین دنباله: {{length}}",
@@ -207,22 +213,24 @@
     "focusedFilter": {
       "label": "تمرین متمرکز: {{chars}}",
       "clear": "پاک کردن فیلتر"
+    },
+    "morseTree": {
+      "tapToWalk": "برای رفتن در درخت تا رسیدن به یک حرف، نقطه/خط را بزن."
     }
   },
   "games": {
     "title": "بازی‌ها",
-    "description": "پنج بازی کوچک برای وقتی که می‌خواهی بدون درس تمرین کنی.",
+    "description": "بازی‌های کوچک مبتنی بر امتیاز که تمرین زمان‌بندی و تشخیص را به چیزی سرگرم‌کننده تبدیل می‌کنند.",
     "notPlayedYet": "هنوز بازی نکرده",
     "best": "بهترین: {{score}}",
     "play": "بازی",
     "score": "امتیاز",
     "topWpm": "بیشترین WPM",
     "destroyed": "نابود شده",
-    "rounds": "دورها",
     "newHighScore": "رکورد جدید!",
     "morseInvaders": {
-      "title": "غارتگران مورس",
-      "cardDescription": "حروف از بالا سقوط می‌کنند. کد نقطه/خط تیره آن‌ها را قبل از فرود تایپ کن.",
+      "title": "Morse Invaders",
+      "cardDescription": "حروف از بالا سقوط می‌کنند — کد نقطه/خط تیره آن‌ها را قبل از فرود تایپ کن.",
       "instructions": "حروف از بالا سقوط می‌کنند. کد مورس آن‌ها را تایپ کن (نقطه/خط تیره) قبل از اینکه فرود بیایند. سه اشتباه و بازی تمام می‌شود.",
       "hint": "دکمه‌ها را لمس کن، . / - را تایپ کن، یا از Ctrl-چپ / Ctrl-راست استفاده کن",
       "bestScore": "بهترین امتیاز: {{score}}",
@@ -230,13 +238,14 @@
       "dash": "خط تیره",
       "dot": "نقطه",
       "difficulty": {
-        "easy": "آسان (سقوط آهسته)",
+        "easy": "آسان (سقوط آرام)",
         "medium": "متوسط (معمولی)",
         "hard": "سخت (سقوط سریع)"
-      }
+      },
+      "tapToKey": "برای وارد کردن حرف در حال سقوط، نقطه/خط را بزن تا پیش از رسیدن به زمین از بین برود."
     },
     "signalRush": {
-      "title": "هجوم سیگنال",
+      "title": "Signal Rush",
       "cardDescription": "گوش کن و تا جایی که می‌توانی سریع تایپ کن. سرعت با هر پاسخ درست افزایش می‌یابد.",
       "instructions": "گوش کن و تا جایی که می‌توانی سریع تایپ کن. سرعت با هر پاسخ درست افزایش می‌یابد. سه اشتباه به روند پایان می‌دهد.",
       "speedLabel": "سرعت: {{wpm}} WPM",
@@ -249,28 +258,28 @@
     },
     "decodeTranslate": {
       "title": "رمزگشایی و ترجمه",
-      "cardDescription": "یک واژهٔ کامل را با مورس بشنوید. واژهٔ رمزگشایی‌شده را پیش از پایان زمان بنویسید.",
-      "instructions": "به دنبالهٔ مورس گوش دهید، سپس واژه‌ای را که می‌سازد بنویسید. با هر پاسخ درست، زمان کمتر می‌شود.",
+      "cardDescription": "یک کلمه کامل را به مورس بشنو — پیش از تمام شدن زمان کلمه را تایپ کن.",
+      "instructions": "دنباله مورس را بشنو، سپس کلمه‌ای را که می‌سازد تایپ کن. با هر پاسخ درست زمان کمتر می‌شود.",
       "replay": "پخش دوباره",
-      "inputPlaceholder": "واژه را بنویسید…",
-      "correctWord": "{{word}}، درست است!",
-      "incorrectWord": "واژه این بود: '{{word}}'",
+      "inputPlaceholder": "کلمه را تایپ کن…",
+      "correctWord": "{{word}} — درست!",
+      "incorrectWord": "جواب «{{word}}» بود",
       "difficulty": {
-        "easy": "آسان (واژه‌های ۳ حرفی)",
-        "medium": "متوسط (واژه‌های ۵ حرفی)",
-        "hard": "سخت (جمله‌ها و نشانه‌گذاری)"
+        "easy": "آسان (کلمات ۳ حرفی)",
+        "medium": "متوسط (کلمات ۵ حرفی)",
+        "hard": "سخت (جمله‌ها و نشانه‌ها)"
       },
       "round": "دور {{n}}",
       "bestScore": "بهترین امتیاز: {{score}}"
     },
     "morseMatch": {
-      "title": "تطبیق مورس",
-      "cardDescription": "کارت‌ها را برگردانید و هر حرف را با کد مورسش جفت کنید. حافظهٔ دیداری محض.",
-      "instructions": "هر بار دو کارت را برگردانید تا جفت‌های حرف/مورس همسان را پیدا کنید. پیدا کردن همهٔ جفت‌ها = برد در دور.",
+      "title": "جفت‌های مورس",
+      "cardDescription": "کارت‌ها را برگردان تا هر حرف با مورسش جفت شود — حافظه دیداری محض.",
+      "instructions": "هر بار دو کارت را برگردان و جفت‌های حرف/مورس را پیدا کن. پیدا شدن همه جفت‌ها = برد در دور.",
       "pairsFound": "جفت‌ها: {{count}}/{{total}}",
-      "flips": "برگرداندن‌ها: {{count}}",
-      "timeBonus": "پاداش زمان",
-      "youWon": "همهٔ جفت‌ها پیدا شد!",
+      "flips": "برگشتن‌ها: {{count}}",
+      "timeBonus": "جایزه زمان",
+      "youWon": "همه جفت‌ها پیدا شد!",
       "difficulty": {
         "easy": "آسان (۴×۴)",
         "hard": "سخت (۶×۶)"
@@ -279,15 +288,19 @@
     },
     "emergencyRelay": {
       "title": "امداد اضطراری",
-      "cardDescription": "به سیگنال‌های اضطراری زیر یک زمان‌سنج کاهنده پاسخ دهید. با هر اشتباه فشار بیشتر می‌شود.",
-      "instructions": "یک سیگنال اضطراری چشمک می‌زند. پیش از تمام‌شدن زمان، کد مورس درست را بفرستید. اشتباه‌ها ساعت را تندتر می‌کنند.",
+      "cardDescription": "به پیام‌های اضطراری زیر شمارش معکوس پاسخ بده — هر اشتباه فشار را بیشتر می‌کند.",
+      "instructions": "سیگنال اضطراری چشمک می‌زند. پیش از تمام شدن زمان مورس درست را بفرست. اشتباه‌ها ساعت را سریع‌تر می‌کنند.",
       "timer": "{{ms}}ms",
-      "lifeLost": "بسیار کند بود!",
+      "lifeLost": "خیلی کند بودی!",
       "bestScore": "بهترین امتیاز: {{score}}",
       "difficulty": {
-        "easy": "آسان (SOS + حروف)",
-        "hard": "سخت (شامل نشانه‌گذاری)"
-      }
+        "easy": "آسان (SOS و حروف)",
+        "hard": "سخت (با نشانه‌ها)"
+      },
+      "decodedPreview": "پیش‌نمایش رمزگشایی",
+      "readReport": "گزارش میدانی را بخوان، سپس پیام را پیش از پایان زمان به مورس وارد کن.",
+      "hearReference": "شنیدن نمونه",
+      "inputPlaceholder": "پیام را به مورس وارد کن (. و -)"
     },
     "accuracy": "دقت",
     "bestCombo": "بهترین کمبو",
@@ -296,7 +309,7 @@
   },
   "progress": {
     "title": "تحلیل پیشرفت",
-    "description": "ببین چه چیزهایی را یاد گرفته‌ای و چه چیزهایی هنوز کار دارد.",
+    "description": "تسلط خود را دنبال کن و زمینه‌های بهبود را شناسایی کن.",
     "exportReport": "خروجی گزارش",
     "mastery": "تسلط",
     "practiceTime": "زمان تمرین",
@@ -309,7 +322,7 @@
     "notPracticedYet": "هنوز تمرین نشده",
     "accuracyLabel": "دقت: {{percent}}% ({{attempts}} تلاش)",
     "confusingPairs": "جفت‌های گیج‌کننده",
-    "noMixups": "هنوز هیچ اشتباهی ثبت نشده. به تمرین ادامه بده و این به طور خودکار پر می‌شود.",
+    "noMixups": "هنوز هیچ اشتباهی ثبت نشده — به تمرین ادامه بده و این به طور خودکار پر می‌شود.",
     "mixupCount": "{{count}} اشتباه",
     "mixupCount_other": "{{count}} اشتباه",
     "focusedPractice": "تمرین متمرکز",
@@ -319,7 +332,7 @@
     "xpProgress": "{{current}} / {{total}} XP",
     "activityHeatmap": "فعالیت",
     "dueForReview": "نیاز به مرور",
-    "dueForReviewEmpty": "در حال حاضر چیزی برای مرور نیست. به تمرین ادامه بده تا همینطور بماند.",
+    "dueForReviewEmpty": "در حال حاضر چیزی برای مرور نیست — به تمرین ادامه بده تا همینطور بماند.",
     "reviewNow": "همین حالا مرور کن",
     "badgesTitle": "نشان‌ها",
     "badges": {
@@ -337,12 +350,18 @@
       "level5": "سطح 5",
       "level10": "سطح 10"
     },
-    "activeDaysThisMonth": "{{count}} active days this month",
-    "masteryLabel": "{{percent}}% mastery"
+    "activeDaysThisMonth": "{{count}} روز فعال در این ماه",
+    "masteryLabel": "{{percent}}% تسلط",
+    "mistakeNotebook": "دفترچه اشتباهات",
+    "noMistakes": "هنوز خطایی ثبت نشده است — به تمرین ادامه دهید!",
+    "missedCount": "{{misses}} خطا · {{percent}}٪ دقت",
+    "allCaughtUp": "همه‌چیز به‌روز است",
+    "notReachedYet": "هنوز نرسیده‌ای",
+    "last12Weeks": "۱۲ هفته اخیر"
   },
   "encyclopedia": {
     "title": "دانشنامه",
-    "description": "هر حرف با کد، زمان‌بندی و کمی از تاریخچه‌اش.",
+    "description": "هر نماد با صدا، زمان‌بندی، تاریخ و کاراکترهای مرتبط.",
     "searchPlaceholder": "جستجوی کاراکترها یا آواشناسی…",
     "categories": {
       "all": "همه",
@@ -355,15 +374,17 @@
     "prosignsTitle": "پروساین‌ها و سیگنال‌های ویژه",
     "abbreviationsTitle": "اختصارات رایج",
     "historyTitle": "تاریخچه مختصر",
-    "historyText": "کد مورس در دهه‌های 1830 و 1840 توسط ساموئل مورس و آلفرد ویل برای استفاده در تلگراف الکتریکی توسعه یافت. کد مورس آمریکایی اصلی بعداً به کد مورس بین‌المللی که امروزه استفاده می‌شود، اصلاح شد و زمان‌بندی را استاندارد کرده و پشتیبانی از حروف دارای اعراب را اضافه کرد. مدت‌ها پس از محو شدن تلگراف، این کد در رادیوی آماتور، هوانوردی و سیگنال‌دهی دریایی زنده ماند، به دلیل اینکه یک سیگنال ساده روشن/خاموش چقدر می‌تواند در نویزی که صدا را غرق می‌کند، حمل شود."
+    "historyText": "کد مورس در دهه‌های 1830 و 1840 توسط ساموئل مورس و آلفرد ویل برای استفاده در تلگراف الکتریکی توسعه یافت. کد مورس آمریکایی اصلی بعداً به کد مورس بین‌المللی که امروزه استفاده می‌شود، اصلاح شد و زمان‌بندی را استاندارد کرده و پشتیبانی از حروف دارای اعراب را اضافه کرد. مدت‌ها پس از محو شدن تلگراف، این کد در رادیوی آماتور، هوانوردی و سیگنال‌دهی دریایی زنده ماند — به دلیل اینکه یک سیگنال ساده روشن/خاموش چقدر می‌تواند در نویزی که صدا را غرق می‌کند، حمل شود.",
+    "detailTitle": "بررسی نماد",
+    "practiceSymbol": "تمرین «{{char}}»"
   },
   "translator": {
     "title": "مترجم",
-    "description": "متن را به مورس و برعکس ترجمه کن، یا یک فایل صوتی را رمزگشایی کن. آفلاین کار می‌کند.",
+    "description": "متن و کد مورس را زنده ترجمه کن، به آن گوش بده، یا یک ضبط صوتی را رمزگشایی کن — همه بدون نیاز به اینترنت.",
     "plainText": "متن ساده",
     "morseCode": "کد مورس",
     "textPlaceholder": "متن را برای ترجمه تایپ کن...",
-    "morsePlaceholder": ".. --- ...",
+    "morsePlaceholder": "... --- ...",
     "swapDirection": "تغییر جهت ترجمه",
     "decodeAudio": "رمزگشایی صدا",
     "decodeAudioDescription": "یک ضبط از کد مورس آپلود کن و به متن تبدیل می‌شود، کاملاً روی این دستگاه.",
@@ -371,13 +392,13 @@
     "orDragAndDrop": "یا بکش و رها کن",
     "fileSizeLimit": "فایل‌های صوتی تا 10 مگابایت",
     "decoding": "در حال رمزگشایی…",
-    "decoded": "رمزگشایی شد، اطمینان {{confidence}}%",
+    "decoded": "رمزگشایی شد — اطمینان {{confidence}}%",
     "unrecognizedSequences": "دنباله‌های ناشناخته: {{sequences}}",
     "useThisText": "استفاده از این متن",
-    "fileTooLarge": "فایل بیش از حد بزرگ است. لطفاً زیر 10 مگابایت نگه دارید.",
+    "fileTooLarge": "فایل بیش از حد بزرگ است — لطفاً زیر 10 مگابایت نگه دارید.",
     "notAudioFile": "این شبیه یک فایل صوتی نیست.",
     "noSignalDetected": "در این ضبط هیچ سیگنال مورسی تشخیص داده نشد.",
-    "decodeFailed": "نمی‌توان این فایل را رمزگشایی کرد. ممکن است خراب باشد یا فرمت پشتیبانی‌نشده‌ای داشته باشد.",
+    "decodeFailed": "نمی‌توان این فایل را رمزگشایی کرد — ممکن است خراب باشد یا فرمت پشتیبانی‌نشده‌ای داشته باشد.",
     "speedWpm": "سرعت (WPM)",
     "toneHz": "تن (هرتز)",
     "exportTxt": "خروجی TXT",
@@ -401,9 +422,9 @@
       "character": "کاراکتر",
       "code": "کد مورس",
       "addEntry": "افزودن کاراکتر",
-      "conflictWarning": "'{{code}}' قبلاً توسط '{{other}}' استفاده شده است، رمزگشایی مبهم خواهد بود.",
+      "conflictWarning": "'{{code}}' قبلاً توسط '{{other}}' استفاده شده است — رمزگشایی مبهم خواهد بود.",
       "invalidCode": "فقط نقطه و خط تیره مجاز است.",
-      "noEntries": "هنوز هیچ کاراکتر سفارشی‌ای وجود ندارد. یکی را در زیر اضافه کن.",
+      "noEntries": "هنوز هیچ کاراکتر سفارشی‌ای وجود ندارد — یکی را در زیر اضافه کن.",
       "removeEntry": "حذف"
     },
     "script": {
@@ -421,11 +442,12 @@
       "zh": "Chinese (中文)",
       "el": "Greek (Ελληνικά)",
       "he": "Hebrew (עברית)"
-    }
+    },
+    "signalStats": "{{dits}} نقطه · {{dahs}} خط · ~{{seconds}} ثانیه"
   },
   "settings": {
     "title": "تنظیمات",
-    "description": "پوسته‌ها، صدا، زمان‌بندی، پشتیبان‌گیری و دستیار هوش مصنوعی.",
+    "description": "تم‌ها، زبان‌ها، زمان‌بندی صدا، دسترس‌پذیری، پشتیبان‌گیری و درباره برنامه.",
     "sections": {
       "language": "زبان",
       "backup": "داده و پشتیبان‌گیری",
@@ -433,10 +455,11 @@
       "appearance": "ظاهر",
       "audio": "صدا و زمان‌بندی",
       "accessibility": "دسترس‌پذیری",
-      "shortcuts": "میانبرهای صفحه کلید"
+      "shortcuts": "میانبرهای صفحه کلید",
+      "about": "درباره برنامه"
     },
     "language": {
-      "description": "زبان نمایش را انتخاب کنید. بیشتر بخش‌ها ترجمه شده‌اند، اما ممکن است بعضی متن‌ها هنوز انگلیسی بمانند.",
+      "description": "زبان نمایش برنامه را انتخاب کنید.",
       "placeholderBadge": "محل‌نما"
     },
     "backup": {
@@ -448,7 +471,7 @@
       "neverBackedUp": "هنوز پشتیبان‌گیری خودکاری انجام نشده",
       "downloadNow": "همین حالا پشتیبان بگیر",
       "saveToFolder": "ذخیره در پوشه همگام‌سازی شده",
-      "saveToFolderDescription": "یک پوشه همگام‌سازی شده با Google Drive، Dropbox یا iCloud انتخاب کن، و Relay پشتیبان تو را مستقیماً آنجا می‌نویسد. بدون نیاز به حساب کاربری.",
+      "saveToFolderDescription": "یک پوشه همگام‌سازی شده با Google Drive، Dropbox یا iCloud انتخاب کن، و Relay پشتیبان تو را مستقیماً آنجا می‌نویسد — بدون نیاز به حساب کاربری.",
       "saveToFolderUnsupported": "مرورگر تو از ذخیره مستقیم در یک پوشه پشتیبانی نمی‌کند. به جای آن از «همین حالا پشتیبان بگیر» استفاده کن، سپس فایل را به پوشه همگام‌سازی شده خود منتقل کن.",
       "restoreFromFile": "بازیابی از فایل",
       "restoreWarning": "بازیابی پیشرفت فعلی تو را بازنویسی خواهد کرد.",
@@ -457,10 +480,17 @@
       "factoryReset": "بازنشانی به تنظیمات کارخانه",
       "factoryResetWarning": "این کار تمام پیشرفت، آمار و تنظیمات را روی این دستگاه برای همیشه حذف می‌کند. این عمل قابل بازگشت نیست.",
       "factoryResetConfirm": "بله، همه چیز را حذف کن",
-      "resetFailed": "مشکلی پیش آمد و داده‌هایت بازنشانی نشد. هیچ چیزی حذف نشد."
+      "resetFailed": "مشکلی پیش آمد و داده‌هایت بازنشانی نشد. هیچ چیزی حذف نشد.",
+      "copyBackup": "کپی پشتیبان",
+      "backupCopied": "پشتیبان کپی شد. آن را در جای امنی مانند یادداشت‌ها، ایمیل به خودت یا فضای ابری جایگذاری کن.",
+      "restoreFromClipboard": "بازیابی از کلیپ‌بورد",
+      "restoreClipboardHint": "ابتدا یک پشتیبان Relay را کپی کن، سپس روی «بازیابی از کلیپ‌بورد» بزن.",
+      "restoreClipboardInvalid": "کلیپ‌بورد پشتیبان معتبر Relay ندارد.",
+      "transferError": "مشکلی پیش آمد. لطفاً دوباره تلاش کن.",
+      "resetDone": "همه داده‌های محلی پاک شد."
     },
     "ai": {
-      "description": "سوالاتی درباره کد مورس، زمان‌بندی یا نحوه کار برنامه بپرس، درست داخل Relay. این از کلید API خودت استفاده می‌کند و هرگز چیزی جز پیام‌های چت تو ارسال نمی‌کند.",
+      "description": "سوالاتی درباره کد مورس، زمان‌بندی یا نحوه کار برنامه بپرس — درست داخل Relay. این از کلید API خودت استفاده می‌کند و هرگز چیزی جز پیام‌های چت تو ارسال نمی‌کند.",
       "provider": "ارائه‌دهنده",
       "apiKey": "کلید API",
       "apiKeyPlaceholder": "کلید API خود را بچسبان",
@@ -496,7 +526,15 @@
       "installDescription": "برنامه را برای تجربه تمام‌صفحه و قابل استفاده بدون اینترنت با آیکون مخصوص خود نصب کن.",
       "install": "نصب برنامه",
       "installed": "قبلاً نصب شده",
-      "installUnsupported": "مرورگر تو از نصب یک‌کلیکی در اینجا پشتیبانی نمی‌کند. به جای آن در منوی مرورگر خود به دنبال «افزودن به صفحه اصلی» یا «نصب» بگرد."
+      "installUnsupported": "مرورگر تو از نصب یک‌کلیکی در اینجا پشتیبانی نمی‌کند — به جای آن در منوی مرورگر خود به دنبال «افزودن به صفحه اصلی» یا «نصب» بگرد.",
+      "searchThemes": "جست‌وجو در ۴۲ تم…",
+      "filterAll": "همه (۴۲)",
+      "filterCore": "تم‌های پایه (۸)",
+      "filterMh3njDark": "تم‌های تیره Mh3nj (۱۷)",
+      "filterMh3njLight": "تم‌های روشن Mh3nj (۱۷)",
+      "lightTag": "روشن",
+      "darkTag": "تیره",
+      "noThemes": "تمی پیدا نشد"
     },
     "audioSettings": {
       "title": "سرعت و تن پیش‌فرض",
@@ -504,7 +542,7 @@
       "wpm": "سرعت پیش‌فرض (WPM)",
       "farnsworth": "فاصله فارنسورث",
       "farnsworthOff": "خاموش (مطابق با سرعت کاراکتر)",
-      "farnsworthHelp": "فاصله بین حروف و کلمات را کند می‌کند و در همان حال زمان‌بندی هر حرف را سریع نگه می‌دارد؛ تکنیکی کلاسیک برای یادگیری با سرعت بالای کاراکتر.",
+      "farnsworthHelp": "فاصله بین حروف/کلمات را کند می‌کند در حالی که زمان‌بندی هر حرف را سریع نگه می‌دارد — یک تکنیک کلاسیک برای یادگیری با سرعت کاراکتر بالا.",
       "frequency": "تن (هرتز)",
       "volume": "صدا",
       "reset": "بازنشانی به پیش‌فرض"
@@ -533,155 +571,202 @@
       "morseInvadersDash": "ارسال خط تیره",
       "spaceKey": "فاصله",
       "dotKey": ". یا 4",
-      "dashKey": "- یا 6"
+      "dashKey": "- یا 6",
+      "description": "روی هر کلید بزنید و کلید یا ترکیب دلخواه خود را فشار دهید. برای لغو Esc را بزنید.",
+      "pressAnyKey": "کلیدی را فشار دهید…",
+      "resetAll": "بازنشانی همه",
+      "unbind": "حذف کلید",
+      "swap": "جابه‌جایی",
+      "conflictWith": "تداخل با {{other}}",
+      "actions": {
+        "transmit": "کلید مستقیم (نگه‌داشتن)",
+        "dot": "نقطه (•)",
+        "dotAlt": "کلید جایگزین نقطه (•)",
+        "dash": "خط تیره (−)",
+        "dashAlt": "کلید جایگزین خط تیره (−)",
+        "letterSpace": "فاصله بین حرف‌ها",
+        "wordSpace": "فاصله بین کلمه‌ها (/)",
+        "backspace": "پاک کردن / بازگشت"
+      },
+      "contexts": {
+        "keyer": "آموزش، آکادمی، تمرین، رله",
+        "allInput": "آموزش، تمرین، بازی‌ها، کیر",
+        "relay": "رله اضطراری",
+        "editing": "درخت مورس و رله"
+      }
+    },
+    "about": {
+      "developedBy": "توسعه‌یافته توسط محسن جعفری (mh3n.com) از دهگان (dahgan.com) با همکاری استودیوی هویت بصری پارسگان (parsegan.com).",
+      "website": "وب‌سایت Relay"
+    },
+    "sync": {
+      "title": "همگام‌سازی شبکه محلی",
+      "description": "همه داده‌ها را با دستگاه دیگری از Relay در همان وای‌فای/هات‌اسپات همگام کن. فقط همگام‌سازی دستی.",
+      "serverUrl": "نشانی سرور همگام‌سازی",
+      "token": "توکن همگام‌سازی",
+      "tokenPlaceholder": "توکن سرور را بچسبان",
+      "now": "همین حالا همگام‌سازی کن",
+      "syncing": "در حال همگام‌سازی…",
+      "synced": "با دستگاه دیگر همگام شد.",
+      "failed": "همگام‌سازی ناموفق بود. نشانی سرور/توکن را بررسی کن و دوباره تلاش کن.",
+      "conflictTitle": "تعارض‌های همگام‌سازی",
+      "conflictDescription": "هر دو دستگاه از آخرین همگام‌سازی این داده‌ها را تغییر داده‌اند. برای هر مورد انتخاب کن کدام نسخه بماند.",
+      "mine": "این دستگاه",
+      "theirs": "دستگاه دیگر",
+      "useMineAll": "برای همه از این دستگاه استفاده کن",
+      "useTheirsAll": "برای همه از دستگاه دیگر استفاده کن",
+      "resolve": "حل تعارض و همگام‌سازی",
+      "resolved": "تعارض‌ها حل و همگام‌سازی شد.",
+      "cancel": "لغو",
+      "hint": "سرور همگام‌سازی همراه برنامه را روی این رایانه اجرا کن، سپس نشانی IP شبکه محلی و توکن آن را اینجا بگذار. اپ موبایل می‌تواند سرور را خودکار پیدا کند."
     }
   },
   "mnemonics": {
     "0": {
-      "hint": "Five dashes: the longest number.",
+      "hint": "پنج خط — طولانی‌ترین عدد.",
       "examples": "Zero"
     },
     "1": {
-      "hint": "One dot, four dashes.",
+      "hint": "یک نقطه، چهار خط.",
       "examples": "First"
     },
     "2": {
-      "hint": "Two dots, three dashes.",
+      "hint": "دو نقطه، سه خط.",
       "examples": "Second"
     },
     "3": {
-      "hint": "Three dots, two dashes.",
+      "hint": "سه نقطه، دو خط.",
       "examples": "Third"
     },
     "4": {
-      "hint": "Four dots, one dash.",
+      "hint": "چهار نقطه، یک خط.",
       "examples": "Fourth"
     },
     "5": {
-      "hint": "Five dots: all short.",
+      "hint": "پنج نقطه — همه کوتاه.",
       "examples": "Fifth"
     },
     "6": {
-      "hint": "One dash, four dots.",
+      "hint": "یک خط، چهار نقطه.",
       "examples": "Sixth"
     },
     "7": {
-      "hint": "Two dashes, three dots.",
+      "hint": "دو خط، سه نقطه.",
       "examples": "Seventh"
     },
     "8": {
-      "hint": "Three dashes, two dots.",
+      "hint": "سه خط، دو نقطه.",
       "examples": "Eighth"
     },
     "9": {
-      "hint": "Four dashes, one dot.",
+      "hint": "چهار خط، یک نقطه.",
       "examples": "Ninth"
     },
     "A": {
-      "hint": "A short dot, then a long dash: like saying 'a-BOUT'.",
+      "hint": "یک نقطه کوتاه، سپس یک خط بلند — مثل گفتن «a-BOUT».",
       "examples": "Apple|Around|Ago"
     },
     "B": {
-      "hint": "One long dash, then three short dots.",
+      "hint": "یک خط بلند، سپس سه نقطه کوتاه.",
       "examples": "Banana|Bottle|Beacon"
     },
     "C": {
-      "hint": "Dash dot dash dot: a rhythmic, rocking pattern.",
+      "hint": "خط نقطه خط نقطه — الگویی موزون و تابدار.",
       "examples": "Coconut|Circle|Compass"
     },
     "D": {
-      "hint": "One dash, two dots: 'DAH-dit-dit'.",
+      "hint": "یک خط، دو نقطه — «DAH-dit-dit».",
       "examples": "Dog|Delta|Drum"
     },
     "E": {
-      "hint": "The shortest, sharpest sound: just one dot.",
+      "hint": "کوتاه‌ترین و تیزترین صدا — فقط یک نقطه.",
       "examples": "Echo|Egg|Elephant"
     },
     "F": {
-      "hint": "Dot dot dash dot: fast and fluttery.",
+      "hint": "نقطه نقطه خط نقطه — سریع و پرجنب‌وجوش.",
       "examples": "Falcon|Forest|Flute"
     },
     "G": {
-      "hint": "Two dashes, then a dot: 'GAH-gah-dit'.",
+      "hint": "دو خط، سپس یک نقطه — «GAH-gah-dit».",
       "examples": "Garden|Guitar|Galaxy"
     },
     "H": {
-      "hint": "Four quick dots in a row: like a giggle.",
+      "hint": "چهار نقطه سریع پشت سر هم — مثل خنده.",
       "examples": "Harbor|Hello|Horizon"
     },
     "I": {
-      "hint": "Two short dots: brief and light.",
+      "hint": "دو نقطه کوتاه — کوتاه و سبک.",
       "examples": "Island|Ice|Igloo"
     },
     "J": {
-      "hint": "One dot, three dashes: starts short, stays long.",
+      "hint": "یک نقطه، سه خط — کوتاه شروع می‌شود، بلند می‌ماند.",
       "examples": "Jungle|Jupiter|Journey"
     },
     "K": {
-      "hint": "Dash dot dash: 'KAH-dit-DAH'.",
+      "hint": "خط نقطه خط — «KAH-dit-DAH».",
       "examples": "Kite|Koala|Kettle"
     },
     "L": {
-      "hint": "Dot dash dot dot: a lilting little run.",
+      "hint": "نقطه خط نقطه نقطه — یک دویدن نرم و آهنگین.",
       "examples": "Lantern|Lighthouse|Lemon"
     },
     "M": {
-      "hint": "Two dashes: 'MAH-dah', slow and heavy.",
+      "hint": "دو خط — «MAH-dah»، آرام و سنگین.",
       "examples": "Mountain|Moon|Music"
     },
     "N": {
-      "hint": "One dash, one dot: 'NAH-dit'.",
+      "hint": "یک خط، یک نقطه — «NAH-dit».",
       "examples": "Nest|North|Nova"
     },
     "O": {
-      "hint": "Three long dashes: the roundest, heaviest letter.",
+      "hint": "سه خط بلند — گردترین و سنگین‌ترین حرف.",
       "examples": "Ocean|Orbit|Oasis"
     },
     "P": {
-      "hint": "Dot dash dash dot: bookended by dots.",
+      "hint": "نقطه خط خط نقطه — از دو طرف با نقطه.",
       "examples": "Puzzle|Planet|Piano"
     },
     "Q": {
-      "hint": "Dash dash dot dash: mostly long, one short.",
+      "hint": "خط خط نقطه خط — بیشتر بلند، یکی کوتاه.",
       "examples": "Quartz|Quest|Quiet"
     },
     "R": {
-      "hint": "Dot dash dot: a little arch shape.",
+      "hint": "نقطه خط نقطه — شکلی شبیه یک قوس کوچک.",
       "examples": "River|Rocket|Rainbow"
     },
     "S": {
-      "hint": "Three quick dots: 'dit-dit-dit', like a snake hiss.",
+      "hint": "سه نقطه سریع — «dit-dit-dit»، مثل خش‌خش مار.",
       "examples": "Sunset|Silver|Star"
     },
     "T": {
-      "hint": "A single dash: the longest, simplest sound.",
+      "hint": "یک خط تنها — طولانی‌ترین و ساده‌ترین صدا.",
       "examples": "Tree|Thunder|Torch"
     },
     "U": {
-      "hint": "Dot dot dash: two short, one long.",
+      "hint": "نقطه نقطه خط — دو کوتاه، یکی بلند.",
       "examples": "Umbrella|Universe|Uphill"
     },
     "V": {
-      "hint": "Dot dot dot dash: Beethoven's Fifth Symphony.",
+      "hint": "نقطه نقطه نقطه خط — سمفونی پنجم بتهوون.",
       "examples": "Valley|Violet|Voyage"
     },
     "W": {
-      "hint": "Dot dash dash: starts short, ends long.",
+      "hint": "نقطه خط خط — کوتاه شروع می‌شود، بلند تمام می‌شود.",
       "examples": "Waterfall|Wonder|Willow"
     },
     "X": {
-      "hint": "Dash dot dot dash: long, short, short, long.",
+      "hint": "خط نقطه نقطه خط — بلند، کوتاه، کوتاه، بلند.",
       "examples": "Xylophone|Xenon"
     },
     "Y": {
-      "hint": "Dash dot dash dash: mostly dashes.",
+      "hint": "خط نقطه خط خط — بیشتر خط.",
       "examples": "Yellow|Yonder|Yoga"
     },
     "Z": {
-      "hint": "Dash dash dot dot: heavy start, light end.",
+      "hint": "خط خط نقطه نقطه — شروع سنگین، پایان سبک.",
       "examples": "Zephyr|Zigzag|Zenith"
     },
-    "fallbackHint": "No mnemonic yet for this symbol."
+    "fallbackHint": "هنوز برای این نماد راهنمایی نیست."
   },
   "aiChat": {
     "openLabel": "باز کردن دستیار هوش مصنوعی",
@@ -697,5 +782,206 @@
     "clearChat": "پاک کردن گفتگو",
     "disclaimer": "پاسخ‌ها ممکن است نادقیق باشند. از کلید API و سهمیه خودت استفاده می‌کند.",
     "title": "AI Assistant"
+  },
+  "academy": {
+    "title": "آکادمی مورس",
+    "description": "مسیر آموزشی مرحله‌به‌مرحله، کلید تلگراف زنده، شبیه‌ساز ارتباط رادیویی QSO و آزمایشگاه زمان‌بندی PARIS.",
+    "tabs": {
+      "curriculum": "برنامه درسی",
+      "keyer": "کلید زنده",
+      "qso": "شبیه‌ساز QSO",
+      "timing": "آزمایشگاه زمان"
+    },
+    "curriculumOverviewTitle": "نقشه راه تسلط",
+    "curriculumOverviewSummary": "{{mastered}} از {{total}} نماد با دقت حداقل ۸۰٪ و ۳ تلاش تسلط یافته است.",
+    "launchFocusedDrill": "شروع تمرین متمرکز",
+    "stageMastered": "تسلط کامل",
+    "drillStage": "تمرین این مرحله",
+    "stages": {
+      "foundations": {
+        "title": "مبانی و ریتم سیگنال",
+        "description": "تسلط بر پایه‌های یک و دو واحدی برای تثبیت حافظه ریتم نقطه و خط."
+      },
+      "coreLetters": {
+        "title": "حروف پرکاربرد رادیویی",
+        "description": "ساختارهای پرتکرار انگلیسی و مخابرات بین‌المللی."
+      },
+      "extendedAlpha": {
+        "title": "الفبای کامل کُخ",
+        "description": "تکمیل الفبای مورس و تفکیک جفت‌های مشابه."
+      },
+      "digitsProsigns": {
+        "title": "اعداد و علائم عملیاتی",
+        "description": "گزارش‌های عددی سیگنال و علائم نگارشی مخابره."
+      },
+      "operatorFluency": {
+        "title": "روانی اپراتور و درک ذهنی",
+        "description": "تقویت دریافت ذهنی در سرعت ۲۵ کلمه بر دقیقه."
+      }
+    },
+    "keyer": {
+      "title": "کلید تلگراف زنده و تحلیل‌گر ریتم",
+      "subtitle": "با کلید فاصله یا لمس ارسال کنید، یا از کلیدهای دوگانه (. / -) استفاده نمایید.",
+      "straightKey": "کلید مستقیم",
+      "iambicPaddle": "کلید دوگانه",
+      "pulseTrace": "نمودار پالس زمان‌بندی",
+      "emptyTrace": "برای ثبت ریتم ارسال خود، کلید فاصله را نگه دارید یا اینجا بزنید.",
+      "keyingActive": "در حال ارسال…",
+      "holdToKey": "کلید فاصله را نگه دارید یا اینجا لمس کنید",
+      "straightHint": "فشار کوتاه = نقطه (1u) · فشار بلند = خط (3u) · فاصله خودکار بین حروف",
+      "liveDecode": "خروجی زنده کدگشایی‌شده",
+      "letterGap": "+ فاصله حرف",
+      "wordGap": "+ فاصله کلمه",
+      "metricsTitle": "سنجش زنده",
+      "actualSpeed": "سرعت واقعی",
+      "rhythmScore": "دقت ریتم",
+      "targetSpeed": "سرعت مرجع"
+    },
+    "qso": {
+      "listenTransmission": "دریافت پیام ایستگاه",
+      "rxSignal": "گیرنده رادیویی",
+      "hideRx": "پنهان کردن متن",
+      "revealRx": "نمایش متن",
+      "hint": "راهنما",
+      "audioHiddenNotice": "حالت شنیداری فعال است. با دقت گوش دهید یا برای بررسی نمایش متن را بزنید.",
+      "yourReplyLabel": "پاسخ مورس شما",
+      "transmitReply": "ارسال پاسخ",
+      "contactConfirmed": "ارتباط رادیویی با موفقیت تأیید شد!",
+      "partialCopy": "دریافت ناقص ({{score}}٪ تطابق)",
+      "expectedFormat": "پاسخ استاندارد",
+      "bandControls": "تنظیمات گیرنده",
+      "stationSpeed": "سرعت ایستگاه",
+      "qrmStatic": "نویز باند رادیویی (QRM)",
+      "scenarioList": "سناریوهای تماس",
+      "scenarios": {
+        "cq": {
+          "title": "پاسخ به فراخوان CQ",
+          "context": "ایستگاه W1AW در حال فراخوانی است. با روش استاندارد پاسخ دهید."
+        },
+        "rst": {
+          "title": "گزارش سیگنال و موقعیت",
+          "context": "دریافت را تأیید کرده و گزارش 599 ارسال کنید."
+        },
+        "qrs": {
+          "title": "درخواست کاهش سرعت (QRS)",
+          "context": "اپراتور سریع ارسال می‌کند؛ با کد QRS درخواست کاهش سرعت بدهید."
+        },
+        "sota": {
+          "title": "تماس ایستگاه کوهستانی SOTA",
+          "context": "با ایستگاه سیار EP3MJ/P ارتباط برقرار کرده و گزارش 599 بدهید."
+        },
+        "signoff": {
+          "title": "پایان تماس (73 SK)",
+          "context": "تماس را با کدهای استاندارد پایان دهید."
+        }
+      }
+    },
+    "timing": {
+      "title": "آزمایشگاه زمان‌بندی PARIS و فارنزورث",
+      "subtitle": "بررسی نسبت دقیق میلی‌ثانیه‌ای میان نقطه، خط و فاصله‌ها.",
+      "elementGap": "فاصله جزء",
+      "letterGap": "فاصله حرف",
+      "wordGap": "فاصله کلمه",
+      "samplePhrase": "عبارت نمونه",
+      "parameters": "پارامترهای زمان"
+    }
+  },
+  "coach": {
+    "title": "مربی روزانه",
+    "subtitle": "حدود ۱۰ دقیقه: گرم‌کردن، مرور، شنیدن، رادیو و ارسال.",
+    "open": "باز کردن مربی روزانه",
+    "close": "بستن",
+    "start": "شروع جلسه",
+    "continue": "ادامه جلسه",
+    "doneToday": "جلسه امروز تمام شد. فردا برگرد.",
+    "startAnother": "شروع یک جلسه دیگر",
+    "planTitle": "برنامه امروز",
+    "stepWarmup": "گرم‌کردن",
+    "stepWarmupDesc": "ضعیف‌ترین حروف را بشنو و تایپ کن.",
+    "stepReview": "مرور فاصله‌دار",
+    "stepReviewDesc": "حروفی که امروز دوباره موعد مرورشان است.",
+    "stepListen": "کپی شنیداری",
+    "stepListenDesc": "گروه‌های حروف را بدون متن بشنو. تمرین کپی در ذهن.",
+    "stepRadio": "کپی رادیویی",
+    "stepRadioDesc": "یک نشان تماس و گزارش سیگنال را از یک تماس واقعی کپی کن.",
+    "stepSend": "ارسال",
+    "stepSendDesc": "حرف را با کلید بفرست و زمان‌بندی را بسنج.",
+    "task": "تمرین {{n}} از {{total}}",
+    "play": "پخش دوباره",
+    "promptLetter": "بشنو و حرف را تایپ کن",
+    "promptWord": "بشنو و گروه حروف را تایپ کن",
+    "promptCallsign": "نشان تماس را از فراخوان کپی کن",
+    "promptReport": "گزارش سیگنال را کپی کن",
+    "promptSend": "این حرف را به مورس بفرست",
+    "answerPlaceholder": "آنچه می‌شنوی را تایپ کن",
+    "check": "بررسی",
+    "skip": "رد کردن",
+    "showAnswer": "نمایش پاسخ",
+    "correct": "درست است!",
+    "incorrect": "نه دقیق. پاسخ {{answer}} است.",
+    "next": "بعدی",
+    "finish": "پایان",
+    "sessionDone": "جلسه تمام شد. امتیاز و پیشرفت ذخیره شد.",
+    "keyGood": "زمان‌بندی خوب",
+    "keyLong": "کمی بلند (+{{percent}}٪)",
+    "keyShort": "کمی کوتاه (-{{percent}}٪)",
+    "tapToSend": "برای هر عنصر نقطه یا خط را بزن. برای خط کمی بیشتر نگه دار.",
+    "reportTitle": "گزارش هفتگی",
+    "reportSessions": "جلسه‌ها",
+    "reportAvgWpm": "سرعت میانگین",
+    "reportAccuracy": "دقت",
+    "reportActiveDays": "روزهای فعال",
+    "reportWeakest": "ضعیف‌ترین حروف",
+    "reportDue": "موعد مرور",
+    "goalReview": "هدف بعدی: {{count}} حرف موعددار را مرور کن.",
+    "goalPractice": "هدف بعدی: امروز یک جلسه را تمام کن.",
+    "goalKeep": "هدف بعدی: زنجیره‌ات را نگه دار و دقت ۹۰٪ را حفظ کن.",
+    "missionsTitle": "ماموریت‌های هفته",
+    "missionDays": "تمرین در {{n}} روز مختلف",
+    "missionSessions": "تمام کردن {{n}} جلسه مربی",
+    "missionCorrect": "پاسخ درست به {{n}} تمرین",
+    "claim": "گرفتن {{xp}} امتیاز",
+    "claimed": "دریافت شد",
+    "challengeTitle": "چالش هفته",
+    "challengeDesc": "کد این هفته را با دوستت به اشتراک بگذار. دقت بیشتر برنده است، سپس پاسخ‌های درست بیشتر.",
+    "challengeCode": "کد تو",
+    "challengeCopy": "کپی کد",
+    "challengeCopied": "کپی شد",
+    "challengeInput": "کد دوستت را بچسبان",
+    "compare": "مقایسه",
+    "challengeWin": "این هفته تو برنده شدی!",
+    "challengeLose": "دوستت جلوتر است. این هفته دوباره تلاش کن.",
+    "challengeDraw": "مساوی شد.",
+    "challengeInvalid": "این کد برای این هفته معتبر نیست.",
+    "challengeNeedData": "برای گرفتن کد، یک تمرین را تمام کن.",
+    "storyTitle": "داستان ماجراجویی",
+    "storyDesc": "تو اپراتوری که یک خط رله دور را فصل به فصل بازسازی می‌کند.",
+    "storyCurrent": "فصل فعلی",
+    "storyGoLesson": "باز کردن درس {{char}}",
+    "story0Title": "فصل ۱: نخستین تماس",
+    "story0Desc": "لنگرهای K، M، U، R، E را یاد بگیر و صدا را زنده بشنو.",
+    "story1Title": "فصل ۲: تیم اصلی",
+    "story1Desc": "حروف پرکاربرد را بساز و خط را پایدار نگه دار.",
+    "story2Title": "فصل ۳: شب طولانی",
+    "story2Desc": "الفبا را گسترش بده و حروف شبیه به هم را جدا کن.",
+    "story3Title": "فصل ۴: اعداد در طوفان",
+    "story3Desc": "رقم‌ها و نشانه‌های رویه‌ای را برای گزارش موقعیت کپی کن.",
+    "story4Title": "فصل ۵: سیگنال کامل",
+    "story4Desc": "با سرعت و بدون نگاه کپی کن. خط دوباره برقرار شد.",
+    "listenOnly": "تا پاسخ دادن متنی نشان داده نمی‌شود",
+    "speedLabel": "صدا {{wpm}} WPM، فاصله‌ها مثل {{gap}} WPM",
+    "leaderTitle": "رتبه‌بندی هفتگی",
+    "leaderDesc": "امتیازت را در جدول مشترک هفتگی منتشر کن. دقت بیشتر بالاتر می‌رود، سپس پاسخ‌های درست بیشتر.",
+    "leaderName": "نام تو",
+    "leaderPublish": "انتشار امتیازم",
+    "leaderPublishing": "در حال انتشار…",
+    "leaderPublished": "امتیازت در جدول است.",
+    "leaderRefresh": "به‌روزرسانی",
+    "leaderEmpty": "این هفته هنوز امتیازی نیست. اولین نفر باش.",
+    "leaderError": "دسترسی به جدول رتبه‌بندی ممکن نشد. اتصالت را بررسی کن و دوباره تلاش کن.",
+    "leaderYou": "تو",
+    "leaderNoScore": "اول به یک تمرین پاسخ بده، بعد امتیازت را منتشر کن.",
+    "leaderAnon": "ناشناس",
+    "leaderScore": "{{accuracy}}٪ · {{correct}} درست"
   }
 }
