@@ -1,6 +1,6 @@
 # Changelog
 
-Notable changes to Relay. Version 3.0.0 is the current release on web and Android.
+Notable changes to Relay. Version 3.0.0 is the current version for web and Android.
 
 ## [3.0.0] - 2026-12-31
 

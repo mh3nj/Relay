@@ -4,7 +4,7 @@
 
   <h1>Relay</h1>
 
-  <p><strong>Learn Morse code by ear, key by hand, and track the progress.</strong></p>
+  <p><strong>Learn Morse code by ear, send with a key, and track your progress.</strong></p>
   <p>A local-first Morse code academy and CW signal workbench for the web and Android.</p>
 
   <p>
@@ -107,17 +107,7 @@ Run the server only on a network you trust. It has no user accounts and uses one
 
 ### Android app
 
-The Flutter project builds the Android app at version `3.0.0+1` with package name `com.relay.relay`. It mirrors the web screens and shares the same storage keys and snapshot format. The Android source lives in its own repository at [github.com/mh3nj/Relay-mobile](https://github.com/mh3nj/Relay-mobile).
-
-```bash
-cd flutter
-flutter pub get
-flutter analyze
-flutter test
-flutter build apk --release
-```
-
-The release APK is written to `build/app/outputs/flutter-apk/app-release.apk`. To use another leaderboard bin, pass `--dart-define=LEADERBOARD_BIN_ID=...` and `--dart-define=LEADERBOARD_BIN_KEY=...` to the build.
+The Android app is maintained in the separate [Relay-mobile repository](https://github.com/mh3nj/Relay-mobile). It uses version `3.0.0+1`, package name `com.relay.relay`, and the same storage keys and snapshot format as the web app. See the mobile repository's README for its requirements and build instructions.
 
 There is no desktop build. The web app runs in a desktop or mobile browser, and Relay for Android runs on Android devices.
 
